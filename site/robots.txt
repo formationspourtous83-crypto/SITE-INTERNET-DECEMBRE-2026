@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mindimpact.fr/sitemap.xml

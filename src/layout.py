@@ -1,0 +1,78 @@
+"""Gabarit commun à toutes les pages du site Mind Impact."""
+
+SITE_URL = "https://mindimpact.fr"
+EMAIL = "frederic@mindimpact.fr"
+PHONE_DISPLAY = "06 20 56 42 12"
+PHONE_LINK = "+33620564212"
+LINKEDIN = "https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-zammit"
+
+ARROW = ' <span aria-hidden="true">↗</span>'
+
+NAV = [
+    ("/offres/", "Offres"),
+    ("/methode/", "Méthode"),
+    ("/pour-qui/", "Pour qui"),
+    ("/cas-clients/", "Cas clients"),
+    ("/a-propos/", "À propos"),
+]
+
+
+def cta_end(title="Identifions en 30 minutes où l’IA peut créer de la valeur dans votre entreprise.",
+            text="Vous avez une tâche en tête ou vous voulez savoir par où commencer ? Premier retour sous deux jours ouvrés.",
+            motif=None, label="Demander un échange gratuit de 30 min"):
+    href = "/contact/" + (f"?motif={motif}" if motif else "")
+    return (f'<section class="ux-end dark"><div class="wrap"><h2>{title}</h2><p>{text}</p>'
+            f'<a class="btn gold" href="{href}">{label}{ARROW}</a></div></section>')
+
+
+def route_head(eyebrow, h1, lede, crumb=True):
+    c = '<a class="crumb" href="/">Accueil</a>' if crumb else ""
+    return (f'<header class="route-head"><div class="wrap">{c}<p class="eyebrow">{eyebrow}</p>'
+            f'<h1>{h1}</h1><p class="lede">{lede}</p></div></header>')
+
+
+def nav_links(current):
+    out = []
+    for href, label in NAV:
+        cur = ' aria-current="page"' if current.startswith(href) else ""
+        out.append(f'<a class="nav-link" href="{href}"{cur}>{label}</a>')
+    return "".join(out)
+
+
+def page(path, title, description, body, home=False):
+    canonical = SITE_URL + path
+    body_class = ' class="home-page"' if home else ""
+    return f"""<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{description}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{SITE_URL}/assets/logo.webp">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="/assets/favicon.webp" type="image/webp">
+<link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body{body_class}>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="ux-bar"><div class="wrap ux-nav"><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81"></a><nav aria-label="Navigation principale" class="ux-desktop">{nav_links(path)}</nav><a class="btn ux-primary" href="/contact/">Échange gratuit de 30 min{ARROW}</a><details class="ux-mobile"><summary>Menu</summary><nav aria-label="Navigation mobile">{nav_links(path)}<a class="nav-link" href="/contact/">Contact</a></nav></details></div></header>
+<main id="contenu">
+{body}
+</main>
+<footer class="ux-footer"><div class="wrap"><div><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81" loading="lazy"></a><p><strong>L’IA qui transforme le travail.</strong></p><p>Butry (Val-d’Oise) · Île-de-France · À distance en France</p><p><a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="tel:{PHONE_LINK}">{PHONE_DISPLAY}</a></p></div><nav aria-label="Informations et contact"><a href="/audit-flash/">Audit Flash</a><a href="/parcours-adoption/">Parcours d’adoption</a><a href="/formations/">Formations-action</a><a href="/referent-ia/">Référent IA</a><a href="/faq/">Questions fréquentes</a><a href="/contact/">Contact</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a><a href="{LINKEDIN}" rel="noopener">LinkedIn</a></nav></div></footer>
+<script>
+document.querySelector('.ux-mobile')?.addEventListener('click',e=>{{if(e.target.closest('a'))e.currentTarget.open=false}});
+const sel=document.querySelector('select[name=motif]');
+const m=new URLSearchParams(location.search).get('motif');
+if(sel&&m&&[...sel.options].some(o=>o.value===m))sel.value=m;
+</script>
+</body>
+</html>
+"""

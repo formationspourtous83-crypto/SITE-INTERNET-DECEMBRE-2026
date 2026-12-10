@@ -1,0 +1,16 @@
+/* ---- Ajustements du site multipage (ajoutés après la maquette) ---- */
+.route{display:block}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.offers-4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.ux-card .micro{margin:0 0 6px}
+.nav-link[aria-current=page]{color:var(--blue);text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--gold)}
+.cases-list{display:grid;gap:28px}
+.case-real h4{margin:18px 0 6px;font-size:1rem;color:var(--navy)}
+.case-real ul{margin:0;padding-left:1.2em}
+.case-real li{margin:4px 0}
+.case-real dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:8px 0}
+.case-real dl>div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 12px}.case-real dt{font-size:.8rem;font-weight:700}
+.sample.case-real{max-width:none}
+.case-real dd{margin:0 0 6px;font-weight:800;font-size:1.25rem;color:var(--blue)}
+.contact-top form label{display:block}
+.ux-footer p{margin:.3em 0}
