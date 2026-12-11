@@ -65,3 +65,17 @@ body:has(#formations:target) .skip[href="#formations"]{display:block}body:has(#f
 .case-real dd{margin:0 0 6px;font-weight:800;font-size:1.25rem;color:var(--blue)}
 .contact-top form label{display:block}
 .ux-footer p{margin:.3em 0}
+/* ---- Outil d'orientation ---- */
+.orient-wrap{display:grid;gap:28px}
+.orient{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(18px,3vw,32px);max-width:860px}
+.orient fieldset{border:0;margin:0 0 22px;padding:0}
+.orient legend{font-weight:800;color:var(--navy);margin-bottom:10px;font-size:1.05rem}
+.orient legend span{color:var(--blue);font-size:.8rem;margin-right:8px}
+.orient label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:6px;margin:6px 0;cursor:pointer}
+.orient label:has(input:checked){border-color:var(--blue);background:var(--paper)}
+.orient input{margin-top:4px;accent-color:var(--blue)}
+.orient-error{color:#a3261b;font-weight:700}
+.orient-result h3{font-size:1.4rem;margin:.2em 0 .5em}
+.orient-reset{background:none;border:0;padding:0;cursor:pointer;margin-top:10px;font:inherit}
+.offert-callout{margin:0 0 22px}
+.offert-callout .btn{margin:6px 14px 0 0}

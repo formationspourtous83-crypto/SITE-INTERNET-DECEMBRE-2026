@@ -19,8 +19,8 @@ NAV = [
 
 def cta_end(title="Identifions en 30 minutes où l’IA peut créer de la valeur dans votre entreprise.",
             text="Vous avez une tâche en tête ou vous voulez savoir par où commencer ? Premier retour sous deux jours ouvrés.",
-            motif=None, label="Demander un échange gratuit de 30 min"):
-    href = "/contact/" + (f"?motif={motif}" if motif else "")
+            motif=None, label="Réserver mon Audit Flash offert"):
+    href = "/contact/?motif=" + (motif or "Audit Flash offert (30 min)")
     return (f'<section class="ux-end dark"><div class="wrap"><h2>{title}</h2><p>{text}</p>'
             f'<a class="btn gold" href="{href}">{label}{ARROW}</a></div></section>')
 
@@ -62,11 +62,11 @@ def page(path, title, description, body, home=False):
 </head>
 <body{body_class}>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="ux-bar"><div class="wrap ux-nav"><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81"></a><nav aria-label="Navigation principale" class="ux-desktop">{nav_links(path)}</nav><a class="btn ux-primary" href="/contact/">Échange gratuit de 30 min{ARROW}</a><details class="ux-mobile"><summary>Menu</summary><nav aria-label="Navigation mobile">{nav_links(path)}<a class="nav-link" href="/contact/">Contact</a></nav></details></div></header>
+<header class="ux-bar"><div class="wrap ux-nav"><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81"></a><nav aria-label="Navigation principale" class="ux-desktop">{nav_links(path)}</nav><a class="btn ux-primary" href="/contact/">Audit Flash offert 30 min{ARROW}</a><details class="ux-mobile"><summary>Menu</summary><nav aria-label="Navigation mobile">{nav_links(path)}<a class="nav-link" href="/contact/">Contact</a></nav></details></div></header>
 <main id="contenu">
 {body}
 </main>
-<footer class="ux-footer"><div class="wrap"><div><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81" loading="lazy"></a><p><strong>L’IA qui transforme le travail.</strong></p><p>Butry (Val-d’Oise) · Île-de-France · À distance en France</p><p><a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="tel:{PHONE_LINK}">{PHONE_DISPLAY}</a></p></div><nav aria-label="Informations et contact"><a href="/audit-flash/">Audit Flash</a><a href="/parcours-adoption/">Parcours d’adoption</a><a href="/formations/">Formations-action</a><a href="/referent-ia/">Référent IA</a><a href="/faq/">Questions fréquentes</a><a href="/contact/">Contact</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a><a href="{LINKEDIN}" rel="noopener">LinkedIn</a></nav></div></footer>
+<footer class="ux-footer"><div class="wrap"><div><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81" loading="lazy"></a><p><strong>L’IA qui transforme le travail.</strong></p><p>Butry (Val-d’Oise) · Île-de-France · À distance en France</p><p><a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="tel:{PHONE_LINK}">{PHONE_DISPLAY}</a></p></div><nav aria-label="Informations et contact"><a href="/audit-flash/">Audit Flash offert</a><a href="/audit-approfondi/">Audit approfondi</a><a href="/parcours-adoption/">Parcours d’adoption</a><a href="/formations/">Formations-action</a><a href="/referent-ia/">Référent IA</a><a href="/orientation/">Trouver mon offre</a><a href="/faq/">Questions fréquentes</a><a href="/contact/">Contact</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a><a href="{LINKEDIN}" rel="noopener">LinkedIn</a></nav></div></footer>
 <script>
 document.querySelector('.ux-mobile')?.addEventListener('click',e=>{{if(e.target.closest('a'))e.currentTarget.open=false}});
 const sel=document.querySelector('select[name=motif]');

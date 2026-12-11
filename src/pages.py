@@ -34,8 +34,8 @@ ROUTE_MAP = ('<ol class="route-map">'
 
 OFFER_CARDS = (
     '<div class="ux-grid offers-4">'
-    '<article class="ux-card"><p class="micro">Pour commencer</p><h3>Audit Flash</h3><p><strong>590 € HT</strong> · Une tâche examinée, une synthèse d’une page et une restitution pour décider quoi tester.</p>'
-    f'<a class="textlink" href="/audit-flash/">Voir l’Audit Flash{A}</a></article>'
+    '<article class="ux-card"><p class="micro">Pour analyser une tâche en détail</p><h3>Audit approfondi</h3><p><strong>590 € HT</strong> · Une tâche examinée, une synthèse d’une page et une restitution pour décider quoi tester.</p>'
+    f'<a class="textlink" href="/audit-approfondi/">Voir l’Audit approfondi{A}</a></article>'
     '<article class="ux-card"><p class="micro">Le cœur de l’accompagnement</p><h3>Parcours d’adoption IA</h3><p><strong>Deux à trois usages, une équipe</strong> · Tester, mettre en œuvre, installer les nouvelles habitudes et mesurer. Budget après cadrage.</p>'
     f'<a class="textlink" href="/parcours-adoption/">Voir le parcours{A}</a></article>'
     '<article class="ux-card"><p class="micro">Pour monter en compétence</p><h3>Formations-action par métier</h3><p><strong>Une journée (7 h)</strong> · Direction, finance, RH, juridique ou commercial, sur les tâches réelles de l’équipe. Tarif sur demande.</p>'
@@ -58,7 +58,7 @@ HOME = f"""
 <header class="new-hero dark"><div class="wrap hero-grid"><div><p class="eyebrow">Pour les dirigeants de TPE et PME</p>
 <h1>L’IA qui transforme <strong>le travail.</strong></h1>
 <p class="lede">Vos équipes n’ont pas besoin d’un outil de plus. Elles ont besoin de nouvelles habitudes de travail. Nous partons de vos tâches réelles, nous installons les bons usages avec vos équipes et nous mesurons ce qui change.</p>
-<div class="actions"><a class="btn gold" href="/contact/">Demander un échange gratuit de 30 min{A}</a><a class="textlink" href="/audit-flash/">Découvrir l’Audit Flash{A}</a></div></div>
+<div class="actions"><a class="btn gold" href="/contact/">Réserver mon Audit Flash offert{A}</a><a class="textlink" href="/audit-approfondi/">Découvrir l’Audit approfondi{A}</a></div></div>
 <aside class="work-note"><p class="micro">Exemple · Relances de devis</p><h2>Avant d’automatiser, vérifiez que le travail s’améliore.</h2><dl><dt>Ce que l’IA prépare</dt><dd>Un brouillon à partir du dernier échange autorisé.</dd><dt>Ce que l’équipe garde</dt><dd>La vérification du contexte, du destinataire et de l’envoi.</dd><dt>Ce que l’on compare</dt><dd>Le temps total et les corrections, avant et après l’essai.</dd></dl></aside></div></header>
 
 <section class="chapter"><div class="wrap"><p class="eyebrow">Le constat</p><h2>Vous utilisez déjà l’IA. Votre façon de travailler a-t-elle changé ?</h2>
@@ -77,14 +77,14 @@ HOME = f"""
 {OFFER_CARDS}
 <p class="support-line"><strong>Après l’intervention :</strong> les participants initiaux peuvent revenir vers Frédéric sur les usages travaillés, gratuitement et sans limite de durée. <a href="/faq/#suivi">Voir les modalités</a>.</p></div></section>
 
-<section class="chapter tint"><div class="wrap"><h2>Voici ce que vous recevez après un Audit Flash</h2>{SAMPLE_AUDIT}
-<a class="textlink" href="/audit-flash/">Voir le périmètre de l’Audit Flash{A}</a></div></section>
+<section class="chapter tint"><div class="wrap"><h2>Voici ce que vous recevez après un Audit approfondi</h2>{SAMPLE_AUDIT}
+<a class="textlink" href="/audit-approfondi/">Voir le périmètre de l’Audit approfondi{A}</a></div></section>
 
 <section class="chapter"><div class="wrap"><p class="eyebrow">La méthode</p><h2>Du diagnostic à la mesure</h2>{ROUTE_MAP}
 <a class="textlink" href="/methode/">Voir qui fait quoi à chaque étape{A}</a></div></section>
 
 <section class="chapter tint"><div class="wrap"><p class="eyebrow">Pour qui</p><h2>Même méthode, décisions différentes selon votre rôle</h2>
-<div class="ux-grid"><article class="ux-card"><h3>Dirigeants de TPE et PME</h3><p>Récupérez du temps sur une tâche précise et vérifiez la valeur avant d’investir plus largement.</p><a class="textlink" href="/pour-qui/#dirigeants">Commencer par un Audit Flash{A}</a></article>
+<div class="ux-grid"><article class="ux-card"><h3>Dirigeants de TPE et PME</h3><p>Récupérez du temps sur une tâche précise et vérifiez la valeur avant d’investir plus largement.</p><a class="textlink" href="/pour-qui/#dirigeants">Commencer par un Audit approfondi{A}</a></article>
 <article class="ux-card"><h3>DRH et responsables formation</h3><p>Faites monter les équipes en compétence sur leurs propres tâches, avec un cadre d’usage clair et une reprise au poste.</p><a class="textlink" href="/pour-qui/#drh">Voir l’approche RH{A}</a></article>
 <article class="ux-card"><h3>Managers et responsables métiers</h3><p>Transformez des essais individuels en une pratique d’équipe qui tient dans la durée.</p><a class="textlink" href="/pour-qui/#managers">Faire adopter une pratique{A}</a></article></div></div></section>
 
@@ -96,15 +96,15 @@ HOME = f"""
 OFFRES = f"""
 {route_head("Nos offres", "Quatre façons d’avancer, une seule logique", "Commencer petit, vérifier la valeur, puis installer durablement les usages qui marchent.")}
 <section class="chapter"><div class="wrap"><h2>Choisissez selon votre besoin</h2>{OFFER_CARDS}
-<p class="support-line"><strong>Le premier échange de 30 minutes est gratuit.</strong> Il sert à comprendre votre situation et à vérifier si l’une de ces offres est pertinente. L’analyse d’une tâche et la restitution écrite relèvent de l’Audit Flash.</p></div></section>
+<p class="support-line"><strong>Le premier échange de 30 minutes est gratuit.</strong> Il sert à comprendre votre situation et à vérifier si l’une de ces offres est pertinente. L’analyse d’une tâche et la restitution écrite relèvent de l’Audit approfondi.</p></div></section>
 <section class="chapter tint"><div class="wrap"><h2>Ce que nous mobilisons pendant une mission</h2><p class="lede">Les six étapes décrivent notre méthode, pas six offres à acheter. Nous retenons celles qui servent votre objectif.</p>{ROUTE_MAP}
 <p class="support-line">Formation, conduite du changement et management sont des leviers mobilisés quand le projet le demande. <a href="/methode/#leviers">Voir les leviers humains</a>.</p></div></section>
 {cta_end()}
 """
 
-# ---------------------------------------------------------------- Audit Flash
+# ---------------------------------------------------------------- Audit approfondi
 AUDIT = f"""
-{route_head("Nos offres", "Audit Flash", "Vous voyez des pertes de temps, sans savoir ce qui mérite un test. En une semaine, vous savez où investir, et sur quoi ne pas lancer de projet.")}
+{route_head("Nos offres", "Audit approfondi", "Vous voyez des pertes de temps, sans savoir ce qui mérite un test. En une semaine, vous savez où investir, et sur quoi ne pas lancer de projet.")}
 <section class="chapter"><div class="wrap"><h2>La fiche en un coup d’œil</h2>
 {facts([
  ("Pour qui", "Dirigeants et responsables métiers qui doivent prioriser."),
@@ -114,12 +114,12 @@ AUDIT = f"""
  ("Résultat recherché", "Une décision éclairée sur le premier chantier, et la liste de ce qui ne mérite pas d’investissement."),
  ("Durée et format", "20 à 30 minutes de restitution, en visio ou sur place ; date convenue avant le démarrage."),
  ("Tarif", "590 € HT. Déduits de la première mission signée dans les 30 jours suivant la restitution, formation comprise."),
- ("Ce qui n’est pas inclus", "La formation et le déploiement ne font pas partie de l’Audit Flash."),
+ ("Ce qui n’est pas inclus", "La formation et le déploiement ne font pas partie de l’Audit approfondi."),
 ])}
-{faq("Peut-on se limiter à une seule tâche ?", "Oui. L’Audit Flash part d’une seule tâche et débouche sur un premier test concret.")}
+{faq("Peut-on se limiter à une seule tâche ?", "Oui. L’Audit approfondi part d’une seule tâche et débouche sur un premier test concret.")}
 {faq("Faut-il transmettre des données confidentielles ?", "Non. Des exemples anonymisés ou des données fictives suffisent pour l’analyse.")}
 {SAMPLE_AUDIT}</div></section>
-{cta_end("Voyons si l’Audit Flash correspond à votre entreprise.", motif="Audit Flash", label="Demander un Audit Flash")}
+{cta_end("Voyons si l’Audit approfondi correspond à votre entreprise.", motif="Audit approfondi", label="Demander un Audit approfondi")}
 """
 
 # ---------------------------------------------------------------- Parcours d'adoption
@@ -132,7 +132,7 @@ PARCOURS = f"""
  ("Point de départ", "Vous avez déjà lancé des essais ? Nous partons de ce que l’équipe a testé. Sinon, nous choisissons ensemble les usages prioritaires."),
  ("Livrables", "Un bilan par usage, les modèles et règles documentés dans le périmètre convenu, et une décision pour la suite."),
  ("Résultat recherché", "Des usages réellement repris par l’équipe, avec un indicateur suivi avant et après."),
- ("Tarif", "Sur devis, après l’Audit Flash ou un cadrage. Périmètre, calendrier et budget sont fixés avant engagement."),
+ ("Tarif", "Sur devis, après l’Audit approfondi ou un cadrage. Périmètre, calendrier et budget sont fixés avant engagement."),
 ])}
 <h2>Ce que votre équipe doit prévoir</h2>
 <ol class="handoffs"><li><div><h3>Nommer un référent et fournir des exemples autorisés</h3><p>Le manager choisit l’équipe et les tâches à examiner. Les collaborateurs montrent comment ils travaillent aujourd’hui et ce qui bloque.</p></div></li>
@@ -220,7 +220,7 @@ POURQUI = f"""
 <section class="chapter" id="dirigeants"><div class="wrap"><p class="eyebrow">Dirigeants de TPE et PME</p><h2>Récupérer du temps, et savoir ce que ça rapporte avant d’investir</h2>
 <div class="ux-grid"><article class="ux-card"><h3>Votre situation</h3><p>Votre agenda est plein, vos équipes testent l’IA chacune de leur côté, et vous ne voulez pas lancer un projet lourd sans visibilité.</p></article>
 <article class="ux-card"><h3>Ce que nous faisons</h3><p>Nous ciblons une tâche concrète, nous testons sur des cas réels et nous mesurons. Vous décidez ensuite, preuves en main.</p></article>
-<article class="ux-card"><h3>Par où commencer</h3><p>L’Audit Flash : 590 € HT, déduits si vous poursuivez dans les 30 jours.</p><a class="textlink" href="/audit-flash/">Voir l’Audit Flash{A}</a></article></div></div></section>
+<article class="ux-card"><h3>Par où commencer</h3><p>L’Audit approfondi : 590 € HT, déduits si vous poursuivez dans les 30 jours.</p><a class="textlink" href="/audit-approfondi/">Voir l’Audit approfondi{A}</a></article></div></div></section>
 <section class="chapter tint" id="drh"><div class="wrap"><p class="eyebrow">DRH et responsables formation</p><h2>Faire monter les équipes en compétence, et vérifier que ça change le travail</h2>
 <div class="ux-grid"><article class="ux-card"><h3>Votre situation</h3><p>Vous devez développer les compétences IA, encadrer les usages et rassurer sur les données, tout en emportant l’adhésion des salariés.</p></article>
 <article class="ux-card"><h3>Ce que nous faisons</h3><p>Des formations-action sur les tâches réelles, des règles d’usage claires, puis un accompagnement de la mise en pratique et de l’adoption.</p></article>
@@ -235,8 +235,8 @@ POURQUI = f"""
 # ---------------------------------------------------------------- Exemples
 EXEMPLES = f"""
 {route_head("Exemples", "À quoi ressemblent nos livrables", "Une synthèse avant le test, un bilan après le test. Ces exemples illustrent le format de nos restitutions.")}
-<section class="chapter"><div class="wrap"><h2>Un Audit Flash sur les relances de devis</h2>{SAMPLE_AUDIT}
-<a class="textlink" href="/audit-flash/">Voir l’offre Audit Flash{A}</a></div></section>
+<section class="chapter"><div class="wrap"><h2>Un Audit approfondi sur les relances de devis</h2>{SAMPLE_AUDIT}
+<a class="textlink" href="/audit-approfondi/">Voir l’offre Audit approfondi{A}</a></div></section>
 <section class="chapter tint"><div class="wrap"><h2>Après le test : le bilan</h2>{SAMPLE_BILAN}
 <a class="textlink" href="/parcours-adoption/">Voir le parcours d’adoption{A}</a></div></section>
 {cta_end()}
@@ -262,11 +262,12 @@ FAQ = f"""
 <section class="chapter"><div class="wrap">
 <section class="faq-group"><h2>Choisir le bon point de départ</h2>
 {faq("Je n’ai pas encore de projet IA. Puis-je vous contacter ?", "Oui. L’échange gratuit de 30 minutes sert à comprendre votre activité et à repérer une piste utile, sans choisir d’outil ni préparer de dossier.")}
-{faq("Le premier échange m’engage-t-il ?", "Non. Vous repartez avec une piste à explorer ou vous décidez de ne pas aller plus loin. L’analyse d’une tâche et la restitution écrite relèvent de l’Audit Flash.")}
-{faq("Comment choisir entre Audit Flash, formation et parcours d’adoption ?", "L’Audit Flash éclaire une décision. La formation développe une compétence métier. Le parcours met en pratique, installe et mesure plusieurs usages avec une équipe.")}
+{faq("Le premier échange m’engage-t-il ?", "Non. Vous repartez avec une piste à explorer ou vous décidez de ne pas aller plus loin. L’analyse d’une tâche et la restitution écrite relèvent de l’Audit approfondi.")}
+{faq("Quelle différence entre l’Audit Flash offert et l’Audit approfondi ?", "L’Audit Flash offert est un échange de 30 minutes pour parler de vos envies et de votre projet. L’Audit approfondi, à 590 € HT, analyse une tâche en détail et vous remet une synthèse écrite avec le premier test à mener.")}
+{faq("Comment choisir entre Audit approfondi, formation et parcours d’adoption ?", "L’Audit approfondi éclaire une décision. La formation développe une compétence métier. Le parcours met en pratique, installe et mesure plusieurs usages avec une équipe.")}
 </section>
 <section class="faq-group"><h2>Comprendre ce que vous achetez</h2>
-{faq("Que comprend l’Audit Flash à 590 € HT ?", "Une tâche, un entretien de 45 à 60 minutes, l’analyse de deux ou trois exemples autorisés, une synthèse d’une page et 20 à 30 minutes de restitution.")}
+{faq("Que comprend l’Audit approfondi à 590 € HT ?", "Une tâche, un entretien de 45 à 60 minutes, l’analyse de deux ou trois exemples autorisés, une synthèse d’une page et 20 à 30 minutes de restitution.")}
 {faq("Si je poursuis, que deviennent les 590 € HT ?", "Ils sont déduits de la première mission signée dans les 30 jours suivant la restitution, y compris s’il s’agit d’une formation.")}
 {faq("Faut-il acheter un nouvel outil ?", "Pas nécessairement. Nous partons des outils déjà autorisés dans votre entreprise. Si un nouvel outil est pertinent, ses conditions d’usage et ses coûts sont vérifiés avant le test.")}
 {faq("Qui configure les outils ?", "Mind Impact prépare les modèles, réalise des réglages simples et documente la pratique. Votre entreprise garde la main sur les accès. Les intégrations complexes sont cadrées à part.")}
@@ -281,11 +282,11 @@ FAQ = f"""
 {faq("Quand une demande devient-elle une nouvelle mission ?", "Une nouvelle équipe à former, un nouvel usage à déployer ou une migration dépassent le suivi gratuit. Frédéric vous le signale et propose un devis avant tout travail facturable.")}
 {faq("Quelle différence avec le Référent IA ?", "Le Référent IA, à partir de 490 € HT par mois, ajoute un pilotage planifié : 45 minutes de pilotage et 90 minutes d’atelier chaque mois, de la veille et l’exploration de nouveaux usages.")}
 </section>
-<a class="btn" href="/contact/">Demander un échange gratuit de 30 min{A}</a></div></section>
+<a class="btn" href="/contact/">Réserver mon Audit Flash offert{A}</a></div></section>
 """
 
 # ---------------------------------------------------------------- Contact
-MOTIFS = ["Découvrir l’IA pour mon entreprise", "Audit Flash", "Améliorer une tâche", "Former mon équipe",
+MOTIFS = ["Découvrir l’IA pour mon entreprise", "Audit approfondi", "Améliorer une tâche", "Former mon équipe",
           "Faire adopter des usages IA", "Échanger sur le Référent IA", "Développer les compétences managériales",
           "Demander un suivi après intervention", "Autre demande"]
 CONTACT = f"""
@@ -306,7 +307,7 @@ CONTACT = f"""
 <p class="form-note" id="note-formulaire">Ces informations servent uniquement à répondre à votre demande. N’incluez pas de données confidentielles. <a href="/confidentialite/">Confidentialité</a></p>
 <button class="btn" type="submit">Envoyer ma demande</button></form></div>
 <aside><h3>Vous préférez écrire ou appeler ?</h3><p><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="tel:{PHONE_LINK}">{PHONE_DISPLAY}</a></p>
-<h3>Et ensuite ?</h3><p>Pendant l’échange, vous identifiez une piste à explorer ou vous décidez de ne pas aller plus loin. Ce premier échange n’est pas un Audit Flash.</p>
+<h3>Et ensuite ?</h3><p>Pendant l’échange, vous identifiez une piste à explorer ou vous décidez de ne pas aller plus loin. Ce premier échange n’est pas un Audit approfondi.</p>
 <p>Basé à Butry (Val-d’Oise), Frédéric intervient en Île-de-France et à distance partout en France.</p></aside></div></div></section>
 """
 
@@ -396,4 +397,109 @@ HOME_CASES = f"""
 <article class="ux-card"><p class="micro">Réseau automobile</p><h3>40 commerciaux qui consacrent plus de temps à la vente</h3><p>Temps récupéré : <strong>1 472 heures par an</strong>.</p><a class="textlink" href="/cas-clients/#automobile">Lire le cas{A}</a></article></div>
 <p class="support-line">Clients anonymisés à leur demande. Base de calcul détaillée dans chaque cas.</p></div></section>
 """
-HOME = HOME.replace('<section class="chapter tint"><div class="wrap"><h2>Voici ce que vous recevez après un Audit Flash</h2>', HOME_CASES + '<section class="chapter tint"><div class="wrap"><h2>Voici ce que vous recevez après un Audit Flash</h2>')
+HOME = HOME.replace('<section class="chapter tint"><div class="wrap"><h2>Voici ce que vous recevez après un Audit approfondi</h2>', HOME_CASES + '<section class="chapter tint"><div class="wrap"><h2>Voici ce que vous recevez après un Audit approfondi</h2>')
+
+# ---------------------------------------------------------------- Diagnostic offert + outil d'orientation
+OFFERT = "Audit Flash offert (30 min)"
+OFFERT_MOTIF = "Audit Flash offert (30 min)"
+
+ORIENT_WIDGET = """
+<div class="orient" data-orient>
+<form class="orient-form" novalidate>
+<fieldset><legend><span>1/4</span> Où en est votre entreprise avec l’IA ?</legend>
+<label><input type="radio" name="q1" value="a"> Personne ne l’utilise vraiment</label>
+<label><input type="radio" name="q1" value="b"> Quelques personnes testent, chacune de leur côté</label>
+<label><input type="radio" name="q1" value="c"> Plusieurs usages existent, mais rien n’est organisé</label>
+<label><input type="radio" name="q1" value="d"> Des usages sont installés, nous voulons les faire durer</label></fieldset>
+<fieldset><legend><span>2/4</span> Qu’est-ce qui compte le plus pour vous aujourd’hui ?</legend>
+<label><input type="radio" name="q2" value="a"> Gagner du temps sur une tâche précise</label>
+<label><input type="radio" name="q2" value="b"> Faire monter mes équipes en compétence</label>
+<label><input type="radio" name="q2" value="c"> Que les bons usages deviennent une habitude d’équipe</label>
+<label><input type="radio" name="q2" value="d"> Savoir par où commencer</label></fieldset>
+<fieldset><legend><span>3/4</span> Combien de personnes sont concernées ?</legend>
+<label><input type="radio" name="q3" value="a"> Moi, ou une à deux personnes</label>
+<label><input type="radio" name="q3" value="b"> Une équipe (3 à 15 personnes)</label>
+<label><input type="radio" name="q3" value="c"> Plusieurs équipes ou toute l’entreprise</label></fieldset>
+<fieldset><legend><span>4/4</span> Avez-vous repéré la tâche à améliorer ?</legend>
+<label><input type="radio" name="q4" value="a"> Oui, précisément</label>
+<label><input type="radio" name="q4" value="b"> J’ai quelques idées</label>
+<label><input type="radio" name="q4" value="c"> Pas encore</label></fieldset>
+<p class="orient-error" role="alert" hidden>Répondez aux quatre questions pour voir la recommandation.</p>
+<button class="btn" type="submit">Voir ce qui me correspond</button>
+<p class="form-note">Rien n’est enregistré ni envoyé : le calcul se fait dans votre navigateur.</p>
+</form>
+<div class="orient-result" aria-live="polite" hidden></div>
+</div>
+<script>
+(()=>{const root=document.querySelector('[data-orient]');if(!root)return;
+const R={
+ offert:{t:'Commencez par l’Audit Flash offert de 30 minutes',p:'Vous n’avez pas besoin d’acheter quoi que ce soit pour l’instant. Prenez 30 minutes avec Frédéric pour parler de votre activité et de vos envies : vous repartirez avec une ou deux pistes concrètes, que vous pourrez explorer seul si vous le souhaitez.',prep:'Notez deux ou trois tâches qui prennent du temps chaque semaine.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'Réserver mon Audit Flash offert',more:null},
+ audit:{t:'L’Audit approfondi est probablement le bon point de départ',p:'Vous savez déjà quelle tâche vous coûte du temps. L’Audit approfondi l’examine de près et vous dit, en une page, ce qui mérite un test et ce qui ne vaut pas l’investissement.',prep:'Rassemblez deux ou trois exemples de cette tâche (anonymisés si besoin).',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'En parler d’abord 30 minutes, gratuitement',more:['/audit-approfondi/','Voir le détail de l’Audit approfondi']},
+ formation:{t:'Une formation-action par métier semble adaptée',p:'Votre priorité est la compétence de vos équipes. Une journée sur leurs propres tâches, avec une méthode de vérification, leur donne une base solide avant d’aller plus loin.',prep:'Listez les métiers concernés et le nombre de participants.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'Vérifier ensemble en 30 minutes offertes',more:['/formations/','Voir les formations']},
+ parcours:{t:'Le parcours d’adoption correspond à votre situation',p:'Des usages existent déjà ou vous visez une équipe entière : l’enjeu n’est plus de découvrir l’IA, mais d’en faire une habitude partagée et mesurée.',prep:'Identifiez l’équipe pilote et la personne qui pourrait jouer le rôle de référent.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'En parler 30 minutes, gratuitement',more:['/parcours-adoption/','Voir le parcours d’adoption']},
+ referent:{t:'Le Référent IA vous aidera à faire durer vos usages',p:'Vos usages sont installés. Ce qui compte maintenant, c’est de les garder vivants, de suivre les résultats et de choisir les prochains tests sans y passer vos propres journées.',prep:'Faites la liste des usages en place et de ceux qui s’essoufflent.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'En parler 30 minutes, gratuitement',more:['/referent-ia/','Voir le Référent IA']},
+ solo:{t:'À votre échelle, commencez simplement',p:'Pour une ou deux personnes, un accompagnement complet n’est pas forcément rentable. L’Audit Flash offert vous permettra de repérer les usages les plus utiles ; souvent, quelques bonnes pratiques suffisent pour démarrer.',prep:'Notez les tâches que vous aimeriez alléger.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'Réserver mon Audit Flash offert',more:null}};
+function pick(a){
+ if(a.q1==='d')return 'referent';
+ if(a.q3==='a'&&a.q2!=='a')return 'solo';
+ if(a.q2==='d'||(a.q4==='c'&&a.q2!=='b'))return 'offert';
+ if(a.q2==='b')return 'formation';
+ if(a.q2==='c'||(a.q1==='c'&&a.q3!=='a'))return 'parcours';
+ if(a.q2==='a'&&a.q4!=='c')return 'audit';
+ return 'offert';}
+const form=root.querySelector('form'),out=root.querySelector('.orient-result'),err=root.querySelector('.orient-error');
+form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form),a={};
+ for(const k of ['q1','q2','q3','q4'])a[k]=d.get(k);
+ if(Object.values(a).some(v=>!v)){err.hidden=false;return}err.hidden=true;
+ const r=R[pick(a)];
+ out.innerHTML=`<p class="micro">Notre suggestion</p><h3>${r.t}</h3><p>${r.p}</p><p><strong>Pour préparer l’échange :</strong> ${r.prep}</p><div class="actions"><a class="btn gold" href="${encodeURI(r.href)}">${r.cta} <span aria-hidden="true">↗</span></a>${r.more?`<a class="textlink" href="${r.more[0]}">${r.more[1]} <span aria-hidden="true">↗</span></a>`:''}</div><p class="form-note">C’est une orientation, pas un devis. Si une autre solution vous convient mieux, même en dehors de Mind Impact, nous vous le dirons.</p><button type="button" class="textlink orient-reset">Refaire le questionnaire</button>`;
+ out.hidden=false;form.hidden=true;out.querySelector('.orient-reset').onclick=()=>{form.reset();out.hidden=true;form.hidden=false;};out.scrollIntoView({behavior:'smooth',block:'start'});});
+})();
+</script>
+"""
+
+ORIENT_HOME = f"""
+<section class="chapter tint" id="trouver-mon-offre"><div class="wrap orient-wrap"><div><p class="eyebrow">Une minute pour y voir clair</p><h2>Quelle approche vous correspond ?</h2>
+<p class="lede">Quatre questions, une recommandation honnête. Parfois, la bonne réponse est de commencer petit, ou de ne rien acheter du tout.</p></div>
+{ORIENT_WIDGET}</div></section>
+"""
+
+ORIENTATION = f"""
+{route_head("Trouver mon offre", "Quelle approche vous correspond ?", "Quatre questions pour savoir par où commencer. Une orientation honnête, sans engagement et sans enregistrement de vos réponses.")}
+<section class="chapter"><div class="wrap">{ORIENT_WIDGET}</div></section>
+{cta_end("Vous préférez en parler directement ?", "30 minutes offertes pour échanger sur vos envies et votre projet, sans engagement.", motif=OFFERT_MOTIF, label="Réserver mon Audit Flash offert")}
+"""
+
+OFFERT_CARD = ('<aside class="ux-callout offert-callout"><strong>Pour démarrer : l’Audit Flash offert de 30 minutes</strong>'
+               '<p>Un échange gratuit avec Frédéric pour parler de vos envies, de votre projet et des tâches qui vous prennent du temps. '
+               'Vous repartez avec une ou deux pistes concrètes, que vous travailliez ensuite avec nous ou non.</p>'
+               f'<a class="btn gold" href="/contact/?motif={OFFERT_MOTIF}">Réserver mon Audit Flash offert{A}</a> <a class="textlink" href="/audit-flash/">En savoir plus{A}</a> '
+               f'<a class="textlink" href="/orientation/">Ou trouver mon offre en 4 questions{A}</a></aside>')
+
+# Insertion dans l'accueil et la page offres
+HOME = HOME.replace('<section class="chapter"><div class="wrap"><p class="eyebrow">Le constat</p>', ORIENT_HOME + '<section class="chapter"><div class="wrap"><p class="eyebrow">Le constat</p>')
+HOME = HOME.replace('<a class="textlink" href="/audit-approfondi/">Découvrir l’Audit approfondi' + A + '</a></div></div>',
+                    '<a class="textlink" href="#trouver-mon-offre">Trouver mon offre en 1 minute' + A + '</a></div></div>')
+HOME = HOME.replace('<p class="eyebrow">Nos offres</p><h2>Par où voulez-vous commencer ?</h2>', '<p class="eyebrow">Nos offres</p><h2>Par où voulez-vous commencer ?</h2>' + OFFERT_CARD)
+OFFRES = OFFRES.replace('<h2>Choisissez selon votre besoin</h2>', '<h2>Choisissez selon votre besoin</h2>' + OFFERT_CARD)
+OFFRES = OFFRES.replace('<p class="support-line"><strong>Le premier échange de 30 minutes est gratuit.</strong> Il sert à comprendre votre situation et à vérifier si l’une de ces offres est pertinente. L’analyse d’une tâche et la restitution écrite relèvent de l’Audit approfondi.</p>',
+                        '<p class="support-line">L’Audit Flash offert est un échange. L’analyse détaillée d’une tâche, avec une synthèse écrite, relève de l’Audit approfondi.</p>')
+CONTACT = CONTACT.replace(route_head("Contact", "Demander un échange gratuit de 30 min", "Pour savoir où l’IA peut aider votre entreprise ou parler d’une tâche précise. Sans engagement."),
+                          route_head("Contact", "Réserver votre Audit Flash offert de 30 minutes", "Un échange gratuit pour parler de vos envies, de votre projet et des tâches qui vous prennent du temps. Sans engagement."))
+CONTACT = CONTACT.replace('<option value="">Sélectionnez un motif</option>', f'<option value="">Sélectionnez un motif</option><option>{OFFERT_MOTIF}</option>')
+
+
+AUDIT_FLASH = f"""
+{route_head("Nos offres", "Audit Flash offert : 30 minutes pour parler de votre projet", "Un échange gratuit et sans engagement avec Frédéric Zammit, pour faire le point sur vos envies, vos contraintes et les tâches qui prennent du temps à vos équipes.")}
+<section class="chapter"><div class="wrap"><h2>La fiche en un coup d’œil</h2>
+{facts([
+ ("Pour qui", "Dirigeants, DRH et managers qui se posent des questions sur l’IA, avec ou sans projet défini."),
+ ("Ce que nous abordons", "Votre activité, vos envies, ce que vos équipes font déjà avec l’IA, et les tâches qui vous coûtent le plus de temps."),
+ ("Ce que vous emportez", "Une ou deux pistes concrètes à explorer, et un avis franc : parfois, la bonne décision est d’attendre ou d’avancer seul."),
+ ("Format", "30 minutes en visio ou par téléphone, à la date qui vous convient."),
+ ("Tarif", "Offert, sans engagement."),
+ ("Et ensuite ?", "Si une analyse détaillée est utile, l’Audit approfondi (590 € HT) examine une tâche de près et vous remet une synthèse écrite."),
+])}
+<p class="support-line">Pas encore sûr de ce qu’il vous faut ? <a href="/orientation/">Répondez à 4 questions</a> pour une première orientation.</p></div></section>
+{cta_end("Parlons de votre projet, simplement.", "30 minutes offertes, sans préparation particulière ni engagement.", motif=OFFERT_MOTIF, label="Réserver mon Audit Flash offert")}
+"""
