@@ -61,3 +61,13 @@ h2.mt{margin-top:40px}
 .ux-end .actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center}
 .textlink.on-dark{color:#fff}
 .profile-copy h3{margin-top:28px}
+/* ---- V3 : audit de conversion ---- */
+.hero-note{color:#e0e9f7;font-size:.82rem;margin-top:8px}
+.client-line{background:#0b2342;color:#e0e9f7;padding:12px 0;font-size:.85rem}
+.client-line p{margin:0}.client-line span{color:var(--gold);font-weight:700}
+.table-wrap{overflow-x:auto;margin:16px 0}
+.tarifs{border-collapse:collapse;width:100%;min-width:720px;background:#fff;font-size:.9rem}
+.tarifs th,.tarifs td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top}
+.tarifs thead th{background:var(--navy);color:#fff;font-size:.8rem}
+.tarifs tbody th a{color:var(--blue)}
+.home-page .new-hero h1{font-size:clamp(2.3rem,4.4vw,4.1rem);max-width:17ch}

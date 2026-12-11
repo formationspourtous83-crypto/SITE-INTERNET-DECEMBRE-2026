@@ -49,7 +49,7 @@ OFFER_CARDS = (
 PREUVES = ('<section class="proof-strip"><div class="wrap"><ul>'
            f'<li><a href="{GOOGLE_AVIS}"{EXT}><strong>5,0/5</strong><span>30 avis Google</span></a></li>'
            '<li><strong>≈ 1 300</strong><span>personnes formées en IA et soft skills</span></li>'
-           '<li><strong>13 ans</strong><span>de formation en entreprise</span></li>'
+           '<li><strong>13 ans</strong><span>auprès des équipes en entreprise</span></li>'
            '<li><strong>Organisme déclaré</strong><span>formations finançables par votre OPCO via un partenaire certifié Qualiopi</span></li>'
            '</ul></div></section>')
 
@@ -99,6 +99,17 @@ LUNDI = ('<h2>Ce qui change le lundi matin</h2><p class="lede">Des méthodes dir
          '<article class="ux-card"><h3>Une réponse client mieux préparée</h3><p>Avec une trame définie par l’entreprise, l’IA aide à préparer une réponse claire et adaptée. Le collaborateur vérifie les informations et garde la décision finale.</p></article>'
          '<article class="ux-card"><h3>Plus de page blanche</h3><p>E-mail, note interne, synthèse : le collaborateur donne le contexte et l’objectif, obtient une première version, puis la corrige et l’adapte.</p></article></div>'
          '<p class="support-line">Les gains se mesurent chez vous : nous relevons la situation de départ, puis nous comparons après la mise en pratique. Outils travaillés : ChatGPT, Gemini, Claude, Copilot, ou ceux déjà en place dans votre entreprise.</p>')
+
+
+TARIFS = ('<section class="chapter" id="tarifs"><div class="wrap"><h2>Les tarifs en un coup d’œil</h2>'
+          '<div class="table-wrap"><table class="tarifs"><thead><tr><th>Offre</th><th>Pour qui</th><th>Ce que vous obtenez</th><th>Durée</th><th>Prix</th></tr></thead><tbody>'
+          '<tr><th><a href="/audit-flash/">Audit Flash</a></th><td>Dirigeant qui se pose des questions</td><td>Une ou deux pistes concrètes et un avis franc</td><td>30 min</td><td><strong>Offert</strong></td></tr>'
+          '<tr><th><a href="/audit-approfondi/">Audit approfondi</a></th><td>Dirigeant qui veut prioriser</td><td>Une tâche analysée, une synthèse d’une page, le premier test à mener</td><td>1 semaine</td><td><strong>590 €</strong>, déduits si vous poursuivez sous 30 jours</td></tr>'
+          '<tr><th><a href="/formations/">Formation-action métier</a></th><td>DRH, managers</td><td>Deux cas d’usage par personne, un usage testé sur une tâche réelle</td><td>7 h, 8 personnes max</td><td><strong>1 190 €</strong> la journée, finançable par votre OPCO</td></tr>'
+          '<tr><th><a href="/parcours-adoption/">Parcours d’adoption</a></th><td>Une équipe, 2 ou 3 usages</td><td>Des pratiques reprises et mesurées à J+90</td><td>3 mois</td><td>À partir de <strong>3 900 €</strong></td></tr>'
+          '<tr><th><a href="/referent-ia/">Référent IA</a></th><td>Dirigeant qui veut piloter sans recruter</td><td>Visio mensuelle, plan d’action, assistance, veille</td><td>3 mois minimum</td><td><strong>490 €</strong> par mois</td></tr>'
+          '</tbody></table></div>'
+          f'<p class="form-note">{TVA_MENTION}. Pour une équipe de 8 personnes, un parcours d’adoption commence à 3 900 € ; le budget exact est fixé avant tout engagement. Conférences : <a href="/conferences/">sur demande</a>.</p></div></section>')
 
 
 def facts(items):
@@ -152,7 +163,8 @@ HOME = f"""
 
 # ---------------------------------------------------------------- Offres
 OFFRES = f"""
-{route_head("Nos offres", "Une seule promesse : l’adoption concrète de l’IA", "Commencer petit, vérifier la valeur, puis installer durablement les usages qui marchent.")}
+{route_head("Nos offres", "Ce que nous faisons, combien ça coûte, combien de temps ça prend", "Tous les prix sont affichés. Commencer petit, vérifier la valeur, puis installer durablement les usages qui marchent.")}
+{TARIFS}
 <section class="chapter"><div class="wrap"><h2>Choisissez selon votre besoin</h2>{OFFER_CARDS}
 <p class="support-line"><strong>Le premier échange de 30 minutes est gratuit.</strong> Il sert à comprendre votre situation et à vérifier si l’une de ces offres est pertinente. L’analyse d’une tâche et la restitution écrite relèvent de l’Audit approfondi.</p></div></section>
 <section class="chapter tint"><div class="wrap"><h2>Ce que nous mobilisons pendant une mission</h2><p class="lede">Les six étapes décrivent notre méthode, pas six offres à acheter. Nous retenons celles qui servent votre objectif.</p>{ROUTE_MAP}
@@ -271,8 +283,8 @@ METHODE = f"""
 <div class="ux-grid">
 <article class="ux-card"><h3>Les habitudes</h3><p>Une nouvelle pratique tient si elle s’insère dans une routine existante. Nous la rattachons à un moment précis de la semaine de travail.</p></article>
 <article class="ux-card"><h3>Le rôle du manager</h3><p>Sans règle commune portée par le manager, chacun revient à ses réflexes. Nous l’aidons à fixer et faire vivre cette règle.</p></article>
-<article class="ux-card"><h3>La coopération</h3><p>Partager ses modèles, relire ceux des autres, signaler ce qui ne marche pas : l’approche Five Behaviors aide l’équipe à le faire en confiance.</p></article>
-<article class="ux-card"><h3>Les profils</h3><p>Tout le monde n’adopte pas au même rythme ni pour les mêmes raisons. Le modèle DISC aide à adapter la façon d’embarquer chacun.</p></article>
+<article class="ux-card"><h3>La coopération</h3><p>Partager ses modèles, relire ceux des autres, signaler ce qui ne marche pas : nous aidons l’équipe à le faire en confiance.</p></article>
+<article class="ux-card"><h3>Les profils</h3><p>Tout le monde n’adopte pas au même rythme ni pour les mêmes raisons. Nous adaptons la façon d’embarquer chacun.</p></article>
 <article class="ux-card"><h3>Les résistances</h3><p>Une réticence mérite d’être comprise avant d’être traitée. Nous écoutons les inquiétudes, expliquons la place de l’humain, partons d’une tâche simple choisie avec la personne, puis accompagnons dans la durée.</p></article>
 <article class="ux-card"><h3>La mesure partagée</h3><p>Une équipe adopte ce qu’elle voit fonctionner. Un indicateur simple, suivi ensemble, vaut mieux qu’une promesse.</p></article></div>
 </div></section>
@@ -340,7 +352,7 @@ APROPOS = f"""
 <p>Avant de former, j’ai dirigé un réseau régional de 12 points de vente et 86 collaborateurs, puis créé et géré trois restaurants avec jusqu’à 25 collaborateurs. Je connais les objectifs, les priorités, les résistances au changement et la nécessité d’obtenir des résultats sans compliquer le quotidien.</p>
 <p>Je forme aujourd’hui à l’IA générative et aux compétences relationnelles : dirigeants, équipes RH et finance, managers, formateurs. Mes clients m’ont confié la formation de leurs équipes, en direct ou via des organismes partenaires : LVMH, Cartier, Fédération Française de Football, Carrefour, Canal+, France Télévisions et des clients publics.</p>
 <figure class="wide-photo"><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit en conférence" width="1100" height="994" loading="lazy"></figure>
-<h3>Certifications</h3><ul><li>DISC et Five Behaviors, Discernys (2026)</li><li>Formations IA (Gemini, Claude, ChatGPT), SLN Academy (2026)</li><li>Coaching professionnel et hypnose adaptée au coaching, CEF MindSkills (2024)</li><li>Accompagnement au changement et animation à distance, MB Institut (2023)</li></ul>
+<h3>Certifications</h3><ul><li>DISC et Five Behaviors, Discernys (2026)</li><li>Formations IA (Gemini, Claude, ChatGPT), SLN Academy (2026)</li><li>Coaching professionnel, CEF MindSkills (2024)</li><li>Accompagnement au changement et animation à distance, MB Institut (2023)</li></ul>
 <h3>Conférences</h3><p>Geopost (2026), Campus Condorcet (2024), ENSUP (2021), Formavar (2019), Vitamine (2017). <a href="/conferences/">Voir les thèmes de conférence</a>.</p>
 <h3>Un interlocuteur unique</h3><p>Mind Impact est une structure à taille humaine : je m’occupe moi-même de la relation, de l’analyse des besoins, de la conception et de l’accompagnement. Si je suis indisponible, vous êtes informé immédiatement et nous trouvons ensemble une solution : report, réorganisation du calendrier ou, si nous l’avons convenu, un partenaire de confiance avec qui je travaille depuis plus de 13 ans. Mon engagement : ne jamais vous laisser sans visibilité ni solution.</p>
 <p>Ce que je cherche après une intervention : une pratique que votre équipe reprend sans moi, et dont elle sait juger l’utilité. Pas une dépendance à Mind Impact.</p>
@@ -354,6 +366,7 @@ FAQ = f"""
 {route_head("Questions fréquentes", "Questions fréquentes", "Les réponses pour choisir votre point de départ, comprendre ce que vous achetez et savoir sur quoi compter ensuite.")}
 <section class="chapter"><div class="wrap">
 <section class="faq-group"><h2>Choisir le bon point de départ</h2>
+{faq("Nous avons déjà payé une formation IA qui n’a rien changé. Pourquoi serait-ce différent ?", "Parce que nous ne nous arrêtons pas à la formation. Nous partons de vos tâches réelles, un relais interne fait vivre la pratique chaque semaine, et nous revenons à J+30, J+60 et J+90 pour mesurer ce qui a changé. Si l’écart vient de notre accompagnement, nous corrigeons sans facturer.")}
 {faq("Je n’ai pas encore de projet IA. Puis-je vous contacter ?", "Oui. L’échange gratuit de 30 minutes sert à comprendre votre activité et à repérer une piste utile, sans choisir d’outil ni préparer de dossier.")}
 {faq("Le premier échange m’engage-t-il ?", "Non. Vous repartez avec une piste à explorer ou vous décidez de ne pas aller plus loin. L’analyse d’une tâche et la restitution écrite relèvent de l’Audit approfondi.")}
 {faq("Quelle différence entre l’Audit Flash offert et l’Audit approfondi ?", "L’Audit Flash offert est un échange de 30 minutes pour parler de vos envies et de votre projet. L’Audit approfondi, à 590 €, analyse une tâche en détail et vous remet une synthèse écrite avec le premier test à mener.")}
@@ -629,4 +642,45 @@ CONFERENCES = f"""
 <figure class="wide-photo"><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit en conférence" width="1100" height="994" loading="lazy"></figure>
 <p class="support-line">Une conférence sensibilise. Pour que les pratiques changent ensuite, elle peut ouvrir sur une <a href="/formations/">formation-action</a> ou un <a href="/parcours-adoption/">parcours d’adoption</a>.</p></div></section>
 {cta_end("Parlons de votre événement.", "Public, durée, format : 30 minutes pour construire l’intervention adaptée.", motif="Conférence ou sensibilisation", label="Réserver un échange de 30 minutes")}
+"""
+
+
+# ---------------------------------------------------------------- Accueil V3 (audit de conversion du 11/12/2026)
+DECU = (f'<section class="chapter tint" id="deja-decu"><div class="wrap"><p class="eyebrow">Le cas le plus fréquent</p><h2>Vous avez déjà payé une formation IA qui n’a rien changé ?</h2>'
+        '<p class="lede">L’équipe a vu les outils. Trois semaines plus tard, les habitudes d’avant sont revenues. Ce n’est pas un problème d’outil, c’est un problème d’adoption.</p>'
+        '<div class="ux-grid offers-4">'
+        '<article class="ux-card"><h3>Vos tâches réelles</h3><p>Nous partons de ce qui coûte du temps à vos équipes, pas d’un programme standard.</p></article>'
+        '<article class="ux-card"><h3>Un relais interne</h3><p>Un collaborateur volontaire fait vivre la nouvelle pratique chaque semaine, en 15 minutes.</p></article>'
+        '<article class="ux-card"><h3>Des bilans à J+30, J+60, J+90</h3><p>Nous revenons mesurer ce qui a vraiment changé, par rapport au point de départ.</p></article>'
+        '<article class="ux-card"><h3>Des corrections sans frais</h3><p>Si rien n’a bougé à cause de notre accompagnement, nous corrigeons sans facturer.</p></article></div>'
+        f'<a class="textlink" href="/methode/">Voir la méthode{A}</a></div></section>')
+
+SITUATIONS = (f'<section class="chapter"><div class="wrap"><p class="eyebrow">Nos offres</p><h2>Trois situations, trois points de départ</h2><div class="ux-grid">'
+        f'<article class="ux-card"><p class="micro">Vous ne savez pas par où commencer</p><h3>30 minutes offertes</h3><p>Un échange pour repérer une tâche prioritaire. Si une analyse écrite est utile ensuite : l’Audit approfondi, <strong>590 €</strong>.</p><a class="textlink" href="/audit-flash/">Voir l’Audit Flash{A}</a></article>'
+        f'<article class="ux-card"><p class="micro">Vous voulez que vos équipes changent leurs pratiques</p><h3>Formation et adoption</h3><p>Formation-action à <strong>1 190 € la journée</strong> (8 personnes), ou parcours d’adoption <strong>à partir de 3 900 €</strong> avec bilan à 90 jours.</p><a class="textlink" href="/parcours-adoption/">Voir le parcours{A}</a></article>'
+        f'<article class="ux-card"><p class="micro">Vos usages existent, vous voulez qu’ils durent</p><h3>Référent IA</h3><p>Un interlocuteur qui connaît votre entreprise, <strong>490 € par mois</strong>, sans recruter.</p><a class="textlink" href="/referent-ia/">Voir le Référent IA{A}</a></article></div>'
+        f'<p class="support-line">Tous les tarifs sont détaillés sur <a href="/offres/#tarifs">une seule page</a>. {TVA_MENTION}. Après l’intervention, les participants gardent un suivi gratuit et sans limite de durée sur les usages travaillés.</p></div></section>')
+
+CLIENTS_LIGNE = ('<section class="client-line"><div class="wrap"><p><span>Ils m’ont confié leurs équipes, en direct ou via des organismes partenaires :</span> '
+        'LVMH · Cartier · Fédération Française de Football · Carrefour · Canal+ · France Télévisions · clients publics</p></div></section>')
+
+ORIENT_BAS = ORIENT_HOME.replace("Une minute pour y voir clair", "Pas le temps d’un appel ?").replace("<h2>Quelle approche vous correspond ?</h2>", "<h2>Quatre questions pour savoir par où commencer</h2>")
+
+HOME = f"""
+<header class="new-hero dark"><div class="wrap hero-grid"><div><p class="eyebrow">L’IA qui transforme le travail</p>
+<h1>Vos équipes utilisent l’IA dans leur travail réel. <strong>Vous mesurez ce qui change.</strong></h1>
+<p class="lede">Pour les dirigeants et DRH de PME et ETI. Nous partons de deux ou trois tâches qui vous coûtent du temps, nous accompagnons vos équipes jusqu’à l’usage quotidien, et nous faisons le bilan chiffré à 90 jours.</p>
+<div class="actions"><a class="btn gold" href="{CALENDLY}"{EXT}>Échanger 30 minutes avec Frédéric (offert){A}</a><a class="textlink" href="/offres/#tarifs">Voir les tarifs{A}</a></div>
+<p class="hero-note">Agenda en ligne, visio ou téléphone. Sans engagement, sans préparation.</p></div>
+<aside class="work-note"><p class="micro">Ce que vous voyez, et quand</p><h2>Des résultats dès le premier jour, un bilan à 90 jours.</h2><dl><dt>Jour 1</dt><dd>Chaque participant repart avec deux cas d’usage de son poste et un usage testé sur une tâche réelle.</dd><dt>J+30</dt><dd>Point sur ce qui est vraiment utilisé et ce qui bloque.</dd><dt>J+60</dt><dd>Premier bilan chiffré par rapport au point de départ.</dd><dt>J+90</dt><dd>Bilan d’adoption, et corrections sans frais si notre accompagnement est en cause.</dd></dl></aside></div></header>
+{PREUVES}
+{CLIENTS_LIGNE}
+{DECU}
+<section class="chapter"><div class="wrap"><p class="eyebrow">Ce sur quoi vous pouvez compter</p><h2>Un calendrier, et un engagement écrit</h2>{FRISE}{ENGAGEMENT}</div></section>
+{HOME_CASES.replace('<section class="chapter">', '<section class="chapter tint">', 1)}
+{SITUATIONS}
+<section class="chapter tint"><div class="wrap media-split"><figure><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit sur scène lors d’une masterclass sur les compétences humaines" width="1100" height="994" loading="lazy"></figure><div><p class="eyebrow">Qui vous accompagne</p><h2>Un ancien dirigeant, un seul interlocuteur</h2><p class="lede">Frédéric Zammit a dirigé un réseau de 12 points de vente puis trois restaurants avant d’accompagner les équipes. Depuis 13 ans, environ 1 300 personnes formées en IA et soft skills. Vous l’avez en direct, du premier échange au bilan.</p><blockquote class="bio-quote">« Il vaut mieux retarder un projet que lancer une démarche qui n’a pas les conditions pour réussir. »</blockquote><a class="textlink" href="/a-propos/">Voir le parcours de Frédéric{A}</a></div></div></section>
+{CLIENTS}
+{ORIENT_BAS}
+{cta_end("30 minutes pour savoir si nous pouvons vous aider, et vous le dire franchement si ce n’est pas le cas.", label="Échanger 30 minutes avec Frédéric (offert)")}
 """

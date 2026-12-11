@@ -19,6 +19,7 @@ NAV = [
     ("/pour-qui/", "Pour qui"),
     ("/cas-clients/", "Cas clients"),
     ("/a-propos/", "À propos"),
+    ("/offres/#tarifs", "Tarifs"),
 ]
 
 
@@ -48,7 +49,7 @@ JSONLD = ('<script type="application/ld+json">{"@context":"https://schema.org","
 def nav_links(current):
     out = []
     for href, label in NAV:
-        cur = ' aria-current="page"' if current.startswith(href) else ""
+        cur = ' aria-current="page"' if current.startswith(href) and '#' not in href else ""
         out.append(f'<a class="nav-link" href="{href}"{cur}>{label}</a>')
     return "".join(out)
 
