@@ -79,3 +79,10 @@ body:has(#formations:target) .skip[href="#formations"]{display:block}body:has(#f
 .orient-reset{background:none;border:0;padding:0;cursor:pointer;margin-top:10px;font:inherit}
 .offert-callout{margin:0 0 22px}
 .offert-callout .btn{margin:6px 14px 0 0}
+/* ---- Photos ---- */
+.media-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.media-split figure,.wide-photo{margin:0}
+.media-split img,.wide-photo img{width:100%;height:auto;border-radius:10px;display:block;box-shadow:0 10px 30px rgba(15,45,84,.15)}
+.portrait-split{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);margin-bottom:28px}
+.wide-photo{max-width:560px;margin:24px 0}
+@media(max-width:800px){.media-split,.portrait-split{grid-template-columns:1fr}}

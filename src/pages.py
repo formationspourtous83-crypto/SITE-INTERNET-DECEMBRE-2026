@@ -88,7 +88,7 @@ HOME = f"""
 <article class="ux-card"><h3>DRH et responsables formation</h3><p>Faites monter les équipes en compétence sur leurs propres tâches, avec un cadre d’usage clair et une reprise au poste.</p><a class="textlink" href="/pour-qui/#drh">Voir l’approche RH{A}</a></article>
 <article class="ux-card"><h3>Managers et responsables métiers</h3><p>Transformez des essais individuels en une pratique d’équipe qui tient dans la durée.</p><a class="textlink" href="/pour-qui/#managers">Faire adopter une pratique{A}</a></article></div></div></section>
 
-<section class="chapter"><div class="wrap"><h2>Du terrain à l’IA</h2><div class="person"><img alt="Frédéric Zammit en intervention" height="96" src="/assets/frederic.webp" width="96" loading="lazy"><div><h3>Frédéric Zammit, fondateur</h3><p>13 ans de formateur, 10 ans de chef d’entreprise. « Je ne change pas les outils. Je change la façon de travailler avec eux. »</p><a class="textlink" href="/a-propos/">Voir le parcours de Frédéric{A}</a></div></div></div></section>
+<section class="chapter"><div class="wrap media-split"><figure><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit sur scène lors d’une masterclass sur les compétences humaines" width="1100" height="994" loading="lazy"></figure><div><p class="eyebrow">Qui vous accompagne</p><h2>Du terrain à l’IA</h2><p class="lede">Frédéric Zammit, fondateur de Mind Impact : 13 ans de formateur, 10 ans de chef d’entreprise.</p><blockquote class="bio-quote">« Je ne change pas les outils. Je change la façon de travailler avec eux. »</blockquote><a class="textlink" href="/a-propos/">Voir le parcours de Frédéric{A}</a></div></div></section>
 {cta_end()}
 """
 
@@ -245,11 +245,12 @@ EXEMPLES = f"""
 # ---------------------------------------------------------------- À propos
 APROPOS = f"""
 {route_head("À propos", "Frédéric Zammit", "Fondateur de Mind Impact. Formateur, ancien dirigeant opérationnel, mentaliste et conférencier.")}
-<section class="chapter"><div class="wrap"><h2>Du terrain à l’IA</h2><div class="person"><img alt="Frédéric Zammit en intervention" height="96" src="/assets/frederic.webp" width="96"><div><blockquote class="bio-quote">Je ne viens pas de l’IA pour parler de technologie. Je viens du terrain pour aider les équipes à changer leur manière de travailler.</blockquote></div></div>
+<section class="chapter"><div class="wrap"><h2>Du terrain à l’IA</h2><div class="media-split portrait-split"><figure><img src="/assets/frederic-portrait.webp" alt="Portrait de Frédéric Zammit, fondateur de Mind Impact" width="800" height="586"></figure><div><blockquote class="bio-quote">Je ne viens pas de l’IA pour parler de technologie. Je viens du terrain pour aider les équipes à changer leur manière de travailler.</blockquote></div></div>
 <div class="profile-copy"><p>Je suis Frédéric Zammit, fondateur et président de Mind Impact. Depuis 13 ans, je forme des équipes ; depuis 10 ans, je dirige des entreprises.</p>
 <p>Avant de former, j’ai dirigé un réseau régional de 12 points de vente, créé trois restaurants et encadré jusqu’à 25 collaborateurs. Je connais les objectifs, les priorités, les résistances au changement et la nécessité d’obtenir des résultats sans compliquer le quotidien.</p>
 <p>Je forme aujourd’hui à l’IA générative et aux compétences relationnelles : dirigeants, équipes RH et finance, managers, formateurs. Au 1er juillet 2026, j’ai animé 745 sessions, toutes thématiques confondues.</p>
 <p>Je suis aussi mentaliste et conférencier. Ce n’est pas un second métier : c’est une autre façon de comprendre l’attention, les biais et ce qui fait qu’une personne adhère réellement à une nouvelle manière de travailler.</p>
+<figure class="wide-photo"><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit en conférence" width="1100" height="994" loading="lazy"></figure>
 <p>Je suis certifié DISC et Five Behaviors, deux approches qui m’aident à accompagner la coopération et l’adoption dans les équipes.</p>
 <p>Ce que je cherche après une intervention : une pratique que votre équipe reprend sans moi, et dont elle sait juger l’utilité.</p></div>
 {SUIVI}</div></section>
