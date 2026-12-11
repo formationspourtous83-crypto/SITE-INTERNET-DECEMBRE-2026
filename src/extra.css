@@ -111,3 +111,6 @@ html,body,h1,h2,h3,h4,p,li,.route-head h1,.chapter h2,.ux-card h3,.journal-card 
 .chat-head div{flex:1;display:flex;flex-direction:column;line-height:1.3}.chat-head span{font-size:.75rem;color:#cfdbec}
 .chat-close{font:inherit;font-size:1.6rem;background:none;border:0;color:#fff;cursor:pointer;width:44px;height:44px}
 @media(max-width:520px){.chat-panel{right:12px;bottom:12px}.chat-launch{right:12px;bottom:12px}}
+.sommaire{display:flex;flex-wrap:wrap;gap:6px 18px;padding-block:14px;font-size:.85rem;font-weight:700}
+.sommaire a{min-height:44px;display:flex;align-items:center}
+.tarifs small{font-weight:500;color:var(--muted);font-size:.75rem}

@@ -14,7 +14,7 @@
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" href="/assets/favicon.webp" type="image/webp">
 <link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=20261211c">
+<link rel="stylesheet" href="/assets/style.css?v=20261211d">
 
 </head>
 <body>
@@ -23,6 +23,7 @@
 <main id="contenu">
 
 <header class="route-head"><div class="wrap"><a class="crumb" href="/">Accueil</a><p class="eyebrow">Méthode et adoption</p><h1>Nous ne commençons pas par l’IA. Nous commençons par votre travail.</h1><p class="lede">Une tâche, un test, une décision. À chaque étape, chacun sait ce qu’il fait.</p></div></header>
+<nav class="sommaire wrap" aria-label="Sommaire de la page"><a href="#diagnostiquer">Les six étapes</a><a href="#leviers">Leviers humains</a><a href="#reticences">Collaborateurs réticents</a><a href="#donnees">Confidentialité</a><a href="#reglement-ia">AI Act</a><a href="#lecon">Retour d’expérience</a></nav>
 <section class="chapter"><div class="wrap"><h2>Six étapes, des rôles explicites</h2><ol class="route-map"><li><a href="/methode/#diagnostiquer"><span>01</span>Diagnostiquer</a></li><li><a href="/methode/#former"><span>02</span>Former</a></li><li><a href="/methode/#experimenter"><span>03</span>Expérimenter</a></li><li><a href="/methode/#mettre-en-oeuvre"><span>04</span>Mettre en œuvre</a></li><li><a href="/methode/#adopter"><span>05</span>Adopter</a></li><li><a href="/methode/#mesurer"><span>06</span>Mesurer</a></li></ol>
 <ol class="handoffs">
 <li id="diagnostiquer"><div><h3>Diagnostiquer</h3><p>Frédéric et le référent observent la tâche, rencontrent les personnes qui la font et repèrent les irritants. Le dirigeant choisit la priorité et le point de comparaison.</p></div></li>
@@ -60,13 +61,13 @@
 <section class="ux-end dark"><div class="wrap"><h2>Identifions en 30 minutes où l’IA peut améliorer le travail de vos équipes.</h2><p>Laissez votre numéro : Frédéric vous rappelle dans la journée (jours ouvrés) pour convenir d’un échange de 30 minutes offert. Sans engagement.</p><div class="actions"><a class="btn gold" href="/rappel/">Être rappelé dans la journée <span aria-hidden="true">↗</span></a><a class="textlink on-dark" href="/contact/?motif=Audit Flash offert (30 min)">Vous préférez écrire ? Formulaire de contact <span aria-hidden="true">↗</span></a></div></div></section>
 
 </main>
-<footer class="ux-footer"><div class="wrap"><div><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81" loading="lazy"></a><p><strong>L’IA qui transforme le travail.</strong></p><p>Butry-sur-Oise (Val-d’Oise) · Île-de-France · Partout en France</p><p><a href="mailto:frederic@mindimpact.fr">frederic@mindimpact.fr</a> · <a href="tel:+33620564212">06 20 56 42 12</a></p><p class="legal-mini">Déclaration d’activité enregistrée sous le numéro 11950875095 auprès du préfet de région d’Île-de-France. Cet enregistrement ne vaut pas agrément de l’État. Prix indiqués : TVA non applicable, art. 293 B du CGI.</p></div><nav aria-label="Informations et contact"><a href="/audit-flash/">Audit Flash offert</a><a href="/audit-approfondi/">Audit approfondi</a><a href="/parcours-adoption/">Parcours d’adoption</a><a href="/formations/">Formations-action</a><a href="/referent-ia/">Référent IA</a><a href="/conferences/">Conférences</a><a href="/orientation/">Trouver mon offre</a><a href="/faq/">Questions fréquentes</a><a href="/contact/">Contact</a><a href="/cgv/">CGV</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a><a href="https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-zammit" rel="noopener">LinkedIn</a></nav></div></footer>
+<footer class="ux-footer"><div class="wrap"><div><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81" loading="lazy"></a><p><strong>L’IA qui transforme le travail.</strong></p><p>Butry-sur-Oise (Val-d’Oise) · Île-de-France · Partout en France</p><p><a href="mailto:frederic@mindimpact.fr">frederic@mindimpact.fr</a> · <a href="tel:+33620564212">06 20 56 42 12</a></p><p class="legal-mini">Déclaration d’activité enregistrée sous le numéro 11950875095 auprès du préfet de région d’Île-de-France. Cet enregistrement ne vaut pas agrément de l’État. Prix indiqués : TVA non applicable, art. 293 B du CGI.</p></div><nav aria-label="Informations et contact"><a href="/audit-flash/">Audit Flash offert</a><a href="/audit-approfondi/">Audit approfondi</a><a href="/formations/">Formation IA</a><a href="/parcours-adoption/">Accompagnement IA</a><a href="/referent-ia/">Référent IA</a><a href="/conferences/">Conférences</a><a href="/orientation/">Trouver mon offre</a><a href="/faq/">Questions fréquentes</a><a href="/contact/">Contact</a><a href="/cgv/">CGV</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a><a href="https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-zammit" rel="noopener">LinkedIn</a></nav></div></footer>
 <script>
 document.querySelector('.ux-mobile')?.addEventListener('click',e=>{if(e.target.closest('a'))e.currentTarget.open=false});
 const sel=document.querySelector('select[name=motif]');
 const m=new URLSearchParams(location.search).get('motif');
 if(sel&&m&&[...sel.options].some(o=>o.value===m))sel.value=m;
 </script>
-<script src="/assets/chat.js?v=20261211c" defer></script>
+<script src="/assets/chat.js?v=20261211d" defer></script>
 </body>
 </html>
