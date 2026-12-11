@@ -29,7 +29,7 @@ PAGES = [
     ("/cas-clients/", "Cas clients : résultats d’accompagnements IA en entreprise | Mind Impact",
      "Cinq missions réalisées par Mind Impact en PME, industrie, réseau automobile et cabinet de conseil, avec leurs résultats mesurés.", P.CAS, False),
     ("/a-propos/", "Frédéric Zammit, fondateur de Mind Impact | Mind Impact",
-     "Formateur depuis 13 ans, environ 1 300 personnes formées en IA et soft skills, ancien dirigeant de 12 points de vente, conférencier : le parcours de Frédéric Zammit.", P.APROPOS, False),
+     "Formateur depuis 13 ans, 1 350 personnes formées à l’IA, ancien dirigeant de 12 points de vente, conférencier : le parcours de Frédéric Zammit.", P.APROPOS, False),
     ("/conferences/", "Conférences sur l’IA et le travail pour entreprises et événements | Mind Impact",
      "Conférences de Frédéric Zammit sur l’IA au travail : transformations des métiers, dirigeants, adoption responsable, opportunités en PME.", P.CONFERENCES, False),
     ("/orientation/", "Trouver l’offre IA adaptée à votre entreprise en 3 questions | Mind Impact",
@@ -40,6 +40,9 @@ PAGES = [
     ("/rappel/", "Être rappelé dans la journée : Audit Flash offert de 30 minutes | Mind Impact",
      "Laissez votre numéro : Frédéric Zammit vous rappelle dans la journée (jours ouvrés) pour un échange offert de 30 minutes sur l’IA dans votre entreprise.", P.RAPPEL, False),
     ("/merci/", "Demande envoyée | Mind Impact", "Votre demande a bien été envoyée.", P.MERCI, False),
+    ("/guides/", "Guides gratuits : l’IA pour les PME, les dirigeants, les financiers et les avocats | Mind Impact",
+     "Quatre guides PDF gratuits : 10 usages concrets de l’IA, les précautions pour protéger vos données et une première action à tester dès demain.", P.GUIDES, False),
+    ("/merci-guide/", "Votre guide est prêt | Mind Impact", "Téléchargez votre guide.", P.MERCI_GUIDE, False),
     ("/merci-rappel/", "Demande de rappel envoyée | Mind Impact", "Votre demande de rappel a bien été envoyée.", P.MERCI_RAPPEL, False),
     ("/erreur-envoi/", "Erreur d’envoi | Mind Impact", "Votre demande n’a pas pu être envoyée.", P.ERREUR, False),
     ("/cgv/", "Conditions générales de vente | Mind Impact", "Conditions générales de vente des prestations de formation et d’accompagnement IA de Mind Impact.", L.CGV, False),
@@ -47,7 +50,7 @@ PAGES = [
     ("/confidentialite/", "Politique de confidentialité | Mind Impact", "Données personnelles collectées par mindimpact.fr et vos droits.", L.CONFIDENTIALITE, False),
     ("/cookies/", "Cookies | Mind Impact", "Le site mindimpact.fr n’utilise aucun cookie de mesure d’audience ni de publicité.", L.COOKIES, False),
 ]
-NOINDEX = {"/merci/", "/merci-rappel/", "/erreur-envoi/"}
+NOINDEX = {"/merci/", "/merci-rappel/", "/erreur-envoi/", "/merci-guide/"}
 
 for path, title, desc, body, home in PAGES:
     html = page(path, title, desc, body, home)
@@ -72,4 +75,7 @@ css = (ROOT / "src/base.css").read_text() + "\n" + (ROOT / "src/extra.css").read
 urls = "".join(f"<url><loc>{SITE_URL}{p}</loc></url>" for p, *_ in PAGES if p not in NOINDEX)
 (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
 (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
+import subprocess
+subprocess.run([sys.executable, str(ROOT / "src/make_guides.py")], check=True)
+subprocess.run(["node", str(ROOT / "src/guides_pdf.js")], check=True)
 print(f"{len(PAGES)+1} pages générées dans {OUT}")

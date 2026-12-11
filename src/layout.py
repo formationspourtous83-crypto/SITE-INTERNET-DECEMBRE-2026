@@ -74,7 +74,7 @@ def page(path, title, description, body, home=False):
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" href="/assets/favicon.webp" type="image/webp">
 <link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=20261211d">
+<link rel="stylesheet" href="/assets/style.css?v=20261211e">
 {JSONLD if home else ""}
 </head>
 <body{body_class}>
@@ -83,14 +83,14 @@ def page(path, title, description, body, home=False):
 <main id="contenu">
 {body}
 </main>
-<footer class="ux-footer"><div class="wrap"><div><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81" loading="lazy"></a><p><strong>L’IA qui transforme le travail.</strong></p><p>Butry-sur-Oise (Val-d’Oise) · Île-de-France · Partout en France</p><p><a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="tel:{PHONE_LINK}">{PHONE_DISPLAY}</a></p><p class="legal-mini">Déclaration d’activité enregistrée sous le numéro {NDA} auprès du préfet de région d’Île-de-France. Cet enregistrement ne vaut pas agrément de l’État. Prix indiqués : {TVA_MENTION}.</p></div><nav aria-label="Informations et contact"><a href="/audit-flash/">Audit Flash offert</a><a href="/audit-approfondi/">Audit approfondi</a><a href="/formations/">Formation IA</a><a href="/parcours-adoption/">Accompagnement IA</a><a href="/referent-ia/">Référent IA</a><a href="/conferences/">Conférences</a><a href="/orientation/">Trouver mon offre</a><a href="/faq/">Questions fréquentes</a><a href="/contact/">Contact</a><a href="/cgv/">CGV</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a><a href="{LINKEDIN}" rel="noopener">LinkedIn</a></nav></div></footer>
+<footer class="ux-footer"><div class="wrap"><div><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81" loading="lazy"></a><p><strong>L’IA qui transforme le travail.</strong></p><p>Butry-sur-Oise (Val-d’Oise) · Île-de-France · Partout en France</p><p><a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="tel:{PHONE_LINK}">{PHONE_DISPLAY}</a></p><p class="legal-mini">Déclaration d’activité enregistrée sous le numéro {NDA} auprès du préfet de région d’Île-de-France. Cet enregistrement ne vaut pas agrément de l’État. Prix indiqués : {TVA_MENTION}.</p></div><nav aria-label="Informations et contact"><a href="/audit-flash/">Audit Flash offert</a><a href="/audit-approfondi/">Audit approfondi</a><a href="/formations/">Formation IA</a><a href="/parcours-adoption/">Accompagnement IA</a><a href="/referent-ia/">Référent IA</a><a href="/conferences/">Conférences</a><a href="/orientation/">Trouver mon offre</a><a href="/guides/">Guides gratuits</a><a href="/faq/">Questions fréquentes</a><a href="/contact/">Contact</a><a href="/cgv/">CGV</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a><a href="{LINKEDIN}" rel="noopener">LinkedIn</a></nav></div></footer>
 <script>
 document.querySelector('.ux-mobile')?.addEventListener('click',e=>{{if(e.target.closest('a'))e.currentTarget.open=false}});
 const sel=document.querySelector('select[name=motif]');
 const m=new URLSearchParams(location.search).get('motif');
 if(sel&&m&&[...sel.options].some(o=>o.value===m))sel.value=m;
 </script>
-<script src="/assets/chat.js?v=20261211d" defer></script>
+<script src="/assets/chat.js?v=20261211e" defer></script>
 </body>
 </html>
 """

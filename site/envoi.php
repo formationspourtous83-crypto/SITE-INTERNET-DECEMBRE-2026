@@ -16,6 +16,9 @@ function champ($nom, $max = 500) {
 $email = champ('email', 254);
 $motif = champ('motif', 120);
 $rappel = (strpos($motif, 'Rappel') === 0);
+$guides = ['pme', 'dirigeants', 'financiers', 'avocats'];
+$guide = in_array(champ('guide', 20), $guides, true) ? champ('guide', 20) : '';
+if ($guide !== '') { $motif = 'Guide téléchargé : ' . $guide; }
 if ($rappel) {
     // Demande de rappel : nom et téléphone obligatoires, e-mail facultatif.
     if (champ('nom', 120) === '' || !preg_match('/^[0-9 +().-]{6,30}$/', champ('telephone', 30))) { header('Location: /erreur-envoi/'); exit; }
@@ -31,6 +34,7 @@ $lignes = [
   'Taille'     => champ('taille', 60),
   'Téléphone'  => champ('telephone', 30),
   'Créneau préféré' => champ('creneau', 40),
+  'Accepte d’être recontacté' => ($guide !== '' ? (champ('recontact', 5) === 'oui' ? 'OUI' : 'non, ne pas relancer') : ''),
 ];
 $corps = "Nouvelle demande depuis mindimpact.fr\n\n";
 foreach ($lignes as $k => $v) { if ($v !== '') $corps .= "$k : $v\n"; }
@@ -43,5 +47,6 @@ $entetes = "From: Site Mind Impact <$expediteur>\r\n"
          . "Content-Type: text/plain; charset=UTF-8\r\n";
 
 $ok = mail($destinataire, $sujet, $corps, $entetes);
+if ($guide !== '') { header('Location: /merci-guide/?g=' . $guide); exit; } // le guide est remis même si l'e-mail interne échoue
 header('Location: ' . ($ok ? ($rappel ? '/merci-rappel/' : '/merci/') : '/erreur-envoi/'));
 exit;
