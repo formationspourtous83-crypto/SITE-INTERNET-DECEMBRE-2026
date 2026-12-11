@@ -37,14 +37,17 @@ PAGES = [
     ("/faq/", "Questions fréquentes | Mind Impact", "Prix, données, règlement européen sur l’IA, emploi, délais, livrables, suivi : les réponses avant de vous lancer avec Mind Impact.", P.FAQ, False),
     ("/contact/", "Contact : échange gratuit de 30 minutes | Mind Impact",
      "Demandez un échange gratuit de 30 minutes pour identifier où l’IA peut aider votre entreprise. Réponse sous deux jours ouvrés.", P.CONTACT, False),
+    ("/rappel/", "Être rappelé dans la journée : Audit Flash offert de 30 minutes | Mind Impact",
+     "Laissez votre numéro : Frédéric Zammit vous rappelle dans la journée (jours ouvrés) pour un échange offert de 30 minutes sur l’IA dans votre entreprise.", P.RAPPEL, False),
     ("/merci/", "Demande envoyée | Mind Impact", "Votre demande a bien été envoyée.", P.MERCI, False),
+    ("/merci-rappel/", "Demande de rappel envoyée | Mind Impact", "Votre demande de rappel a bien été envoyée.", P.MERCI_RAPPEL, False),
     ("/erreur-envoi/", "Erreur d’envoi | Mind Impact", "Votre demande n’a pas pu être envoyée.", P.ERREUR, False),
     ("/cgv/", "Conditions générales de vente | Mind Impact", "Conditions générales de vente des prestations de formation et d’accompagnement IA de Mind Impact.", L.CGV, False),
     ("/mentions-legales/", "Mentions légales | Mind Impact", "Mentions légales du site mindimpact.fr.", L.MENTIONS, False),
     ("/confidentialite/", "Politique de confidentialité | Mind Impact", "Données personnelles collectées par mindimpact.fr et vos droits.", L.CONFIDENTIALITE, False),
     ("/cookies/", "Cookies | Mind Impact", "Le site mindimpact.fr n’utilise aucun cookie de mesure d’audience ni de publicité.", L.COOKIES, False),
 ]
-NOINDEX = {"/merci/", "/erreur-envoi/"}
+NOINDEX = {"/merci/", "/merci-rappel/", "/erreur-envoi/"}
 
 for path, title, desc, body, home in PAGES:
     html = page(path, title, desc, body, home)

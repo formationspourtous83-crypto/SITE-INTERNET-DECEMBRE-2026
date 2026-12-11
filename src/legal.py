@@ -34,22 +34,21 @@ MENTIONS = wrap("Mentions légales", "Éditeur, hébergement et conditions d’u
 
 CONFIDENTIALITE = wrap("Politique de confidentialité", "Quelles données nous collectons, pourquoi, et quels sont vos droits.", f"""
 <section><h3>1. Responsable du traitement</h3><p>MIND IMPACT SASU, {ADRESSE}, représentée par son président, Frédéric Zammit. Contact : {MAIL}.</p></section>
-<section><h3>2. Données collectées</h3><p>Le site collecte uniquement les données que vous saisissez dans le formulaire de contact : adresse électronique et motif (obligatoires) ; message, nom, entreprise, fonction, taille de l’entreprise et téléphone (facultatifs).</p>
+<section><h3>2. Données collectées</h3><p>Le site collecte uniquement les données que vous saisissez dans ses deux formulaires. Formulaire de contact : adresse électronique et motif (obligatoires) ; message, nom, entreprise, fonction, taille de l’entreprise et téléphone (facultatifs). Demande de rappel : nom et téléphone (obligatoires) ; entreprise, créneau préféré et message (facultatifs).</p>
 <p>Le serveur de l’hébergeur enregistre aussi des journaux techniques (adresse IP, date, page demandée) nécessaires à la sécurité et au fonctionnement du site.</p></section>
-<section><h3>3. Finalités et bases légales</h3><ul><li><strong>Répondre à votre demande</strong> et organiser un échange : mesures précontractuelles ou intérêt légitime à répondre aux sollicitations professionnelles.</li>
+<section><h3>3. Finalités et bases légales</h3><ul><li><strong>Répondre à votre demande</strong>, vous rappeler et organiser un échange : mesures précontractuelles ou intérêt légitime à répondre aux sollicitations professionnelles.</li>
 <li><strong>Suivre la relation commerciale</strong> si une mission est engagée : exécution du contrat.</li>
 <li><strong>Sécurité du site</strong> : intérêt légitime.</li></ul><p>Le site ne propose pas d’inscription à une lettre d’information et n’utilise pas vos données à des fins publicitaires.</p></section>
 <section><h3>4. Destinataires</h3><p>Les données sont destinées à MIND IMPACT. Le formulaire est traité directement sur le serveur de l’hébergeur (Hostinger) et transmis par e-mail à MIND IMPACT, sans service tiers de formulaire. Les données ne sont ni vendues ni louées.</p></section>
 <section><h3>5. Durée de conservation</h3><ul><li>Demande sans suite : jusqu’à trois ans après le dernier contact.</li><li>Clients : durée de la relation, puis archivage selon les obligations légales (dix ans pour les pièces comptables).</li><li>Journaux techniques : selon la politique de l’hébergeur.</li></ul></section>
-<section><h3>6. Prise de rendez-vous en ligne</h3><p>Les boutons « Réserver mon Audit Flash offert » ouvrent la page de réservation de Frédéric Zammit sur Calendly, un service tiers. Les informations saisies sur Calendly sont traitées selon la politique de confidentialité de Calendly et peuvent être hébergées hors de l’Union européenne. Si vous préférez, utilisez le formulaire de contact, traité uniquement sur le serveur de notre hébergeur.</p></section>
-<section><h3>7. Hébergement</h3><p>L’hébergeur Hostinger est établi à Chypre, dans l’Union européenne.</p></section>
-<section><h3>8. Vos droits</h3><p>Vous disposez des droits d’accès, de rectification, d’effacement, de limitation, d’opposition et de portabilité, ainsi que du droit de définir des directives sur le sort de vos données après votre décès. Pour les exercer, écrivez à {MAIL}. Réponse sous un mois.</p>
+<section><h3>6. Hébergement</h3><p>L’hébergeur Hostinger est établi à Chypre, dans l’Union européenne.</p></section>
+<section><h3>7. Vos droits</h3><p>Vous disposez des droits d’accès, de rectification, d’effacement, de limitation, d’opposition et de portabilité, ainsi que du droit de définir des directives sur le sort de vos données après votre décès. Pour les exercer, écrivez à {MAIL}. Réponse sous un mois.</p>
 <p>Vous pouvez introduire une réclamation auprès de la CNIL, 3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07 — <a href="https://www.cnil.fr">www.cnil.fr</a>.</p></section>
-<section><h3>9. Sécurité</h3><p>Le site est servi en HTTPS. L’accès aux données est limité à MIND IMPACT. N’envoyez pas de données sensibles ou confidentielles dans le formulaire.</p></section>
+<section><h3>8. Sécurité</h3><p>Le site est servi en HTTPS. L’accès aux données est limité à MIND IMPACT. N’envoyez pas de données sensibles ou confidentielles dans le formulaire.</p></section>
 """)
 
 COOKIES = wrap("Cookies", "Ce site ne dépose aucun cookie de mesure d’audience ni de publicité.", f"""
-<section><h3>1. Cookies utilisés</h3><p>Le site mindimpact.fr n’utilise aucun cookie de mesure d’audience, de publicité ou de réseau social, et ne charge aucun contenu tiers. La réservation sur Calendly s’ouvre dans un nouvel onglet, hors de ce site. C’est pourquoi aucun bandeau de consentement ne s’affiche.</p></section>
+<section><h3>1. Cookies utilisés</h3><p>Le site mindimpact.fr n’utilise aucun cookie de mesure d’audience, de publicité ou de réseau social, et ne charge aucun contenu tiers. C’est pourquoi aucun bandeau de consentement ne s’affiche.</p></section>
 <section><h3>2. Cookies techniques de l’hébergeur</h3><p>L’hébergeur peut déposer des cookies strictement nécessaires à la sécurité et au fonctionnement du serveur. Ils sont exemptés de consentement.</p></section>
 <section><h3>3. Évolutions</h3><p>Si un outil soumis à consentement est ajouté, un bandeau vous permettra d’accepter ou de refuser aussi simplement, et cette page sera mise à jour.</p></section>
 <section><h3>4. Contact</h3><p>MIND IMPACT SASU — {MAIL}</p></section>

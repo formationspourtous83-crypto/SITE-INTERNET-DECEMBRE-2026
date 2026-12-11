@@ -15,7 +15,12 @@ function champ($nom, $max = 500) {
 }
 $email = champ('email', 254);
 $motif = champ('motif', 120);
-if (!filter_var($email, FILTER_VALIDATE_EMAIL) || $motif === '') { header('Location: /erreur-envoi/'); exit; }
+$rappel = (strpos($motif, 'Rappel') === 0);
+if ($rappel) {
+    // Demande de rappel : nom et téléphone obligatoires, e-mail facultatif.
+    if (champ('nom', 120) === '' || !preg_match('/^[0-9 +().-]{6,30}$/', champ('telephone', 30))) { header('Location: /erreur-envoi/'); exit; }
+    if ($email !== '' && !filter_var($email, FILTER_VALIDATE_EMAIL)) { $email = ''; }
+} elseif (!filter_var($email, FILTER_VALIDATE_EMAIL) || $motif === '') { header('Location: /erreur-envoi/'); exit; }
 
 $lignes = [
   'Motif'      => $motif,
@@ -25,17 +30,18 @@ $lignes = [
   'Fonction'   => champ('fonction', 120),
   'Taille'     => champ('taille', 60),
   'Téléphone'  => champ('telephone', 30),
+  'Créneau préféré' => champ('creneau', 40),
 ];
 $corps = "Nouvelle demande depuis mindimpact.fr\n\n";
 foreach ($lignes as $k => $v) { if ($v !== '') $corps .= "$k : $v\n"; }
 $corps .= "\nMessage :\n" . champ('message', 4000) . "\n";
 
-$sujet = '=?UTF-8?B?' . base64_encode('Mind Impact : nouvelle demande (' . $motif . ')') . '?=';
+$sujet = '=?UTF-8?B?' . base64_encode($rappel ? 'Mind Impact : RAPPEL à faire dans la journée (' . champ('nom', 120) . ')' : 'Mind Impact : nouvelle demande (' . $motif . ')') . '?=';
 $entetes = "From: Site Mind Impact <$expediteur>\r\n"
-         . "Reply-To: $email\r\n"
+         . ($email !== '' ? "Reply-To: $email\r\n" : '')
          . "MIME-Version: 1.0\r\n"
          . "Content-Type: text/plain; charset=UTF-8\r\n";
 
 $ok = mail($destinataire, $sujet, $corps, $entetes);
-header('Location: ' . ($ok ? '/merci/' : '/erreur-envoi/'));
+header('Location: ' . ($ok ? ($rappel ? '/merci-rappel/' : '/merci/') : '/erreur-envoi/'));
 exit;

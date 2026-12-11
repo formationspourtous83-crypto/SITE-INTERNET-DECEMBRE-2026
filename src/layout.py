@@ -5,11 +5,11 @@ EMAIL = "frederic@mindimpact.fr"
 PHONE_DISPLAY = "06 20 56 42 12"
 PHONE_LINK = "+33620564212"
 LINKEDIN = "https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-zammit"
-CALENDLY = "https://calendly.com/fredericzammit"
+CALENDLY = "/rappel/"  # demande de rappel (Calendly retiré le 11/12/2026)
 GOOGLE_AVIS = "https://share.google/YVmVzQCQNypN4243W"
 NDA = "11950875095"
 TVA_MENTION = "TVA non applicable, art. 293 B du CGI"
-EXT = ' target="_blank" rel="noopener"'
+EXT = ""
 
 ARROW = ' <span aria-hidden="true">↗</span>'
 
@@ -24,8 +24,8 @@ NAV = [
 
 
 def cta_end(title="Identifions en 30 minutes où l’IA peut améliorer le travail de vos équipes.",
-            text="Choisissez directement un créneau de 30 minutes avec Frédéric, en visio ou par téléphone. Gratuit et sans engagement.",
-            motif=None, label="Réserver mon Audit Flash offert"):
+            text="Laissez votre numéro : Frédéric vous rappelle dans la journée (jours ouvrés) pour convenir d’un échange de 30 minutes offert. Sans engagement.",
+            motif=None, label="Être rappelé dans la journée"):
     href = "/contact/?motif=" + (motif or "Audit Flash offert (30 min)")
     return (f'<section class="ux-end dark"><div class="wrap"><h2>{title}</h2><p>{text}</p>'
             f'<div class="actions"><a class="btn gold" href="{CALENDLY}"{EXT}>{label}{ARROW}</a>'
@@ -78,7 +78,7 @@ def page(path, title, description, body, home=False):
 </head>
 <body{body_class}>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="ux-bar"><div class="wrap ux-nav"><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81"></a><nav aria-label="Navigation principale" class="ux-desktop">{nav_links(path)}</nav><a class="btn ux-primary" href="{CALENDLY}"{EXT}>Audit Flash offert 30 min{ARROW}</a><details class="ux-mobile"><summary>Menu</summary><nav aria-label="Navigation mobile">{nav_links(path)}<a class="nav-link" href="/contact/">Contact</a></nav></details></div></header>
+<header class="ux-bar"><div class="wrap ux-nav"><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81"></a><nav aria-label="Navigation principale" class="ux-desktop">{nav_links(path)}</nav><a class="btn ux-primary" href="{CALENDLY}"{EXT}>Être rappelé{ARROW}</a><details class="ux-mobile"><summary>Menu</summary><nav aria-label="Navigation mobile">{nav_links(path)}<a class="nav-link" href="/contact/">Contact</a></nav></details></div></header>
 <main id="contenu">
 {body}
 </main>

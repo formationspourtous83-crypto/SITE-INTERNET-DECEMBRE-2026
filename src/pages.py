@@ -125,7 +125,7 @@ HOME = f"""
 <header class="new-hero dark"><div class="wrap hero-grid"><div><p class="eyebrow">Pour les dirigeants de TPE et PME</p>
 <h1>L’IA qui transforme <strong>le travail.</strong></h1>
 <p class="lede">Mind Impact aide les entreprises à intégrer durablement l’IA dans leur fonctionnement, de la décision du dirigeant jusqu’à son adoption par les équipes. Nous ne nous contentons pas de former à ChatGPT : nous transformons les méthodes de travail, avec un accompagnement humain et des résultats mesurés.</p>
-<div class="actions"><a class="btn gold" href="{CALENDLY}"{EXT}>Réserver mon Audit Flash offert{A}</a><a class="textlink" href="/audit-approfondi/">Découvrir l’Audit approfondi{A}</a></div></div>
+<div class="actions"><a class="btn gold" href="{CALENDLY}"{EXT}>Être rappelé dans la journée{A}</a><a class="textlink" href="/audit-approfondi/">Découvrir l’Audit approfondi{A}</a></div></div>
 <aside class="work-note"><p class="micro">Exemple · Relances de devis</p><h2>Avant d’automatiser, vérifiez que le travail s’améliore.</h2><dl><dt>Ce que l’IA prépare</dt><dd>Un brouillon à partir du dernier échange autorisé.</dd><dt>Ce que l’équipe garde</dt><dd>La vérification du contexte, du destinataire et de l’envoi.</dd><dt>Ce que l’on compare</dt><dd>Le temps total et les corrections, avant et après l’essai.</dd></dl></aside></div></header>
 {PREUVES}
 <section class="chapter"><div class="wrap"><p class="eyebrow">Le constat</p><h2>Vous utilisez déjà l’IA. Votre façon de travailler a-t-elle changé ?</h2>
@@ -404,7 +404,7 @@ FAQ = f"""
 {faq("Quand une demande devient-elle une nouvelle mission ?", "Une nouvelle équipe à former, un nouvel usage à déployer ou une migration dépassent le suivi gratuit. Frédéric vous le signale et propose un devis avant tout travail facturable.")}
 {faq("Quelle différence avec le Référent IA ?", "Le suivi gratuit répond aux questions des participants. Le Référent IA, à 490 € par mois, ajoute un pilotage planifié : une visio stratégique de 60 minutes, un plan d’action, de la veille et l’amélioration des usages, jusqu’à 2 h 30 par mois. Le suivi ne remplace pas non plus le bilan de résultats à 90 jours.")}
 </section>
-<a class="btn" href="{CALENDLY}"{EXT}>Réserver mon Audit Flash offert{A}</a></div></section>
+<a class="btn" href="{CALENDLY}"{EXT}>Être rappelé dans la journée{A}</a></div></section>
 """
 
 # ---------------------------------------------------------------- Contact
@@ -413,7 +413,7 @@ MOTIFS = ["Découvrir l’IA pour mon entreprise", "Audit approfondi", "Amélior
           "Demander un suivi après intervention", "Autre demande"]
 CONTACT = f"""
 {route_head("Contact", "Demander un échange gratuit de 30 min", "Pour savoir où l’IA peut aider votre entreprise ou parler d’une tâche précise. Sans engagement.")}
-<section class="chapter"><div class="wrap"><div class="ux-callout offert-callout"><strong>Le plus simple : choisissez votre créneau</strong><p>Réservez directement 30 minutes avec Frédéric dans son agenda, en visio ou par téléphone.</p><a class="btn gold" href="{CALENDLY}"{EXT}>Réserver mon Audit Flash offert{A}</a></div>
+<section class="chapter"><div class="wrap"><div class="ux-callout offert-callout"><strong>Le plus simple : être rappelé</strong><p>Laissez votre nom et votre numéro. Frédéric vous rappelle dans la journée (jours ouvrés) pour convenir ensemble d’un rendez-vous.</p><a class="btn gold" href="{CALENDLY}"{EXT}>Être rappelé dans la journée{A}</a></div>
 <h2>Ou envoyez votre demande</h2><div class="contact-grid"><div class="contact-top form-light">
 <p class="contact-expect"><strong>Premier retour sous deux jours ouvrés.</strong> Frédéric vous propose ensuite un créneau.</p>
 <form action="/envoi.php" method="post" aria-describedby="note-formulaire">
@@ -556,12 +556,12 @@ ORIENT_WIDGET = """
 <script>
 (()=>{const root=document.querySelector('[data-orient]');if(!root)return;
 const R={
- offert:{t:'Commencez par l’Audit Flash offert de 30 minutes',p:'Vous n’avez pas besoin d’acheter quoi que ce soit pour l’instant. Prenez 30 minutes avec Frédéric pour parler de votre activité et de vos envies : vous repartirez avec une ou deux pistes concrètes, que vous pourrez explorer seul si vous le souhaitez.',prep:'Notez deux ou trois tâches qui prennent du temps chaque semaine.',href:'__CAL__',cta:'Réserver mon Audit Flash offert',more:null},
+ offert:{t:'Commencez par l’Audit Flash offert de 30 minutes',p:'Vous n’avez pas besoin d’acheter quoi que ce soit pour l’instant. Prenez 30 minutes avec Frédéric pour parler de votre activité et de vos envies : vous repartirez avec une ou deux pistes concrètes, que vous pourrez explorer seul si vous le souhaitez.',prep:'Notez deux ou trois tâches qui prennent du temps chaque semaine.',href:'__CAL__',cta:'Être rappelé dans la journée',more:null},
  audit:{t:'L’Audit approfondi est probablement le bon point de départ',p:'Vous savez déjà quelle tâche vous coûte du temps. L’Audit approfondi l’examine de près et vous dit, en une page, ce qui mérite un test et ce qui ne vaut pas l’investissement.',prep:'Rassemblez deux ou trois exemples de cette tâche (anonymisés si besoin).',href:'__CAL__',cta:'En parler d’abord 30 minutes, gratuitement',more:['/audit-approfondi/','Voir le détail de l’Audit approfondi']},
  formation:{t:'Une formation-action par métier semble adaptée',p:'Votre priorité est la compétence de vos équipes. Une journée sur leurs propres tâches, avec une méthode de vérification, leur donne une base solide avant d’aller plus loin.',prep:'Listez les métiers concernés et le nombre de participants.',href:'__CAL__',cta:'Vérifier ensemble en 30 minutes offertes',more:['/formations/','Voir les formations']},
  parcours:{t:'Le parcours d’adoption correspond à votre situation',p:'Des usages existent déjà ou vous visez une équipe entière : l’enjeu n’est plus de découvrir l’IA, mais d’en faire une habitude partagée et mesurée.',prep:'Identifiez l’équipe pilote et la personne qui pourrait jouer le rôle de référent.',href:'__CAL__',cta:'En parler 30 minutes, gratuitement',more:['/parcours-adoption/','Voir le parcours d’adoption']},
  referent:{t:'Le Référent IA vous aidera à faire durer vos usages',p:'Vos usages sont installés. Ce qui compte maintenant, c’est de les garder vivants, de suivre les résultats et de choisir les prochains tests sans y passer vos propres journées.',prep:'Faites la liste des usages en place et de ceux qui s’essoufflent.',href:'__CAL__',cta:'En parler 30 minutes, gratuitement',more:['/referent-ia/','Voir le Référent IA']},
- solo:{t:'À votre échelle, commencez simplement',p:'Pour une ou deux personnes, un accompagnement complet n’est pas forcément rentable. L’Audit Flash offert vous permettra de repérer les usages les plus utiles ; souvent, quelques bonnes pratiques suffisent pour démarrer.',prep:'Notez les tâches que vous aimeriez alléger.',href:'__CAL__',cta:'Réserver mon Audit Flash offert',more:null}};
+ solo:{t:'À votre échelle, commencez simplement',p:'Pour une ou deux personnes, un accompagnement complet n’est pas forcément rentable. L’Audit Flash offert vous permettra de repérer les usages les plus utiles ; souvent, quelques bonnes pratiques suffisent pour démarrer.',prep:'Notez les tâches que vous aimeriez alléger.',href:'__CAL__',cta:'Être rappelé dans la journée',more:null}};
 function pick(a){
  if(a.q1==='d')return 'referent';
  if(a.q3==='a'&&a.q2!=='a')return 'solo';
@@ -575,7 +575,7 @@ form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form)
  for(const k of ['q1','q2','q3','q4'])a[k]=d.get(k);
  if(Object.values(a).some(v=>!v)){err.hidden=false;return}err.hidden=true;
  const r=R[pick(a)];
- out.innerHTML=`<p class="micro">Notre suggestion</p><h3>${r.t}</h3><p>${r.p}</p><p><strong>Pour préparer l’échange :</strong> ${r.prep}</p><div class="actions"><a class="btn gold" href="${r.href}" target="_blank" rel="noopener">${r.cta} <span aria-hidden="true">↗</span></a>${r.more?`<a class="textlink" href="${r.more[0]}">${r.more[1]} <span aria-hidden="true">↗</span></a>`:''}</div><p class="form-note">C’est une orientation, pas un devis. Si une autre solution vous convient mieux, même en dehors de Mind Impact, nous vous le dirons.</p><button type="button" class="textlink orient-reset">Refaire le questionnaire</button>`;
+ out.innerHTML=`<p class="micro">Notre suggestion</p><h3>${r.t}</h3><p>${r.p}</p><p><strong>Pour préparer l’échange :</strong> ${r.prep}</p><div class="actions"><a class="btn gold" href="${r.href}">${r.cta} <span aria-hidden="true">↗</span></a>${r.more?`<a class="textlink" href="${r.more[0]}">${r.more[1]} <span aria-hidden="true">↗</span></a>`:''}</div><p class="form-note">C’est une orientation, pas un devis. Si une autre solution vous convient mieux, même en dehors de Mind Impact, nous vous le dirons.</p><button type="button" class="textlink orient-reset">Refaire le questionnaire</button>`;
  out.hidden=false;form.hidden=true;out.querySelector('.orient-reset').onclick=()=>{form.reset();out.hidden=true;form.hidden=false;};out.scrollIntoView({behavior:'smooth',block:'start'});});
 })();
 </script>
@@ -590,13 +590,13 @@ ORIENT_HOME = f"""
 ORIENTATION = f"""
 {route_head("Trouver mon offre", "Quelle approche vous correspond ?", "Quatre questions pour savoir par où commencer. Une orientation honnête, sans engagement et sans enregistrement de vos réponses.")}
 <section class="chapter"><div class="wrap">{ORIENT_WIDGET}</div></section>
-{cta_end("Vous préférez en parler directement ?", "30 minutes offertes pour échanger sur vos envies et votre projet, sans engagement.", motif=OFFERT_MOTIF, label="Réserver mon Audit Flash offert")}
+{cta_end("Vous préférez en parler directement ?", "30 minutes offertes pour échanger sur vos envies et votre projet, sans engagement.", motif=OFFERT_MOTIF, label="Être rappelé dans la journée")}
 """
 
 OFFERT_CARD = ('<aside class="ux-callout offert-callout"><strong>Pour démarrer : l’Audit Flash offert de 30 minutes</strong>'
                '<p>Un échange gratuit avec Frédéric pour parler de vos envies, de votre projet et des tâches qui vous prennent du temps. '
                'Vous repartez avec une ou deux pistes concrètes, que vous travailliez ensuite avec nous ou non.</p>'
-               f'<a class="btn gold" href="{CALENDLY}"{EXT}>Réserver mon Audit Flash offert{A}</a> <a class="textlink" href="/audit-flash/">En savoir plus{A}</a> '
+               f'<a class="btn gold" href="{CALENDLY}"{EXT}>Être rappelé dans la journée{A}</a> <a class="textlink" href="/audit-flash/">En savoir plus{A}</a> '
                f'<a class="textlink" href="/orientation/">Ou trouver mon offre en 4 questions{A}</a></aside>')
 
 # Insertion dans l'accueil et la page offres
@@ -619,12 +619,12 @@ AUDIT_FLASH = f"""
  ("Pour qui", "Dirigeants, DRH et managers qui se posent des questions sur l’IA, avec ou sans projet défini."),
  ("Ce que nous abordons", "Votre activité, vos envies, ce que vos équipes font déjà avec l’IA, et les tâches qui vous coûtent le plus de temps."),
  ("Ce que vous emportez", "Une ou deux pistes concrètes à explorer, et un avis franc : parfois, la bonne décision est d’attendre ou d’avancer seul."),
- ("Format", "30 minutes en visio ou par téléphone, à réserver directement dans l’agenda de Frédéric."),
+ ("Format", "30 minutes en visio ou par téléphone. Laissez votre numéro : Frédéric vous rappelle dans la journée (jours ouvrés) pour fixer le rendez-vous."),
  ("Tarif", "Offert, sans engagement."),
  ("Et ensuite ?", "Si une analyse détaillée est utile, l’Audit approfondi (590 €) examine une tâche de près et vous remet une synthèse écrite. Pourquoi commencer par le dirigeant ? Parce que l’adoption de l’IA commence par l’adhésion de la direction et un cadre partagé."),
 ])}
 <p class="support-line">Pas encore sûr de ce qu’il vous faut ? <a href="/orientation/">Répondez à 4 questions</a> pour une première orientation.</p></div></section>
-{cta_end("Parlons de votre projet, simplement.", "30 minutes offertes, sans préparation particulière ni engagement.", motif=OFFERT_MOTIF, label="Réserver mon Audit Flash offert")}
+{cta_end("Parlons de votre projet, simplement.", "30 minutes offertes, sans préparation particulière ni engagement.", motif=OFFERT_MOTIF, label="Être rappelé dans la journée")}
 """
 
 
@@ -671,8 +671,8 @@ HOME = f"""
 <header class="new-hero dark"><div class="wrap hero-grid"><div><p class="eyebrow">L’IA qui transforme le travail</p>
 <h1>Vos équipes utilisent l’IA dans leur travail réel. <strong>Vous mesurez ce qui change.</strong></h1>
 <p class="lede">Pour les dirigeants et DRH de PME et ETI. Nous partons de deux ou trois tâches qui vous coûtent du temps, nous accompagnons vos équipes jusqu’à l’usage quotidien, et nous faisons le bilan chiffré à 90 jours.</p>
-<div class="actions"><a class="btn gold" href="{CALENDLY}"{EXT}>Échanger 30 minutes avec Frédéric (offert){A}</a><a class="textlink" href="/offres/#tarifs">Voir les tarifs{A}</a></div>
-<p class="hero-note">Agenda en ligne, visio ou téléphone. Sans engagement, sans préparation.</p></div>
+<div class="actions"><a class="btn gold" href="{CALENDLY}"{EXT}>Être rappelé dans la journée{A}</a><a class="textlink" href="/offres/#tarifs">Voir les tarifs{A}</a></div>
+<p class="hero-note">Frédéric vous rappelle dans la journée (jours ouvrés) pour fixer un échange de 30 minutes offert. Sans engagement, sans préparation.</p></div>
 <aside class="work-note"><p class="micro">Ce que vous voyez, et quand</p><h2>Des résultats dès le premier jour, un bilan à 90 jours.</h2><dl><dt>Jour 1</dt><dd>Chaque participant repart avec deux cas d’usage de son poste et un usage testé sur une tâche réelle.</dd><dt>J+30</dt><dd>Point sur ce qui est vraiment utilisé et ce qui bloque.</dd><dt>J+60</dt><dd>Premier bilan chiffré par rapport au point de départ.</dd><dt>J+90</dt><dd>Bilan d’adoption, et corrections sans frais si notre accompagnement est en cause.</dd></dl></aside></div></header>
 {PREUVES}
 {CLIENTS_LIGNE}
@@ -683,5 +683,31 @@ HOME = f"""
 <section class="chapter tint"><div class="wrap media-split"><figure><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit sur scène lors d’une masterclass sur les compétences humaines" width="1100" height="994" loading="lazy"></figure><div><p class="eyebrow">Qui vous accompagne</p><h2>Un ancien dirigeant, un seul interlocuteur</h2><p class="lede">Frédéric Zammit a dirigé un réseau de 12 points de vente puis trois restaurants avant d’accompagner les équipes. Depuis 13 ans, environ 1 300 personnes formées en IA et soft skills. Vous l’avez en direct, du premier échange au bilan.</p><blockquote class="bio-quote">« Il vaut mieux retarder un projet que lancer une démarche qui n’a pas les conditions pour réussir. »</blockquote><a class="textlink" href="/a-propos/">Voir le parcours de Frédéric{A}</a></div></div></section>
 {CLIENTS}
 {ORIENT_BAS}
-{cta_end("30 minutes pour savoir si nous pouvons vous aider, et vous le dire franchement si ce n’est pas le cas.", label="Échanger 30 minutes avec Frédéric (offert)")}
+{cta_end("30 minutes pour savoir si nous pouvons vous aider, et vous le dire franchement si ce n’est pas le cas.", label="Être rappelé dans la journée")}
+"""
+
+
+# ---------------------------------------------------------------- Demande de rappel
+RAPPEL = f"""
+{route_head("Audit Flash offert", "Être rappelé dans la journée", "Laissez votre nom et votre numéro. Frédéric Zammit vous rappelle dans la journée (jours ouvrés) pour convenir d’un échange de 30 minutes offert, en visio ou par téléphone.")}
+<section class="chapter"><div class="wrap"><div class="contact-grid"><div class="contact-top form-light">
+<form action="/envoi.php" method="post">
+<input type="hidden" name="motif" value="Rappel : Audit Flash offert (30 min)">
+<p class="hp" aria-hidden="true"><label>Ne pas remplir<input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></p>
+<label>Nom et prénom (obligatoire)<input autocomplete="name" maxlength="120" name="nom" required></label>
+<label>Téléphone (obligatoire)<input autocomplete="tel" maxlength="30" name="telephone" required type="tel"></label>
+<label>Entreprise (facultatif)<input autocomplete="organization" maxlength="150" name="entreprise"></label>
+<label>Quand préférez-vous être rappelé ?<select name="creneau"><option>Indifférent</option><option>Matin</option><option>Midi</option><option>Après-midi</option></select></label>
+<label>Un mot sur votre projet (facultatif)<textarea maxlength="2000" name="message" rows="3" placeholder="Exemple : nos équipes testent l’IA chacune de leur côté."></textarea></label>
+<p class="form-note">Votre numéro sert uniquement à vous rappeler. <a href="/confidentialite/">Confidentialité</a></p>
+<button class="btn gold" type="submit">Être rappelé dans la journée{A}</button></form></div>
+<aside><h3>Comment ça se passe</h3><p>1. Frédéric vous rappelle dans la journée, les jours ouvrés.<br>2. Vous convenez ensemble d’un créneau de 30 minutes.<br>3. Pendant l’échange, vous parlez de votre activité et repartez avec une ou deux pistes concrètes.</p>
+<p>Aucune proposition commerciale ne vous sera envoyée sans que vous l’ayez demandée.</p>
+<h3>Vous préférez écrire ?</h3><p><a href="/contact/">Formulaire de contact</a> · <a href="mailto:{EMAIL}">{EMAIL}</a></p></aside></div></div></section>
+"""
+
+MERCI_RAPPEL = f"""
+{route_head("Audit Flash offert", "Merci, Frédéric vous rappelle dans la journée", "Votre demande est bien arrivée. Frédéric vous rappelle dans la journée (jours ouvrés) pour convenir d’un créneau de 30 minutes.")}
+<section class="chapter"><div class="wrap"><p>En attendant, vous pouvez découvrir <a href="/methode/">notre méthode</a> ou <a href="/cas-clients/">nos cas clients</a>.</p>
+<a class="btn" href="/">Retour à l’accueil{A}</a></div></section>
 """
