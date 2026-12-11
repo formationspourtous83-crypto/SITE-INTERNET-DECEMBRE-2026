@@ -57,7 +57,6 @@ CLIENTS = ('<section class="chapter"><div class="wrap"><p class="eyebrow">Ils m�
            '<h2>Ils m’ont confié la formation de leurs équipes</h2>'
            '<ul class="client-names"><li>LVMH</li><li>Cartier</li><li>Fédération Française de Football</li><li>Carrefour</li><li>Canal+</li><li>France Télévisions</li><li>Clients publics</li></ul>'
            '<p class="form-note">En direct ou via des organismes partenaires.</p>'
-           '<figure class="review review-main"><blockquote>« Incroyable, j’ai eu l’occasion de faire appel à Frédéric et ses résultats ont été incroyables pour mes équipes. Encore merci. »</blockquote><figcaption>Sébastien Breton, manager de magasin · accompagnement de son équipe à l’IA</figcaption></figure>'
            '<div class="ux-grid reviews">'
            '<figure class="review"><blockquote>« Un accompagnement professionnel, à l’écoute et parfaitement adapté à mes besoins. Les conseils sont concrets, motivants […] »</blockquote><figcaption>Lila L. · avis Google, mai 2026</figcaption></figure>'
            '<figure class="review"><blockquote>« Formation et formateur très agréable, pédagogique. Formation permettant l’individualisation. »</blockquote><figcaption>Stefan B. · avis Google, octobre 2026</figcaption></figure>'
