@@ -73,7 +73,7 @@ def page(path, title, description, body, home=False):
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" href="/assets/favicon.webp" type="image/webp">
 <link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=20261211b">
+<link rel="stylesheet" href="/assets/style.css?v=20261211c">
 {JSONLD if home else ""}
 </head>
 <body{body_class}>
@@ -89,6 +89,7 @@ const sel=document.querySelector('select[name=motif]');
 const m=new URLSearchParams(location.search).get('motif');
 if(sel&&m&&[...sel.options].some(o=>o.value===m))sel.value=m;
 </script>
+<script src="/assets/chat.js?v=20261211c" defer></script>
 </body>
 </html>
 """

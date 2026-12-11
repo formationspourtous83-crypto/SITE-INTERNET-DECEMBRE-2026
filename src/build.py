@@ -66,6 +66,8 @@ html404 = page("/404", "Page introuvable | Mind Impact", "Page introuvable.",
 css = (ROOT / "src/base.css").read_text() + "\n" + (ROOT / "src/extra.css").read_text()
 (OUT / "assets/style.css").write_text(css, encoding="utf-8")
 
+(OUT / "assets/chat.js").write_text((ROOT / "src/chat.js").read_text(), encoding="utf-8")
+
 # sitemap + robots
 urls = "".join(f"<url><loc>{SITE_URL}{p}</loc></url>" for p, *_ in PAGES if p not in NOINDEX)
 (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')

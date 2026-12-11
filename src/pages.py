@@ -527,68 +527,18 @@ OFFERT = "Audit Flash offert (30 min)"
 OFFERT_MOTIF = "Audit Flash offert (30 min)"
 
 ORIENT_WIDGET = """
-<div class="orient" data-orient>
-<form class="orient-form" novalidate>
-<fieldset><legend><span>1/4</span> Où en est votre entreprise avec l’IA ?</legend>
-<label><input type="radio" name="q1" value="a"> Personne ne l’utilise vraiment</label>
-<label><input type="radio" name="q1" value="b"> Quelques personnes testent, chacune de leur côté</label>
-<label><input type="radio" name="q1" value="c"> Plusieurs usages existent, mais rien n’est organisé</label>
-<label><input type="radio" name="q1" value="d"> Des usages sont installés, nous voulons les faire durer</label></fieldset>
-<fieldset><legend><span>2/4</span> Qu’est-ce qui compte le plus pour vous aujourd’hui ?</legend>
-<label><input type="radio" name="q2" value="a"> Gagner du temps sur une tâche précise</label>
-<label><input type="radio" name="q2" value="b"> Faire monter mes équipes en compétence</label>
-<label><input type="radio" name="q2" value="c"> Que les bons usages deviennent une habitude d’équipe</label>
-<label><input type="radio" name="q2" value="d"> Savoir par où commencer</label></fieldset>
-<fieldset><legend><span>3/4</span> Combien de personnes sont concernées ?</legend>
-<label><input type="radio" name="q3" value="a"> Moi, ou une à deux personnes</label>
-<label><input type="radio" name="q3" value="b"> Une équipe (3 à 15 personnes)</label>
-<label><input type="radio" name="q3" value="c"> Plusieurs équipes ou toute l’entreprise</label></fieldset>
-<fieldset><legend><span>4/4</span> Avez-vous repéré la tâche à améliorer ?</legend>
-<label><input type="radio" name="q4" value="a"> Oui, précisément</label>
-<label><input type="radio" name="q4" value="b"> J’ai quelques idées</label>
-<label><input type="radio" name="q4" value="c"> Pas encore</label></fieldset>
-<p class="orient-error" role="alert" hidden>Répondez aux quatre questions pour voir la recommandation.</p>
-<button class="btn" type="submit">Voir ce qui me correspond</button>
-<p class="form-note">Rien n’est enregistré ni envoyé : le calcul se fait dans votre navigateur.</p>
-</form>
-<div class="orient-result" aria-live="polite" hidden></div>
-</div>
-<script>
-(()=>{const root=document.querySelector('[data-orient]');if(!root)return;
-const R={
- offert:{t:'Commencez par l’Audit Flash offert de 30 minutes',p:'Vous n’avez pas besoin d’acheter quoi que ce soit pour l’instant. Prenez 30 minutes avec Frédéric pour parler de votre activité et de vos envies : vous repartirez avec une ou deux pistes concrètes, que vous pourrez explorer seul si vous le souhaitez.',prep:'Notez deux ou trois tâches qui prennent du temps chaque semaine.',href:'__CAL__',cta:'Être rappelé dans la journée',more:null},
- audit:{t:'L’Audit approfondi est probablement le bon point de départ',p:'Vous savez déjà quelle tâche vous coûte du temps. L’Audit approfondi l’examine de près et vous dit, en une page, ce qui mérite un test et ce qui ne vaut pas l’investissement.',prep:'Rassemblez deux ou trois exemples de cette tâche (anonymisés si besoin).',href:'__CAL__',cta:'En parler d’abord 30 minutes, gratuitement',more:['/audit-approfondi/','Voir le détail de l’Audit approfondi']},
- formation:{t:'Une formation-action par métier semble adaptée',p:'Votre priorité est la compétence de vos équipes. Une journée sur leurs propres tâches, avec une méthode de vérification, leur donne une base solide avant d’aller plus loin.',prep:'Listez les métiers concernés et le nombre de participants.',href:'__CAL__',cta:'Vérifier ensemble en 30 minutes offertes',more:['/formations/','Voir les formations']},
- parcours:{t:'Le parcours d’adoption correspond à votre situation',p:'Des usages existent déjà ou vous visez une équipe entière : l’enjeu n’est plus de découvrir l’IA, mais d’en faire une habitude partagée et mesurée.',prep:'Identifiez l’équipe pilote et la personne qui pourrait jouer le rôle de référent.',href:'__CAL__',cta:'En parler 30 minutes, gratuitement',more:['/parcours-adoption/','Voir le parcours d’adoption']},
- referent:{t:'Le Référent IA vous aidera à faire durer vos usages',p:'Vos usages sont installés. Ce qui compte maintenant, c’est de les garder vivants, de suivre les résultats et de choisir les prochains tests sans y passer vos propres journées.',prep:'Faites la liste des usages en place et de ceux qui s’essoufflent.',href:'__CAL__',cta:'En parler 30 minutes, gratuitement',more:['/referent-ia/','Voir le Référent IA']},
- solo:{t:'À votre échelle, commencez simplement',p:'Pour une ou deux personnes, un accompagnement complet n’est pas forcément rentable. L’Audit Flash offert vous permettra de repérer les usages les plus utiles ; souvent, quelques bonnes pratiques suffisent pour démarrer.',prep:'Notez les tâches que vous aimeriez alléger.',href:'__CAL__',cta:'Être rappelé dans la journée',more:null}};
-function pick(a){
- if(a.q1==='d')return 'referent';
- if(a.q3==='a'&&a.q2!=='a')return 'solo';
- if(a.q2==='d'||(a.q4==='c'&&a.q2!=='b'))return 'offert';
- if(a.q2==='b')return 'formation';
- if(a.q2==='c'||(a.q1==='c'&&a.q3!=='a'))return 'parcours';
- if(a.q2==='a'&&a.q4!=='c')return 'audit';
- return 'offert';}
-const form=root.querySelector('form'),out=root.querySelector('.orient-result'),err=root.querySelector('.orient-error');
-form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form),a={};
- for(const k of ['q1','q2','q3','q4'])a[k]=d.get(k);
- if(Object.values(a).some(v=>!v)){err.hidden=false;return}err.hidden=true;
- const r=R[pick(a)];
- out.innerHTML=`<p class="micro">Notre suggestion</p><h3>${r.t}</h3><p>${r.p}</p><p><strong>Pour préparer l’échange :</strong> ${r.prep}</p><div class="actions"><a class="btn gold" href="${r.href}">${r.cta} <span aria-hidden="true">↗</span></a>${r.more?`<a class="textlink" href="${r.more[0]}">${r.more[1]} <span aria-hidden="true">↗</span></a>`:''}</div><p class="form-note">C’est une orientation, pas un devis. Si une autre solution vous convient mieux, même en dehors de Mind Impact, nous vous le dirons.</p><button type="button" class="textlink orient-reset">Refaire le questionnaire</button>`;
- out.hidden=false;form.hidden=true;out.querySelector('.orient-reset').onclick=()=>{form.reset();out.hidden=true;form.hidden=false;};out.scrollIntoView({behavior:'smooth',block:'start'});});
-})();
-</script>
-""".replace("__CAL__", CALENDLY)
+<div class="chat chat-inline" data-chat><noscript><p>Cet échange nécessite JavaScript. Vous pouvez aussi <a href="/rappel/">demander à être rappelé</a> pour un Audit Flash gratuit de 30 minutes.</p></noscript></div>
+"""
 
 ORIENT_HOME = f"""
-<section class="chapter tint" id="trouver-mon-offre"><div class="wrap orient-wrap"><div><p class="eyebrow">Une minute pour y voir clair</p><h2>Quelle approche vous correspond ?</h2>
-<p class="lede">Quatre questions, une recommandation honnête. Parfois, la bonne réponse est de commencer petit, ou de ne rien acheter du tout.</p></div>
+<section class="chapter tint" id="trouver-mon-offre"><div class="wrap orient-wrap"><div><p class="eyebrow">Une minute pour y voir clair</p><h2>Par où commencer avec l’IA ? Parlons-en.</h2>
+<p class="lede">Répondez à quatre questions, comme dans une conversation. Vous obtenez une orientation honnête et un premier conseil applicable tout de suite. Parfois, la bonne réponse est de commencer petit, ou de ne rien acheter du tout.</p>
+<p class="form-note">Ensuite, si vous le souhaitez : un Audit Flash gratuit de 30 minutes pour échanger sur vos envies et votre projet.</p></div>
 {ORIENT_WIDGET}</div></section>
 """
 
 ORIENTATION = f"""
-{route_head("Trouver mon offre", "Quelle approche vous correspond ?", "Quatre questions pour savoir par où commencer. Une orientation honnête, sans engagement et sans enregistrement de vos réponses.")}
+{route_head("Trouver mon offre", "Quelle approche vous correspond ?", "Quatre questions, comme dans une conversation, pour savoir par où commencer. Une orientation honnête et un premier conseil, sans engagement et sans enregistrement de vos réponses.")}
 <section class="chapter"><div class="wrap">{ORIENT_WIDGET}</div></section>
 {cta_end("Vous préférez en parler directement ?", "30 minutes offertes pour échanger sur vos envies et votre projet, sans engagement.", motif=OFFERT_MOTIF, label="Être rappelé dans la journée")}
 """
