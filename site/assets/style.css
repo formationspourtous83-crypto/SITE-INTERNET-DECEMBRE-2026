@@ -222,3 +222,37 @@ html,body,h1,h2,h3,h4,p,li,.route-head h1,.chapter h2,.ux-card h3,.journal-card 
 .fiche-dl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:4px 0 18px}
 .fiche-dl span{font-size:.82rem;color:var(--muted)}
 .btn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy)}.btn.ghost:hover{background:var(--navy);color:#fff}
+/* Processus Méthode */
+.phases{display:grid;grid-template-columns:2fr 2fr 2fr;gap:12px;margin:22px 0 8px}
+.phases span{font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);border-bottom:3px solid var(--blue);padding-bottom:6px}
+.phases span:nth-child(2){border-color:#3b6aa8}.phases span:nth-child(3){border-color:var(--gold)}
+.process{list-style:none;padding:0;margin:14px 0 26px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;position:relative}
+.pstep{position:relative;background:white;border:1px solid var(--line);border-radius:10px;padding:16px 14px 14px;box-shadow:0 6px 18px #0d21410f;display:flex;flex-direction:column;scroll-margin-top:20px}
+.pstep:not(:last-child):after{content:"";position:absolute;top:34px;right:-12px;width:12px;height:2px;background:var(--gold);z-index:1}
+.pstep-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pstep-num{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:850;font-size:.95rem;color:white;background:var(--navy);flex:none}
+.pstep-3 .pstep-num,.pstep-4 .pstep-num{background:#3b6aa8}.pstep-5 .pstep-num,.pstep-6 .pstep-num{background:var(--gold);color:var(--navy)}
+.pstep-ico{width:28px;height:28px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pstep-phase{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-top:12px}
+.pstep h3{font-size:1.05rem;margin-top:2px}
+.pstep-who{font-size:.74rem;font-weight:750;color:var(--blue);background:var(--paper);border-radius:6px;padding:5px 7px;margin-top:8px;text-align:left!important}
+.pstep-txt{font-size:.82rem;color:var(--muted);margin-top:9px;text-align:left!important;flex:1}
+.pstep-res{font-size:.8rem;font-weight:700;color:var(--navy);border-top:2px solid var(--gold);padding-top:8px;margin-top:10px;text-align:left!important}
+.pstep-res span{display:block;font-size:.66rem;text-transform:uppercase;letter-spacing:.07em;color:#9a7a14}
+@media(max-width:1150px){.process{grid-template-columns:repeat(3,minmax(0,1fr))}.pstep:nth-child(3):after{display:none}.phases{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:1150px) and (min-width:701px){.phases{display:none}}
+@media(max-width:700px){.phases{display:none}.process{grid-template-columns:1fr;gap:14px;padding-left:20px}
+.process:before{content:"";position:absolute;left:6px;top:20px;bottom:20px;width:3px;background:linear-gradient(var(--navy),#3b6aa8,var(--gold));border-radius:2px}
+.pstep:after{display:none!important}.pstep:before{content:"";position:absolute;left:-19px;top:28px;width:11px;height:11px;border-radius:50%;background:white;border:3px solid var(--blue)}}
+/* Pour qui : accès direct */
+.persona-nav{padding-block:18px 6px}
+.persona-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:8px}
+.persona-grid a{display:flex;flex-direction:column;gap:4px;text-decoration:none;background:var(--navy);color:white;border-radius:9px;padding:14px 14px;border-bottom:3px solid var(--gold);min-height:44px;transition:transform .15s}
+.persona-grid a:hover{transform:translateY(-2px)}
+.persona-grid a strong{font-size:.92rem;line-height:1.25}
+.persona-grid a span{font-size:.76rem;color:#dbe6f5}
+.persona-grid a.pn-sec{background:var(--paper);color:var(--navy);border:1px solid var(--line);border-bottom:3px solid var(--blue)}
+.persona-grid a.pn-sec span{color:var(--muted)}
+#dirigeants,#drh,#managers,#secteurs,#refus{scroll-margin-top:12px}
+@media(max-width:1000px){.persona-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.persona-grid{grid-template-columns:1fr}}
