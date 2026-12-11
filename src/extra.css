@@ -73,6 +73,6 @@ h2.mt{margin-top:40px}
 .home-page .new-hero h1{font-size:clamp(2.3rem,4.4vw,4.1rem);max-width:17ch}
 .review-main{margin:24px 0 0;max-width:760px;font-size:1.1rem}
 /* Pas de césure automatique des mots dans les titres */
-h1,h2,h3,h4,.route-head h1,.chapter h2,.ux-card h3,.journal-card h3,.legal-head h1,.new-hero h1{-webkit-hyphens:manual;hyphens:manual;overflow-wrap:break-word;word-break:normal}
+html,body,h1,h2,h3,h4,p,li,.route-head h1,.chapter h2,.ux-card h3,.journal-card h3,.legal-head h1,.new-hero h1{-webkit-hyphens:manual;hyphens:manual;overflow-wrap:break-word;word-break:normal}
 .route-head h1{font-size:clamp(2rem,5vw,4.2rem)}
 @media(max-width:420px){.route-head h1{font-size:clamp(1.6rem,7.6vw,2.1rem)}.chapter h2{font-size:clamp(1.5rem,6.8vw,1.9rem)}}

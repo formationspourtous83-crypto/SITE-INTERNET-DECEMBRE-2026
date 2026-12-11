@@ -73,7 +73,7 @@ def page(path, title, description, body, home=False):
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" href="/assets/favicon.webp" type="image/webp">
 <link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=20261211b">
 {JSONLD if home else ""}
 </head>
 <body{body_class}>
