@@ -57,7 +57,7 @@ CLIENTS = ('<section class="chapter"><div class="wrap"><p class="eyebrow">Ils m�
            '<h2>Ils m’ont confié la formation de leurs équipes</h2>'
            '<ul class="client-names"><li>LVMH</li><li>Cartier</li><li>Fédération Française de Football</li><li>Carrefour</li><li>Canal+</li><li>France Télévisions</li><li>Clients publics</li></ul>'
            '<p class="form-note">En direct ou via des organismes partenaires.</p>'
-           '<figure class="review review-main"><blockquote>« Incroyable, j’ai eu l’occasion de faire appel à Frédéric et ses résultats ont été incroyables pour mes équipes. Encore merci. »</blockquote><figcaption>Sébastien Breton, manager de magasin</figcaption></figure>'
+           '<figure class="review review-main"><blockquote>« Incroyable, j’ai eu l’occasion de faire appel à Frédéric et ses résultats ont été incroyables pour mes équipes. Encore merci. »</blockquote><figcaption>Sébastien Breton, manager de magasin · accompagnement de son équipe à l’IA</figcaption></figure>'
            '<div class="ux-grid reviews">'
            '<figure class="review"><blockquote>« Un accompagnement professionnel, à l’écoute et parfaitement adapté à mes besoins. Les conseils sont concrets, motivants […] »</blockquote><figcaption>Lila L. · avis Google, mai 2026</figcaption></figure>'
            '<figure class="review"><blockquote>« Formation et formateur très agréable, pédagogique. Formation permettant l’individualisation. »</blockquote><figcaption>Stefan B. · avis Google, octobre 2026</figcaption></figure>'
@@ -508,7 +508,7 @@ CASES = [
 
 CAS = f"""
 {route_head("Cas clients", "Ce qui a changé chez nos clients", "Cinq missions réalisées par Mind Impact. Les entreprises ont demandé à rester anonymes. Les résultats ont été mesurés ; la base de calcul est indiquée sous chaque cas.")}
-<section class="chapter"><div class="wrap"><div class="cases-list">{"".join(CASES)}</div></div></section>
+<section class="chapter"><div class="wrap"><figure class="review review-main"><blockquote>« Incroyable, j’ai eu l’occasion de faire appel à Frédéric et ses résultats ont été incroyables pour mes équipes. Encore merci. »</blockquote><figcaption>Sébastien Breton, manager de magasin · accompagnement de son équipe à l’IA</figcaption></figure><div class="cases-list">{"".join(CASES)}</div></div></section>
 <section class="chapter tint"><div class="wrap"><h2>Nos livrables</h2><p class="lede">Ce que vous recevez concrètement : une synthèse avant le test, un bilan après.</p>{SAMPLE_AUDIT}{SAMPLE_BILAN}</div></section>
 {cta_end()}
 """
@@ -654,6 +654,7 @@ DECU = (f'<section class="chapter tint" id="deja-decu"><div class="wrap"><p clas
         '<article class="ux-card"><h3>Un relais interne</h3><p>Un collaborateur volontaire fait vivre la nouvelle pratique chaque semaine, en 15 minutes.</p></article>'
         '<article class="ux-card"><h3>Des bilans à J+30, J+60, J+90</h3><p>Nous revenons mesurer ce qui a vraiment changé, par rapport au point de départ.</p></article>'
         '<article class="ux-card"><h3>Des corrections sans frais</h3><p>Si rien n’a bougé à cause de notre accompagnement, nous corrigeons sans facturer.</p></article></div>'
+        '<figure class="review review-main"><blockquote>« Incroyable, j’ai eu l’occasion de faire appel à Frédéric et ses résultats ont été incroyables pour mes équipes. Encore merci. »</blockquote><figcaption>Sébastien Breton, manager de magasin · accompagnement de son équipe à l’IA</figcaption></figure>'
         f'<a class="textlink" href="/methode/">Voir la méthode{A}</a></div></section>')
 
 SITUATIONS = (f'<section class="chapter"><div class="wrap"><p class="eyebrow">Nos offres</p><h2>Trois situations, trois points de départ</h2><div class="ux-grid">'
