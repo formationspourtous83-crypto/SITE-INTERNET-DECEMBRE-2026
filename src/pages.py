@@ -47,7 +47,7 @@ OFFER_CARDS = (
 
 
 PREUVES = ('<section class="proof-strip"><div class="wrap"><ul>'
-           f'<li><a href="{GOOGLE_AVIS}"{EXT}><strong>5,0/5</strong><span>30 avis Google</span></a></li>'
+           f'<li><a href="{GOOGLE_AVIS}"{EXT}><strong>5,0/5 <span class="stars" aria-hidden="true">★★★★★</span></strong><span>30 avis Google</span></a></li>'
            '<li><strong>1 350</strong><span>personnes formées à l’IA</span></li>'
            '<li><strong>94 %</strong><span>de participants satisfaits à J+60 (97 % en fin de formation, 85 % de réponses)</span></li>'
                       '<li><strong>Organisme déclaré</strong><span>formations finançables par votre OPCO via un partenaire certifié Qualiopi</span></li>'
@@ -219,7 +219,7 @@ PARCOURS = f"""
 
 # ---------------------------------------------------------------- Formations
 FORMATIONS = f"""
-{route_head("Formation IA", "Formation IA : votre équipe repart avec des usages testés sur son propre travail", "Une journée de 7 h, 8 personnes au maximum, sur les tâches réelles de l’équipe. Finançable par votre OPCO.")}
+{route_head("Formation IA", "Formation IA : votre équipe repart avec des usages testés sur son propre travail", "Une demi-journée de 3 h 30 (690 €) ou une journée de 7 h (1 190 €), 8 personnes au maximum, sur les tâches réelles de l’équipe. Finançable par votre OPCO.")}
 <section class="chapter"><div class="wrap"><h2>La fiche en un coup d’œil</h2>
 {facts([
  ("Pour qui", "Dirigeants, managers, fonctions support et équipes métiers."),
@@ -449,11 +449,11 @@ ERREUR = f"""
 def case(n, secteur, titre, depart, actions, estimation, hypotheses, lecture, id_):
     lis = "".join(f"<li>{a}</li>" for a in actions)
     est = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in estimation)
-    return (f'<article class="sample case-real" id="{id_}"><p class="micro">Cas {n} · {secteur} · Client anonymisé à sa demande</p>'
-            f'<h3>{titre}</h3><h4>Le point de départ</h4><p>{depart}</p>'
-            f'<h4>Ce que nous avons fait</h4><ul>{lis}</ul>'
-            f'<h4>Résultats mesurés</h4><dl>{est}</dl><p class="form-note">Base de calcul : {hypotheses}</p>'
-            f'<p><strong>Pour le dirigeant :</strong> {lecture}</p></article>')
+    return (f'<article class="case-card" id="{id_}"><header class="case-head"><span class="case-num">Cas {n}</span><p class="case-sector">{secteur} · client anonymisé à sa demande</p>'
+            f'<h3>{titre}</h3></header><div class="case-body"><div class="case-story"><h4>Le point de départ</h4><p>{depart}</p>'
+            f'<h4>Ce que nous avons fait</h4><ul>{lis}</ul></div>'
+            f'<aside class="case-results"><h4>Résultats mesurés</h4><dl>{est}</dl><p class="case-base">Base de calcul : {hypotheses}</p></aside></div>'
+            f'<footer class="case-lecture"><strong>Pour le dirigeant :</strong> {lecture}</footer></article>')
 
 CASES = [
  case(1, "PME de services", "35 collaborateurs devenus utilisateurs opérationnels de l’IA",
@@ -504,10 +504,14 @@ CASES = [
       "la transformation ne consiste pas à multiplier les licences ou les formations, mais à installer des pratiques cohérentes, sécurisées et utiles.", "multiservices"),
 ]
 
+GOOGLE_BADGE = (f'<a class="google-badge" href="{GOOGLE_AVIS}"{EXT}><span class="gb-note">5,0<small>/5</small></span>'
+    '<span class="gb-stars" aria-hidden="true">★★★★★</span><span class="gb-txt"><strong>30 avis Google</strong>Note moyenne attribuée par les participants et clients · lire les avis ↗</span></a>')
+
 CAS = f"""
 {route_head("Cas clients", "Ce qui a changé chez nos clients", "Cinq missions réalisées par Mind Impact. Les entreprises ont demandé à rester anonymes. Les résultats ont été mesurés ; la base de calcul est indiquée sous chaque cas.")}
-<section class="chapter tint"><div class="wrap"><div class="ux-callout"><strong>Comment ces résultats ont été mesurés</strong><p>Les mesures ont été réalisées par les managers des entreprises clientes, au moyen d’une étude chiffrée du temps passé ou de la rentabilité, à J+30, J+60 et J+90. Les équipes ont aussi répondu à un sondage anonyme à chacune de ces étapes. Les montants en euros valorisent le temps récupéré selon la base indiquée sous chaque cas.</p></div></div></section>
-<section class="chapter"><div class="wrap"><figure class="review review-main"><blockquote>« Nous pensions au départ que l’intelligence artificielle allait simplement nous permettre de gagner quelques minutes sur certaines tâches. Nous avons finalement obtenu beaucoup plus. Grâce à la formation et surtout à l’accompagnement de Mind Impact, nos équipes ont appris à intégrer l’IA dans leur quotidien professionnel. Aujourd’hui, nous constatons un gain de temps significatif sur les comptes rendus, les communications et les tâches administratives. Mais le résultat le plus intéressant est humain : nos collaborateurs ont moins de tâches répétitives, davantage de temps pour leur véritable métier et ressentent moins de pression au quotidien. Ce n’est pas seulement un investissement technologique. C’est une amélioration réelle de notre organisation et de la qualité de vie au travail. »</blockquote><figcaption>Sébastien Breton, manager de magasin · accompagnement de son équipe à l’IA</figcaption></figure>@@TEMOIGNAGES@@<div class="cases-list">{"".join(CASES)}</div></div></section>
+
+<section class="chapter"><div class="wrap"><p class="eyebrow">Témoignages</p><h2>Ce qu’en disent nos clients</h2>{GOOGLE_BADGE}<div class="temoignages-all"><figure class="review review-feature"><blockquote>« Nous pensions au départ que l’intelligence artificielle allait simplement nous permettre de gagner quelques minutes sur certaines tâches. Nous avons finalement obtenu beaucoup plus. Grâce à la formation et surtout à l’accompagnement de Mind Impact, nos équipes ont appris à intégrer l’IA dans leur quotidien professionnel. Aujourd’hui, nous constatons un gain de temps significatif sur les comptes rendus, les communications et les tâches administratives. Mais le résultat le plus intéressant est humain : nos collaborateurs ont moins de tâches répétitives, davantage de temps pour leur véritable métier et ressentent moins de pression au quotidien. Ce n’est pas seulement un investissement technologique. C’est une amélioration réelle de notre organisation et de la qualité de vie au travail. »</blockquote><figcaption>Sébastien Breton, manager de magasin · accompagnement de son équipe à l’IA</figcaption></figure>@@TEMOIGNAGES@@</div></div></section>
+<section class="chapter tint"><div class="wrap"><p class="eyebrow">Cas clients</p><h2>Cinq missions, des résultats mesurés</h2><div class="ux-callout"><strong>Comment ces résultats ont été mesurés</strong><p>Les mesures ont été réalisées par les managers des entreprises clientes, au moyen d’une étude chiffrée du temps passé ou de la rentabilité, à J+30, J+60 et J+90. Les équipes ont aussi répondu à un sondage anonyme à chacune de ces étapes. Les montants en euros valorisent le temps récupéré selon la base indiquée sous chaque cas.</p></div><div class="cases-list">{"".join(CASES)}</div></div></section>
 <section class="chapter tint"><div class="wrap"><h2>Nos livrables</h2><p class="lede">Ce que vous recevez concrètement : une synthèse avant le test, un bilan après.</p>{SAMPLE_AUDIT}{SAMPLE_BILAN}</div></section>
 {cta_end()}
 """
@@ -617,7 +621,7 @@ TEMOIGNAGES_GRID = ('<div class="ux-grid reviews temoignages">'
     '</div>'
     '<p class="form-note">Témoignages transmis par nos clients, publiés avec leur accord. Prénoms seuls et entreprises non citées, à leur demande : nous ne citons aucun client sans son accord.</p>')
 CAS = CAS.replace('@@TEMOIGNAGES@@', TEMOIGNAGES_GRID)
-CLIENTS_AVIS = ('<section class="chapter"><div class="wrap"><p class="eyebrow">Témoignages</p><h2>Ce qu’en disent nos clients</h2>' + TEMOIGNAGES_GRID +
+CLIENTS_AVIS = ('<section class="chapter"><div class="wrap"><p class="eyebrow">Témoignages</p><h2>Ce qu’en disent nos clients</h2>' + GOOGLE_BADGE + TEMOIGNAGES_GRID +
     f'<a class="textlink" href="{GOOGLE_AVIS}"{EXT}>Lire aussi les 30 avis Google (5,0/5){A}</a></div></section>')
 
 CLIENTS_LIGNE = ('<section class="client-line"><div class="wrap"><p><span>Ils m’ont confié la formation de leurs équipes à l’IA :</span> '
@@ -708,3 +712,15 @@ GUIDES_BANDEAU = ('<section class="chapter tint guides-band"><div class="wrap"><
  '<p class="lede">« 10 tâches chronophages que l’IA peut simplifier dans votre PME », et trois guides par métier : dirigeants, financiers, avocats.</p>'
  f'<a class="btn" href="/guides/">Voir les guides gratuits{A}</a></div></section>')
 HOME = HOME.replace("{CLIENTS_AVIS}", "").replace(CLIENTS_AVIS, CLIENTS_AVIS + GUIDES_BANDEAU, 1)
+
+# ---------------------------------------------------------------- Fiches PDF des offres
+def _dl(slug, nom):
+    return (f'<p class="fiche-dl"><a class="btn ghost" href="/fiches/fiche-{slug}.pdf" download>Télécharger la fiche {nom} en PDF{A}</a>'
+            '<span>2 pages à transmettre à votre direction ou à votre DRH.</span></p>')
+_H = '<h2>La fiche en un coup d’œil</h2>'
+AUDIT_FLASH = AUDIT_FLASH.replace(_H, _H + _dl("audit-flash", "Audit Flash"), 1)
+AUDIT = AUDIT.replace(_H, _H + _dl("audit-approfondi", "Audit approfondi"), 1)
+FORMATIONS = FORMATIONS.replace(_H, _H + _dl("formation-ia", "Formation IA"), 1)
+PARCOURS = PARCOURS.replace(_H, _H + _dl("accompagnement-ia", "Accompagnement IA"), 1)
+REFERENT = REFERENT.replace(_H, _H + _dl("referent-ia", "Référent IA"), 1)
+CONFERENCES = CONFERENCES.replace('<h2>Quatre thèmes</h2>', '<h2>Quatre thèmes</h2>' + _dl("conferences", "Conférences"), 1)

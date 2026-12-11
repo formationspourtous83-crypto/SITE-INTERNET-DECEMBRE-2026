@@ -14,6 +14,7 @@ EXT = ""
 ARROW = ' <span aria-hidden="true">↗</span>'
 
 NAV = [
+    ("/", "Accueil"),
     ("/offres/", "Offres"),
     ("/methode/", "Méthode"),
     ("/pour-qui/", "Pour qui"),
@@ -50,7 +51,7 @@ JSONLD = ('<script type="application/ld+json">{"@context":"https://schema.org","
 def nav_links(current):
     out = []
     for href, label in NAV:
-        cur = ' aria-current="page"' if current.startswith(href) and '#' not in href else ""
+        cur = ' aria-current="page"' if ((href == '/' and current == '/') or (href != '/' and current.startswith(href))) and '#' not in href else ""
         out.append(f'<a class="nav-link" href="{href}"{cur}>{label}</a>')
     return "".join(out)
 
@@ -74,12 +75,12 @@ def page(path, title, description, body, home=False):
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" href="/assets/favicon.webp" type="image/webp">
 <link rel="preload" href="/assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=20261211e">
+<link rel="stylesheet" href="/assets/style.css?v=20261211f">
 {JSONLD if home else ""}
 </head>
 <body{body_class}>
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="ux-bar"><div class="wrap ux-nav"><a aria-label="Mind Impact, accueil" class="brand brand-new" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81"></a><nav aria-label="Navigation principale" class="ux-desktop">{nav_links(path)}</nav><a class="btn ux-primary" href="{CALENDLY}"{EXT}>Être rappelé{ARROW}</a><details class="ux-mobile"><summary>Menu</summary><nav aria-label="Navigation mobile">{nav_links(path)}<a class="nav-link" href="/contact/">Contact</a></nav></details></div></header>
+<header class="ux-bar"><div class="wrap ux-nav"><a aria-label="Mind Impact, accueil" class="brand brand-new brand-head" href="/"><img alt="Mind Impact" height="64" src="/assets/logo.webp" width="81"><span class="brand-slogan">L’IA qui transforme le travail</span></a><nav aria-label="Navigation principale" class="ux-desktop">{nav_links(path)}</nav><a class="btn ux-primary" href="{CALENDLY}"{EXT}>Être rappelé{ARROW}</a><details class="ux-mobile"><summary>Menu</summary><nav aria-label="Navigation mobile">{nav_links(path)}<a class="nav-link" href="/contact/">Contact</a></nav></details></div></header>
 <main id="contenu">
 {body}
 </main>
@@ -90,7 +91,7 @@ const sel=document.querySelector('select[name=motif]');
 const m=new URLSearchParams(location.search).get('motif');
 if(sel&&m&&[...sel.options].some(o=>o.value===m))sel.value=m;
 </script>
-<script src="/assets/chat.js?v=20261211e" defer></script>
+<script src="/assets/chat.js?v=20261211f" defer></script>
 </body>
 </html>
 """

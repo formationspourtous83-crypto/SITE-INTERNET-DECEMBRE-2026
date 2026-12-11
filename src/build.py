@@ -4,6 +4,19 @@ sys.path.insert(0, os.path.dirname(__file__))
 from layout import page, SITE_URL
 import pages as P, legal as L
 
+
+import re as _re
+_TAG = _re.compile(r"(<script\b.*?</script>|<style\b.*?</style>|<textarea\b.*?</textarea>|<option\b.*?</option>|<[^>]+>)", _re.S)
+_HY = _re.compile(r"([\w’']+(?:-[\w’']+)+[.,;:!?)»]*)")
+def insecable(html):
+    """Empêche la coupure des mots composés (Île-de-France, e-mail…) en fin de ligne."""
+    i = html.find("<body")
+    head, body = html[:i], html[i:]
+    parts = _TAG.split(body)
+    for k in range(0, len(parts), 2):
+        parts[k] = _HY.sub(r'<span class="nw">\1</span>', parts[k])
+    return head + "".join(parts)
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "site"
 
@@ -58,7 +71,7 @@ for path, title, desc, body, home in PAGES:
         html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">')
     dest = OUT / path.strip("/") / "index.html" if path != "/" else OUT / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(html, encoding="utf-8")
+    dest.write_text(insecable(html), encoding="utf-8")
 
 # 404
 html404 = page("/404", "Page introuvable | Mind Impact", "Page introuvable.",
@@ -76,6 +89,6 @@ urls = "".join(f"<url><loc>{SITE_URL}{p}</loc></url>" for p, *_ in PAGES if p no
 (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
 (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 import subprocess
-subprocess.run([sys.executable, str(ROOT / "src/make_guides.py")], check=True)
+subprocess.run([sys.executable, str(ROOT / "src/make_fiches.py")], check=True)
 subprocess.run(["node", str(ROOT / "src/guides_pdf.js")], check=True)
 print(f"{len(PAGES)+1} pages générées dans {OUT}")

@@ -128,3 +128,46 @@ html,body,h1,h2,h3,h4,p,li,.route-head h1,.chapter h2,.ux-card h3,.journal-card 
 .guide-links a{display:block;border:1px solid var(--line);border-radius:8px;padding:14px 16px;font-weight:700;text-decoration:none}
 .guide-links li.main a{background:var(--navy);color:#fff;border-color:var(--navy)}
 .guide-form h2,.contact-top.form-light h2{font-size:1.6rem}
+.nw{white-space:nowrap}
+.hp{position:absolute!important;left:-9999px!important}
+@media(min-width:700px){main p,main li,main dd,.review blockquote{text-align:justify;text-justify:inter-word}main .ux-callout p,main .form-note,main .hero-note,main .client-line p,.proof-strip *,main .actions,main .crumb{text-align:left}}
+.brand-head{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-slogan{font-size:.74rem;font-weight:800;line-height:1.2;color:var(--navy);max-width:11ch;border-left:2px solid var(--gold);padding-left:9px}
+@media(max-width:1180px){.ux-desktop{gap:12px}.ux-desktop a{font-size:.76rem}}
+/* ---- Avis et note Google ---- */
+.google-badge{display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;margin:6px 0 22px;padding:14px 20px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 20px rgba(15,45,84,.08);text-decoration:none;color:var(--navy)}
+.google-badge:hover{border-color:var(--gold)}
+.gb-note{font-size:2.3rem;font-weight:800;line-height:1;color:var(--navy)}.gb-note small{font-size:1rem;color:var(--muted)}
+.gb-stars{color:#e3a90b;font-size:1.5rem;letter-spacing:2px}
+.gb-txt{display:flex;flex-direction:column;font-size:.8rem;color:var(--muted);line-height:1.35}.gb-txt strong{font-size:1rem;color:var(--navy)}
+.proof-strip .stars{color:#f0d67e;font-size:.8em;letter-spacing:1px}
+.review{position:relative;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:34px 22px 18px;box-shadow:0 6px 18px rgba(15,45,84,.06)}
+.review::before{content:"“";position:absolute;top:2px;left:18px;font-size:3.4rem;line-height:1;color:var(--gold);font-family:Georgia,serif}
+.review blockquote{font-style:normal;color:#22324a}
+.review figcaption{border-top:1px solid var(--line);padding-top:10px;margin-top:12px;color:var(--blue)}
+.tint .review{background:#fff}
+.review-feature{max-width:none;margin:0 0 16px;background:var(--navy);border-left-color:var(--gold)}
+.review-feature blockquote{color:#fff;font-size:1.05rem}.review-feature figcaption{color:#f0d67e;border-top-color:#35557e}
+.temoignages{gap:16px}
+/* ---- Cas clients ---- */
+.cases-list{gap:34px;margin-top:22px}
+.case-card{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(15,45,84,.08)}
+.case-head{background:linear-gradient(120deg,#0f2d54,#1a508e);color:#fff;padding:20px 26px}
+.case-num{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:.75rem;padding:3px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em}
+.case-sector{margin:8px 0 4px;color:#cfdbec;font-size:.82rem}
+.case-head h3{color:#fff;font-size:clamp(1.2rem,2.4vw,1.6rem);margin:0}
+.case-body{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:26px;padding:22px 26px}
+.case-story h4,.case-results h4{margin:0 0 8px;font-size:.82rem;text-transform:uppercase;letter-spacing:.05em;color:var(--blue)}
+.case-story h4+p{margin-top:0}.case-story ul{padding-left:1.2em;margin:0}.case-story li{margin:5px 0}.case-story p+h4{margin-top:16px}
+.case-results{background:#fbf6e4;border:1px solid #ecd9a0;border-radius:10px;padding:16px}
+.case-results dl{display:grid;gap:10px;margin:0}
+.case-results dl>div{background:#fff;border-radius:8px;padding:10px 12px;border-left:4px solid var(--gold)}
+.case-results dt{font-size:.78rem;font-weight:700;color:var(--muted)}
+.case-results dd{margin:2px 0 0;font-weight:800;font-size:1.35rem;color:var(--navy)}
+.case-base{font-size:.78rem;color:var(--muted);margin:10px 0 0}
+.case-lecture{background:var(--paper);border-top:1px solid var(--line);padding:14px 26px;font-size:.93rem}
+@media(max-width:760px){.case-body{grid-template-columns:1fr;padding:18px}.case-head,.case-lecture{padding-inline:18px}}
+.temoignages blockquote{text-align:left!important}
+.fiche-dl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:4px 0 18px}
+.fiche-dl span{font-size:.82rem;color:var(--muted)}
+.btn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy)}.btn.ghost:hover{background:var(--navy);color:#fff}

@@ -12,5 +12,12 @@ const fs = require('fs'), path = require('path');
     await p.pdf({ path: path.join(out, file + '.pdf'), format: 'A4', printBackground: true, preferCSSPageSize: true });
     console.log(file + '.pdf');
   }
+  const fiches = ['audit-flash','audit-approfondi','formation-ia','accompagnement-ia','referent-ia','conferences'];
+  const fo = path.join(root, 'site/fiches'); fs.mkdirSync(fo, { recursive: true });
+  for (const f of fiches) {
+    await p.goto('file://' + path.join(src, 'fiche-' + f + '.html'));
+    await p.pdf({ path: path.join(fo, 'fiche-' + f + '.pdf'), format: 'A4', printBackground: true, preferCSSPageSize: true });
+    console.log('fiche-' + f + '.pdf');
+  }
   await b.close();
 })();
