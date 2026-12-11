@@ -1,5 +1,5 @@
 """Contenu des pages. Chaque entrée : (chemin, titre, description, corps HTML, accueil?)."""
-from layout import ARROW, cta_end, route_head, EMAIL, PHONE_DISPLAY, PHONE_LINK
+from layout import ARROW, cta_end, route_head, EMAIL, PHONE_DISPLAY, PHONE_LINK, CALENDLY, GOOGLE_AVIS, NDA, TVA_MENTION, EXT
 
 A = ARROW
 
@@ -34,15 +34,71 @@ ROUTE_MAP = ('<ol class="route-map">'
 
 OFFER_CARDS = (
     '<div class="ux-grid offers-4">'
-    '<article class="ux-card"><p class="micro">Pour analyser une tâche en détail</p><h3>Audit approfondi</h3><p><strong>590 € HT</strong> · Une tâche examinée, une synthèse d’une page et une restitution pour décider quoi tester.</p>'
+    '<article class="ux-card"><p class="micro">Pour analyser une tâche en détail</p><h3>Audit approfondi</h3><p><strong>590 €</strong> · Une tâche examinée, une synthèse d’une page et une restitution pour décider quoi tester.</p>'
     f'<a class="textlink" href="/audit-approfondi/">Voir l’Audit approfondi{A}</a></article>'
-    '<article class="ux-card"><p class="micro">Le cœur de l’accompagnement</p><h3>Parcours d’adoption IA</h3><p><strong>Deux à trois usages, une équipe</strong> · Tester, mettre en œuvre, installer les nouvelles habitudes et mesurer. Budget après cadrage.</p>'
+    '<article class="ux-card"><p class="micro">Le cœur de l’accompagnement</p><h3>Parcours d’adoption IA</h3><p><strong>À partir de 3 900 €</strong> · Deux à trois usages, une équipe : tester, mettre en œuvre, installer les nouvelles habitudes et mesurer à J+30, J+60 et J+90.</p>'
     f'<a class="textlink" href="/parcours-adoption/">Voir le parcours{A}</a></article>'
-    '<article class="ux-card"><p class="micro">Pour monter en compétence</p><h3>Formations-action par métier</h3><p><strong>Une journée (7 h)</strong> · Direction, finance, RH, juridique ou commercial, sur les tâches réelles de l’équipe. Tarif sur demande.</p>'
+    '<article class="ux-card"><p class="micro">Pour monter en compétence</p><h3>Formations-action par métier</h3><p><strong>1 190 € la journée de 7 h</strong> · 8 personnes au maximum, sur les tâches réelles de l’équipe : direction, finance, RH, juridique ou commercial.</p>'
     f'<a class="textlink" href="/formations/">Voir les formations{A}</a></article>'
-    '<article class="ux-card"><p class="micro">Dans la durée</p><h3>Référent IA</h3><p><strong>À partir de 490 € HT/mois</strong> · Chaque mois, 45 min de pilotage et 90 min d’atelier d’équipe pour garder les usages vivants.</p>'
+    '<article class="ux-card"><p class="micro">Dans la durée</p><h3>Référent IA</h3><p><strong>490 € par mois</strong> · Un interlocuteur qui connaît votre entreprise : visio mensuelle, plan d’action, assistance par e-mail et veille, sans recruter un responsable IA.</p>'
     f'<a class="textlink" href="/referent-ia/">Voir le Référent IA{A}</a></article>'
-    '</div>')
+    '</div>'
+    f'<p class="form-note">{TVA_MENTION}. Conférences et sensibilisation : <a href="/conferences/">voir les thèmes</a>.</p>')
+
+
+PREUVES = ('<section class="proof-strip"><div class="wrap"><ul>'
+           f'<li><a href="{GOOGLE_AVIS}"{EXT}><strong>5,0/5</strong><span>30 avis Google</span></a></li>'
+           '<li><strong>≈ 1 300</strong><span>personnes formées en IA et soft skills</span></li>'
+           '<li><strong>13 ans</strong><span>de formation en entreprise</span></li>'
+           '<li><strong>Organisme déclaré</strong><span>formations finançables par votre OPCO via un partenaire certifié Qualiopi</span></li>'
+           '</ul></div></section>')
+
+CLIENTS = ('<section class="chapter"><div class="wrap"><p class="eyebrow">Ils m’ont fait confiance</p>'
+           '<h2>Ils m’ont confié la formation de leurs équipes</h2>'
+           '<ul class="client-names"><li>LVMH</li><li>Cartier</li><li>Fédération Française de Football</li><li>Carrefour</li><li>Canal+</li><li>France Télévisions</li><li>Clients publics</li></ul>'
+           '<p class="form-note">En direct ou via des organismes partenaires.</p>'
+           '<div class="ux-grid reviews">'
+           '<figure class="review"><blockquote>« Un accompagnement professionnel, à l’écoute et parfaitement adapté à mes besoins. Les conseils sont concrets, motivants […] »</blockquote><figcaption>Lila L. · avis Google, mai 2026</figcaption></figure>'
+           '<figure class="review"><blockquote>« Formation et formateur très agréable, pédagogique. Formation permettant l’individualisation. »</blockquote><figcaption>Stefan B. · avis Google, octobre 2026</figcaption></figure>'
+           '<figure class="review"><blockquote>« Formateur hyper sympa, professionnel, pédagogue, je recommande, foncez ! »</blockquote><figcaption>Sab D. · avis Google, octobre 2026</figcaption></figure>'
+           '</div>'
+           f'<a class="textlink" href="{GOOGLE_AVIS}"{EXT}>Lire les 30 avis Google (5,0/5){A}</a></div></section>')
+
+FRISE = ('<ol class="frise">'
+         '<li><span>Jour 1</span><h3>Premiers usages</h3><p>Chaque participant repart avec deux cas d’usage adaptés à son poste, au moins un usage testé sur une tâche réelle, des prompts réutilisables et des consignes de vérification et de confidentialité.</p></li>'
+         '<li><span>J+30</span><h3>Point d’usage</h3><p>Ce qui est réellement utilisé, ce qui bloque, ce qu’il faut ajuster.</p></li>'
+         '<li><span>J+60</span><h3>Premier bilan chiffré</h3><p>Comparaison avec les indicateurs définis au départ : temps consacré, délais, volume produit ou qualité des livrables.</p></li>'
+         '<li><span>J+90</span><h3>Bilan d’adoption</h3><p>Les usages qui tiennent, ceux à corriger, et les prochaines étapes.</p></li></ol>')
+
+ENGAGEMENT = ('<div class="ux-callout engagement"><strong>Notre engagement au bilan des 90 jours</strong>'
+              '<p>Si les indicateurs définis ensemble ne montrent aucune amélioration, la mission n’est pas considérée comme terminée. Nous analysons les causes : pertinence du cas d’usage, méthode, utilisation réelle, conditions de mise en œuvre.</p>'
+              '<ul><li>Si l’écart vient de notre accompagnement ou d’un livrable qui ne répond pas au besoin défini : corrections sans facturation supplémentaire.</li>'
+              '<li>Si les conditions étaient réunies mais que les résultats restent insuffisants : une séance corrective offerte pour relancer la démarche.</li></ul>'
+              '<p>Nous ne promettons pas de remboursement automatique : les résultats dépendent aussi de l’implication de l’entreprise. Notre principe : ne pas vous laisser seul face aux difficultés, et ne pas considérer une mission réussie simplement parce que la formation a eu lieu.</p></div>')
+
+DONNEES = ('<section class="chapter" id="donnees"><div class="wrap"><p class="eyebrow">Confidentialité</p><h2>Vos données restent protégées</h2>'
+           '<p class="lede">Développer l’IA sans apprendre aux équipes à protéger les informations de l’entreprise serait irresponsable. La sécurité fait partie de l’accompagnement, pas d’une annexe.</p>'
+           '<div class="ux-grid">'
+           '<article class="ux-card"><h3>Sensibiliser</h3><p>Les risques liés au partage de données avec les outils d’IA, expliqués sur vos cas réels.</p></article>'
+           '<article class="ux-card"><h3>Délimiter</h3><p>Les informations confidentielles qui ne doivent jamais aller dans un outil non autorisé.</p></article>'
+           '<article class="ux-card"><h3>Encadrer</h3><p>Des bonnes pratiques selon les outils retenus par l’entreprise, et une charte interne d’usage adaptée à vos règles.</p></article>'
+           '<article class="ux-card"><h3>Vérifier</h3><p>La relecture des réponses générées et une supervision humaine maintenue.</p></article></div>'
+           '<p class="support-line">Un accord de confidentialité peut être signé selon la mission. L’objectif n’est jamais d’utiliser l’IA à tout prix, mais de permettre aux équipes d’en tirer de la valeur sans compromettre la confidentialité de leur organisation.</p></div></section>')
+
+AI_ACT = ('<section class="chapter tint" id="reglement-ia"><div class="wrap"><p class="eyebrow">Règlement européen sur l’IA</p><h2>Former vos équipes, et pouvoir le démontrer</h2>'
+          '<p class="lede">Depuis le 2 février 2025, l’article 4 du règlement européen sur l’IA demande aux entreprises qui utilisent l’IA de veiller à ce que leurs collaborateurs disposent d’une maîtrise suffisante de ces outils. L’accompagnement vous aide à documenter les actions engagées.</p>'
+          '<ul class="checks"><li>Une formation adaptée aux usages professionnels et au niveau des collaborateurs.</li>'
+          '<li>Un suivi des personnes formées : dates, durées, contenus abordés.</li>'
+          '<li>Une attestation individuelle de participation.</li>'
+          '<li>Une charte d’utilisation responsable de l’IA, personnalisée selon vos règles.</li></ul>'
+          '<p class="form-note">Mind Impact accompagne cette préparation et cette montée en compétences, sans se substituer à un conseil juridique ni garantir votre conformité réglementaire.</p></div></section>')
+
+LUNDI = ('<h2>Ce qui change le lundi matin</h2><p class="lede">Des méthodes directement applicables, pas seulement des connaissances sur l’IA. Trois exemples d’usages travaillés en formation :</p>'
+         '<div class="ux-grid">'
+         '<article class="ux-card"><h3>Un compte rendu exploitable plus vite</h3><p>À partir de ses notes ou d’une transcription autorisée, le collaborateur fait structurer décisions, actions, responsables et échéances. Il relit et valide avant diffusion.</p></article>'
+         '<article class="ux-card"><h3>Une réponse client mieux préparée</h3><p>Avec une trame définie par l’entreprise, l’IA aide à préparer une réponse claire et adaptée. Le collaborateur vérifie les informations et garde la décision finale.</p></article>'
+         '<article class="ux-card"><h3>Plus de page blanche</h3><p>E-mail, note interne, synthèse : le collaborateur donne le contexte et l’objectif, obtient une première version, puis la corrige et l’adapte.</p></article></div>'
+         '<p class="support-line">Les gains se mesurent chez vous : nous relevons la situation de départ, puis nous comparons après la mise en pratique. Outils travaillés : ChatGPT, Gemini, Claude, Copilot, ou ceux déjà en place dans votre entreprise.</p>')
 
 
 def facts(items):
@@ -57,14 +113,14 @@ def faq(q, a):
 HOME = f"""
 <header class="new-hero dark"><div class="wrap hero-grid"><div><p class="eyebrow">Pour les dirigeants de TPE et PME</p>
 <h1>L’IA qui transforme <strong>le travail.</strong></h1>
-<p class="lede">Vos équipes n’ont pas besoin d’un outil de plus. Elles ont besoin de nouvelles habitudes de travail. Nous partons de vos tâches réelles, nous installons les bons usages avec vos équipes et nous mesurons ce qui change.</p>
-<div class="actions"><a class="btn gold" href="/contact/">Réserver mon Audit Flash offert{A}</a><a class="textlink" href="/audit-approfondi/">Découvrir l’Audit approfondi{A}</a></div></div>
+<p class="lede">Mind Impact aide les entreprises à intégrer durablement l’IA dans leur fonctionnement, de la décision du dirigeant jusqu’à son adoption par les équipes. Nous ne nous contentons pas de former à ChatGPT : nous transformons les méthodes de travail, avec un accompagnement humain et des résultats mesurés.</p>
+<div class="actions"><a class="btn gold" href="{CALENDLY}"{EXT}>Réserver mon Audit Flash offert{A}</a><a class="textlink" href="/audit-approfondi/">Découvrir l’Audit approfondi{A}</a></div></div>
 <aside class="work-note"><p class="micro">Exemple · Relances de devis</p><h2>Avant d’automatiser, vérifiez que le travail s’améliore.</h2><dl><dt>Ce que l’IA prépare</dt><dd>Un brouillon à partir du dernier échange autorisé.</dd><dt>Ce que l’équipe garde</dt><dd>La vérification du contexte, du destinataire et de l’envoi.</dd><dt>Ce que l’on compare</dt><dd>Le temps total et les corrections, avant et après l’essai.</dd></dl></aside></div></header>
-
+{PREUVES}
 <section class="chapter"><div class="wrap"><p class="eyebrow">Le constat</p><h2>Vous utilisez déjà l’IA. Votre façon de travailler a-t-elle changé ?</h2>
 <div class="ux-grid"><article class="ux-card"><h3>Des usages dispersés</h3><p>Chacun teste dans son coin, avec ses propres méthodes. La qualité varie et rien n’est partagé.</p></article>
 <article class="ux-card"><h3>Des formations sans suite</h3><p>L’équipe a vu les outils. Trois semaines plus tard, les habitudes d’avant sont revenues.</p></article>
-<article class="ux-card"><h3>Des gains invisibles</h3><p>Personne ne sait dire ce que l’IA a réellement changé dans le temps passé, la qualité ou les délais.</p></article></div></div></section>
+<article class="ux-card"><h3>Des gains invisibles</h3><p>Personne ne sait dire ce que l’IA a réellement changé dans le temps passé, la qualité ou les délais.</p></article></div><p class="support-line"><strong>Il ne s’agit pas d’adopter l’IA parce que tout le monde en parle. Il s’agit de ne pas passer à côté de ce qu’elle peut concrètement améliorer dans votre entreprise.</strong> Commencez par deux ou trois tâches : tester, former, mesurer.</p></div></section>
 
 <section class="chapter tint"><div class="wrap"><p class="eyebrow">Notre différence</p><h2>Le problème n’est pas l’outil. C’est l’adoption.</h2>
 <p class="lede">Beaucoup d’acteurs forment, auditent ou automatisent. Nous travaillons aussi sur ce qui décide si une équipe change vraiment sa manière de travailler : les habitudes, le rôle du manager et la coopération.</p>
@@ -80,7 +136,8 @@ HOME = f"""
 <section class="chapter tint"><div class="wrap"><h2>Voici ce que vous recevez après un Audit approfondi</h2>{SAMPLE_AUDIT}
 <a class="textlink" href="/audit-approfondi/">Voir le périmètre de l’Audit approfondi{A}</a></div></section>
 
-<section class="chapter"><div class="wrap"><p class="eyebrow">La méthode</p><h2>Du diagnostic à la mesure</h2>{ROUTE_MAP}
+<section class="chapter"><div class="wrap"><p class="eyebrow">Ce que vous voyez, et quand</p><h2>Des résultats dès le premier jour, un bilan à 90 jours</h2>{FRISE}
+<h2 class="mt">La méthode, du diagnostic à la mesure</h2>{ROUTE_MAP}
 <a class="textlink" href="/methode/">Voir qui fait quoi à chaque étape{A}</a></div></section>
 
 <section class="chapter tint"><div class="wrap"><p class="eyebrow">Pour qui</p><h2>Même méthode, décisions différentes selon votre rôle</h2>
@@ -88,17 +145,20 @@ HOME = f"""
 <article class="ux-card"><h3>DRH et responsables formation</h3><p>Faites monter les équipes en compétence sur leurs propres tâches, avec un cadre d’usage clair et une reprise au poste.</p><a class="textlink" href="/pour-qui/#drh">Voir l’approche RH{A}</a></article>
 <article class="ux-card"><h3>Managers et responsables métiers</h3><p>Transformez des essais individuels en une pratique d’équipe qui tient dans la durée.</p><a class="textlink" href="/pour-qui/#managers">Faire adopter une pratique{A}</a></article></div></div></section>
 
-<section class="chapter"><div class="wrap media-split"><figure><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit sur scène lors d’une masterclass sur les compétences humaines" width="1100" height="994" loading="lazy"></figure><div><p class="eyebrow">Qui vous accompagne</p><h2>Du terrain à l’IA</h2><p class="lede">Frédéric Zammit, fondateur de Mind Impact : 13 ans de formateur, 10 ans de chef d’entreprise.</p><blockquote class="bio-quote">« Je ne change pas les outils. Je change la façon de travailler avec eux. »</blockquote><a class="textlink" href="/a-propos/">Voir le parcours de Frédéric{A}</a></div></div></section>
+<section class="chapter"><div class="wrap media-split"><figure><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit sur scène lors d’une masterclass sur les compétences humaines" width="1100" height="994" loading="lazy"></figure><div><p class="eyebrow">Qui vous accompagne</p><h2>Du terrain à l’IA</h2><p class="lede">Frédéric Zammit, fondateur de Mind Impact : 13 ans de formateur, environ 1 300 personnes formées en IA et soft skills, et un passé de dirigeant de 12 points de vente puis de 3 restaurants. Vous avez un seul interlocuteur, du premier échange au bilan.</p><blockquote class="bio-quote">« Je ne change pas les outils. Je change la façon de travailler avec eux. »</blockquote><a class="textlink" href="/a-propos/">Voir le parcours de Frédéric{A}</a></div></div></section>
+{CLIENTS}
 {cta_end()}
 """
 
 # ---------------------------------------------------------------- Offres
 OFFRES = f"""
-{route_head("Nos offres", "Quatre façons d’avancer, une seule logique", "Commencer petit, vérifier la valeur, puis installer durablement les usages qui marchent.")}
+{route_head("Nos offres", "Une seule promesse : l’adoption concrète de l’IA", "Commencer petit, vérifier la valeur, puis installer durablement les usages qui marchent.")}
 <section class="chapter"><div class="wrap"><h2>Choisissez selon votre besoin</h2>{OFFER_CARDS}
 <p class="support-line"><strong>Le premier échange de 30 minutes est gratuit.</strong> Il sert à comprendre votre situation et à vérifier si l’une de ces offres est pertinente. L’analyse d’une tâche et la restitution écrite relèvent de l’Audit approfondi.</p></div></section>
 <section class="chapter tint"><div class="wrap"><h2>Ce que nous mobilisons pendant une mission</h2><p class="lede">Les six étapes décrivent notre méthode, pas six offres à acheter. Nous retenons celles qui servent votre objectif.</p>{ROUTE_MAP}
-<p class="support-line">Formation, conduite du changement et management sont des leviers mobilisés quand le projet le demande. <a href="/methode/#leviers">Voir les leviers humains</a>.</p></div></section>
+<p class="support-line">Les managers relais et la conduite du changement font partie de la méthode, pas d’offres à acheter en plus. <a href="/methode/#leviers">Voir les leviers humains</a>.</p></div></section>
+<section class="chapter"><div class="wrap"><h2>Ce sur quoi vous pouvez compter</h2>{FRISE}{ENGAGEMENT}
+<p class="support-line"><strong>Démarrage :</strong> nous visons trois semaines après validation du devis, selon le planning. Nous limitons volontairement le nombre de missions menées en parallèle pour rester disponibles. Interventions en Île-de-France et partout en France, en présentiel ou à distance au même tarif ; hors Île-de-France, déplacements aux frais réels validés avec vous.</p></div></section>
 {cta_end()}
 """
 
@@ -113,7 +173,7 @@ AUDIT = f"""
  ("Livrable", "Une synthèse d’une page : constat, pistes retenues ou écartées, premier test et indicateur à suivre. Elle est commentée lors de la restitution."),
  ("Résultat recherché", "Une décision éclairée sur le premier chantier, et la liste de ce qui ne mérite pas d’investissement."),
  ("Durée et format", "20 à 30 minutes de restitution, en visio ou sur place ; date convenue avant le démarrage."),
- ("Tarif", "590 € HT. Déduits de la première mission signée dans les 30 jours suivant la restitution, formation comprise."),
+ ("Tarif", f"590 € ({TVA_MENTION}). Déduits de la première mission signée dans les 30 jours suivant la restitution, formation comprise."),
  ("Ce qui n’est pas inclus", "La formation et le déploiement ne font pas partie de l’Audit approfondi."),
 ])}
 {faq("Peut-on se limiter à une seule tâche ?", "Oui. L’Audit approfondi part d’une seule tâche et débouche sur un premier test concret.")}
@@ -132,14 +192,16 @@ PARCOURS = f"""
  ("Point de départ", "Vous avez déjà lancé des essais ? Nous partons de ce que l’équipe a testé. Sinon, nous choisissons ensemble les usages prioritaires."),
  ("Livrables", "Un bilan par usage, les modèles et règles documentés dans le périmètre convenu, et une décision pour la suite."),
  ("Résultat recherché", "Des usages réellement repris par l’équipe, avec un indicateur suivi avant et après."),
- ("Tarif", "Sur devis, après l’Audit approfondi ou un cadrage. Périmètre, calendrier et budget sont fixés avant engagement."),
+ ("Temps à prévoir", "Environ 7 heures au total par collaborateur, réparties sur la durée du parcours."),
+ ("Tarif", f"À partir de 3 900 €, sur proposition après cadrage ({TVA_MENTION}). Périmètre, calendrier et budget sont fixés avant engagement."),
 ])}
 <h2>Ce que votre équipe doit prévoir</h2>
 <ol class="handoffs"><li><div><h3>Nommer un référent et fournir des exemples autorisés</h3><p>Le manager choisit l’équipe et les tâches à examiner. Les collaborateurs montrent comment ils travaillent aujourd’hui et ce qui bloque.</p></div></li>
 <li><div><h3>Prévoir des moments de test et de validation</h3><p>Frédéric prépare les modèles, réalise les réglages simples convenus et guide les essais. Votre entreprise garde la main sur les accès ; son référent informatique valide les outils. Les collaborateurs testent et relisent les résultats.</p></div></li>
-<li><div><h3>Installer la nouvelle habitude</h3><p>Le manager fixe une règle commune avec l’équipe. Frédéric l’accompagne pour traiter les résistances et ancrer la pratique au quotidien.</p></div></li>
+<li><div><h3>Installer la nouvelle habitude, sans tout faire reposer sur le manager</h3><p>Le manager fixe une règle commune et garde son rôle de décision. Un relais IA interne, volontaire et accompagné, anime un rituel de 15 minutes par semaine pour partager usages, difficultés et progrès. Pendant 90 jours, Frédéric accompagne ce relais et ajuste les usages qui coincent.</p></div></li>
 <li><div><h3>Décider au bilan, usage par usage</h3><p>Frédéric et l’équipe comparent le temps total, les corrections et la qualité. Le manager décide de garder, d’ajuster, d’étendre ou d’arrêter chaque usage.</p></div></li></ol>
 <div class="scope-note"><h3>Ce qui peut être configuré</h3><p>Modèles et réglages simples. Un scénario entre deux applications autorisées peut être inclus si les accès et le périmètre sont validés. Les migrations, développements et intégrations complexes sont cadrés séparément, avec un partenaire si besoin.</p></div>
+<h2>Le calendrier des résultats</h2>{FRISE}{ENGAGEMENT}
 {SUIVI}
 <a class="textlink" href="/cas-clients/#bilan">Voir un exemple de bilan{A}</a></div></section>
 {cta_end("Parlons de votre équipe et des usages à installer.", motif="Faire adopter des usages IA", label="Parler de mon équipe")}
@@ -153,13 +215,15 @@ FORMATIONS = f"""
  ("Pour qui", "Dirigeants, managers, fonctions support et équipes métiers."),
  ("Ce qui est inclus", "Exercices sur les tâches du métier : produire, analyser, synthétiser, rechercher, préparer. Règles de confidentialité et de validation humaine."),
  ("Déroulement", "Choisir les exercices avec votre référent → pratiquer → relire → prévoir la reprise au poste de travail."),
- ("Livrables", "Un exemple réalisé par chaque participant et une méthode de vérification que l’équipe sait reproduire."),
+ ("Ce que chacun emporte dès le jour 1", "Deux cas d’usage adaptés à son poste, au moins un usage testé sur une tâche réelle, des prompts et une méthode réutilisables, des consignes de vérification et de confidentialité."),
  ("Résultat recherché", "Réaliser une tâche avec l’IA et savoir vérifier le résultat sans dépendre du formateur."),
- ("Durée et format", "Une journée (7 h), en présentiel ou à distance. Pratique majoritaire."),
- ("Tarif", "Sur demande, selon le nombre de participants et le format."),
+ ("Durée et format", "Une journée (7 h), 8 personnes au maximum, en présentiel ou à distance au même tarif. Pratique majoritaire, sur ChatGPT, Gemini, Claude, Copilot ou vos outils."),
+ ("Tarif", f"1 190 € la journée ({TVA_MENTION}). Hors Île-de-France, déplacements aux frais réels validés avec vous."),
+ ("Financement", "Formations finançables par votre OPCO via un organisme partenaire certifié Qualiopi. Attestation individuelle de participation remise à chaque participant."),
  ("Ce qui n’est pas inclus", "Le déploiement d’un processus ou l’intégration technique, qui relèvent du parcours d’adoption."),
 ])}
 {faq("L’équipe s’entraîne-t-elle sur ses propres cas ?", "Oui, sur des données d’exercice ou des documents autorisés par votre entreprise.")}
+{LUNDI}
 {SUIVI}
 <h2>Cinq formations métier</h2><div class="ux-grid">
 <article class="ux-card"><h3>Direction et stratégie</h3><p>Organiser une veille, comparer des options et expliciter les hypothèses avant une décision. <strong>Mise en pratique :</strong> une note de décision qui distingue faits, hypothèses et points à vérifier.</p></article>
@@ -176,15 +240,16 @@ REFERENT = f"""
 <section class="chapter"><div class="wrap"><h2>La fiche en un coup d’œil</h2>
 {facts([
  ("Pour qui", "Dirigeants et managers qui veulent piloter leurs usages IA sans recruter."),
- ("Ce qui est inclus", "Chaque mois : 45 minutes de pilotage et 90 minutes d’atelier d’équipe. Veille ciblée, questions des équipes, amélioration des usages, nouvelles opportunités."),
+ ("Ce qui est inclus chaque mois", "Une visioconférence stratégique de 60 minutes, un plan d’action priorisé et actualisé, une assistance par e-mail (réponse sous deux jours ouvrés), une veille personnalisée, la correction et l’amélioration de vos prompts, le suivi de l’utilisation des solutions en place. Jusqu’à 2 h 30 d’intervention cumulée par mois."),
+ ("Pour le dirigeant", "Définir vos priorités IA, repérer les opportunités, éclairer les décisions d’investissement et de déploiement, piloter l’adoption par les équipes et prendre du recul sur les transformations de votre organisation."),
  ("Déroulement", "Choisir les usages à suivre → convenir d’une cadence → revoir les résultats et décider des actions suivantes."),
  ("Livrables", "Une synthèse mensuelle : priorités, actions convenues, indicateurs suivis."),
  ("Résultat recherché", "Des usages qui progressent au lieu de s’essouffler, et les prochains tests choisis à bon escient."),
- ("Engagement", "Accessible sans mission préalable. Engagement initial de 3 mois, puis sans engagement."),
- ("Tarif", "À partir de 490 € HT par mois."),
- ("Ce qui n’est pas inclus", "Les nouvelles réalisations (nouvelle équipe, nouvel usage à déployer) sont chiffrées séparément."),
+ ("Engagement", "Accessible sans mission préalable. Engagement initial de 3 mois, puis reconduction mensuelle, résiliable sans frais avec un préavis d’un mois."),
+ ("Tarif", f"490 € par mois ({TVA_MENTION})."),
+ ("Ce qui n’est pas inclus", "Les développements spécifiques, automatisations complexes et formations complémentaires font l’objet d’une proposition séparée."),
 ])}
-{faq("Dois-je m’abonner pour obtenir de l’aide après une intervention ?", "Non. Le suivi gratuit couvre les usages travaillés ensemble, sans abonnement. Le Référent IA ajoute des points planifiés, de la veille et l’exploration de nouveaux usages.")}
+{faq("Dois-je m’abonner pour obtenir de l’aide après une intervention ?", "Non. Le suivi gratuit couvre les usages travaillés ensemble, sans abonnement. Le Référent IA ajoute un pilotage planifié, de la veille et l’exploration de nouveaux usages, sans avoir à recruter un responsable IA à temps plein.")}
 </div></section>
 {cta_end("Voyons si un Référent IA est utile pour votre entreprise.", motif="Échanger sur le Référent IA", label="En parler 30 minutes")}
 """
@@ -198,8 +263,9 @@ METHODE = f"""
 <li id="former"><div><h3>Former</h3><p>Frédéric anime. Les collaborateurs s’exercent sur leurs situations réelles et conviennent de ce qui doit être relu.</p></div></li>
 <li id="experimenter"><div><h3>Expérimenter</h3><p>L’équipe compare un essai au processus actuel, sur des cas comparables et sans ignorer les corrections.</p></div></li>
 <li id="mettre-en-oeuvre"><div><h3>Mettre en œuvre</h3><p>Frédéric réalise les réglages convenus. Le référent valide les accès, les utilisateurs testent ; les intégrations spécialisées restent hors périmètre standard.</p></div></li>
-<li id="adopter"><div><h3>Adopter</h3><p>Le manager fixe une règle commune avec l’équipe. Les obstacles rencontrés au poste de travail sont traités un par un.</p></div></li>
-<li id="mesurer"><div><h3>Mesurer</h3><p>Frédéric et l’équipe confrontent temps, qualité et corrections au point de départ. Le manager décide de la suite.</p></div></li></ol></div></section>
+<li id="adopter"><div><h3>Adopter</h3><p>Le manager fixe une règle commune avec l’équipe. Un relais IA interne anime un rituel hebdomadaire de 15 minutes. Les obstacles rencontrés au poste de travail sont traités un par un.</p></div></li>
+<li id="mesurer"><div><h3>Mesurer</h3><p>Frédéric et l’équipe confrontent temps, qualité et corrections au point de départ, à J+30, J+60 et J+90. Le manager décide de la suite.</p></div></li></ol>
+<h2 class="mt">Le calendrier des résultats</h2>{FRISE}</div></section>
 <section class="chapter tint" id="leviers"><div class="wrap"><p class="eyebrow">Ce qui fait la différence</p><h2>Les leviers humains de l’adoption</h2>
 <p class="lede">Une entreprise peut avoir les meilleurs outils du marché : si les équipes ne savent pas quand les utiliser ni pourquoi changer leurs habitudes, rien ne bouge. Nous travaillons donc aussi sur les personnes.</p>
 <div class="ux-grid">
@@ -207,20 +273,34 @@ METHODE = f"""
 <article class="ux-card"><h3>Le rôle du manager</h3><p>Sans règle commune portée par le manager, chacun revient à ses réflexes. Nous l’aidons à fixer et faire vivre cette règle.</p></article>
 <article class="ux-card"><h3>La coopération</h3><p>Partager ses modèles, relire ceux des autres, signaler ce qui ne marche pas : l’approche Five Behaviors aide l’équipe à le faire en confiance.</p></article>
 <article class="ux-card"><h3>Les profils</h3><p>Tout le monde n’adopte pas au même rythme ni pour les mêmes raisons. Le modèle DISC aide à adapter la façon d’embarquer chacun.</p></article>
-<article class="ux-card"><h3>Les résistances</h3><p>Attention, biais, crainte de mal faire : comprendre ces mécanismes permet de lever les freins au lieu de les contourner.</p></article>
+<article class="ux-card"><h3>Les résistances</h3><p>Une réticence mérite d’être comprise avant d’être traitée. Nous écoutons les inquiétudes, expliquons la place de l’humain, partons d’une tâche simple choisie avec la personne, puis accompagnons dans la durée.</p></article>
 <article class="ux-card"><h3>La mesure partagée</h3><p>Une équipe adopte ce qu’elle voit fonctionner. Un indicateur simple, suivi ensemble, vaut mieux qu’une promesse.</p></article></div>
-<p class="support-line">Besoin d’un accompagnement en management, communication ou coopération, avec ou sans projet IA ? <a href="/contact/?motif=Développer les compétences managériales">Parlons-en</a>.</p></div></section>
+</div></section>
+<section class="chapter" id="reticences"><div class="wrap"><p class="eyebrow">Un collaborateur réticent n’est pas un obstacle</p><h2>Quatre étapes pour embarquer chacun</h2>
+<ol class="handoffs">
+<li><div><h3>Écouter et comprendre</h3><p>Perte d’emploi, expertise dévalorisée, doute sur ses compétences ou sur la confidentialité : il faut trouver l’origine réelle du blocage, sans minimiser l’inquiétude.</p></div></li>
+<li><div><h3>Expliquer la place de l’humain</h3><p>L’IA n’est ni un remplaçant ni une solution miracle. Nous montrons ce qu’elle peut prendre en charge, ses limites, et ce qui demande toujours le jugement et la responsabilité du collaborateur.</p></div></li>
+<li><div><h3>Partir d’une tâche simple, choisie avec lui</h3><p>Une tâche quotidienne, chronophage et peu risquée. Un premier essai ensemble, comparé à sa méthode habituelle : c’est lui qui juge ce qui lui apporte quelque chose.</p></div></li>
+<li><div><h3>Accompagner dans la durée</h3><p>Du temps pour s’approprier, des réponses aux questions, des méthodes ajustées. Et une direction qui explique les objectifs et les conséquences de la transformation.</p></div></li></ol>
+<p class="support-line">On ne fait pas adopter l’IA par obligation ou par effet de mode. On donne aux collaborateurs les moyens d’en comprendre l’utilité, d’en maîtriser les limites et de constater par eux-mêmes ce qu’elle améliore.</p></div></section>
+{DONNEES}
+{AI_ACT}
+<section class="chapter" id="lecon"><div class="wrap"><p class="eyebrow">Retour d’expérience</p><h2>Ce que j’ai appris d’un projet qui n’a pas abouti</h2>
+<div class="profile-copy"><p>Un hypermarché m’a sollicité : plusieurs collaborateurs voulaient utiliser l’IA pour la rédaction, la communication, l’organisation et le traitement de certaines informations. Leur intérêt était réel.</p>
+<p>Mais il manquait l’essentiel : l’accord et l’implication de la direction. Sans cadre commun, sans validation des usages et sans soutien hiérarchique, le projet ne pouvait pas avancer durablement. Avec le recul, j’aurais dû consacrer davantage de temps au cadrage initial et vérifier que les décideurs étaient prêts à accompagner la démarche.</p>
+<blockquote class="bio-quote">L’adoption de l’IA ne commence pas par le choix d’un outil ou la formation des collaborateurs. Elle commence par l’adhésion de la direction et la définition d’un cadre partagé.</blockquote>
+<p>Depuis, je suis toujours le même ordre : échange avec le dirigeant, besoins métiers, validation des usages possibles, implication des équipes, puis formation et accompagnement. Il vaut mieux retarder un projet que lancer une démarche qui n’a pas les conditions pour réussir.</p></div></div></section>
 <section class="chapter"><div class="wrap"><h2>Nos limites</h2><p class="lede">Mind Impact n’est ni un cabinet de cybersécurité, ni un cabinet juridique, ni une entreprise de services numériques. Si un besoin technique ou réglementaire spécialisé apparaît, nous vous orientons vers des partenaires compétents.</p></div></section>
 {cta_end()}
 """
 
 # ---------------------------------------------------------------- Pour qui
 POURQUI = f"""
-{route_head("Pour qui", "Même méthode, décisions différentes selon votre rôle", "Dirigeant, DRH ou manager : vous n’attendez pas la même chose de l’IA. Voici par où commencer.")}
+{route_head("Pour qui", "Même méthode, décisions différentes selon votre rôle", "Dirigeant, DRH ou manager : vous n’attendez pas la même chose de l’IA. Voici par où commencer, et avec qui nous ne travaillons pas.")}
 <section class="chapter" id="dirigeants"><div class="wrap"><p class="eyebrow">Dirigeants de TPE et PME</p><h2>Récupérer du temps, et savoir ce que ça rapporte avant d’investir</h2>
 <div class="ux-grid"><article class="ux-card"><h3>Votre situation</h3><p>Votre agenda est plein, vos équipes testent l’IA chacune de leur côté, et vous ne voulez pas lancer un projet lourd sans visibilité.</p></article>
 <article class="ux-card"><h3>Ce que nous faisons</h3><p>Nous ciblons une tâche concrète, nous testons sur des cas réels et nous mesurons. Vous décidez ensuite, preuves en main.</p></article>
-<article class="ux-card"><h3>Par où commencer</h3><p>L’Audit approfondi : 590 € HT, déduits si vous poursuivez dans les 30 jours.</p><a class="textlink" href="/audit-approfondi/">Voir l’Audit approfondi{A}</a></article></div></div></section>
+<article class="ux-card"><h3>Par où commencer</h3><p>L’Audit approfondi : 590 €, déduits si vous poursuivez dans les 30 jours.</p><a class="textlink" href="/audit-approfondi/">Voir l’Audit approfondi{A}</a></article></div></div></section>
 <section class="chapter tint" id="drh"><div class="wrap"><p class="eyebrow">DRH et responsables formation</p><h2>Faire monter les équipes en compétence, et vérifier que ça change le travail</h2>
 <div class="ux-grid"><article class="ux-card"><h3>Votre situation</h3><p>Vous devez développer les compétences IA, encadrer les usages et rassurer sur les données, tout en emportant l’adhésion des salariés.</p></article>
 <article class="ux-card"><h3>Ce que nous faisons</h3><p>Des formations-action sur les tâches réelles, des règles d’usage claires, puis un accompagnement de la mise en pratique et de l’adoption.</p></article>
@@ -228,7 +308,17 @@ POURQUI = f"""
 <section class="chapter" id="managers"><div class="wrap"><p class="eyebrow">Managers et responsables métiers</p><h2>Rendre du temps à l’équipe sans lui ajouter une charge</h2>
 <div class="ux-grid"><article class="ux-card"><h3>Votre situation</h3><p>Réunions, comptes rendus, reporting : l’équipe manque de temps, et chaque nouveauté est vécue comme une contrainte de plus.</p></article>
 <article class="ux-card"><h3>Ce que nous faisons</h3><p>Nous partons de vos tâches, nous construisons avec l’équipe une pratique simple et nous vous aidons à la faire tenir.</p></article>
-<article class="ux-card"><h3>Par où commencer</h3><p>Le parcours d’adoption, sur deux à trois usages prioritaires.</p><a class="textlink" href="/parcours-adoption/">Voir le parcours{A}</a></article></div></div></section>
+<article class="ux-card"><h3>Par où commencer</h3><p>Le parcours d’adoption, sur deux à trois usages prioritaires. Vous n’avez pas à tout porter seul : un relais IA interne et Frédéric prennent le relais pendant 90 jours.</p><a class="textlink" href="/parcours-adoption/">Voir le parcours{A}</a></article></div></div></section>
+<section class="chapter tint" id="secteurs"><div class="wrap"><p class="eyebrow">Le terrain, de l’intérieur</p><h2>Des contraintes que je connais pour les avoir vécues</h2>
+<div class="ux-grid"><article class="ux-card"><h3>Commerce et retail</h3><p>Directeur régional d’un réseau de 12 points de vente : enjeux commerciaux, managériaux et opérationnels.</p></article>
+<article class="ux-card"><h3>Restauration</h3><p>Création et gestion de trois établissements, jusqu’à 25 collaborateurs : exploitation, management, relation client.</p></article>
+<article class="ux-card"><h3>Formation professionnelle</h3><p>13 ans de formation et d’accompagnement, environ 1 300 personnes formées en IA et soft skills.</p></article></div>
+<p class="support-line">C’est pourquoi j’adapte les usages de l’IA aux métiers et aux processus réels de chaque entreprise, plutôt que de proposer une formation standardisée.</p></div></section>
+<section class="chapter" id="refus"><div class="wrap"><p class="eyebrow">Pour être clair dès le départ</p><h2>Les missions que nous refusons</h2>
+<div class="ux-grid"><article class="ux-card"><h3>Remplacer des collaborateurs</h3><p>Les projets dont le seul objectif est de remplacer des personnes par l’IA. Nous croyons à l’amélioration du travail et à la complémentarité entre l’humain et l’IA.</p></article>
+<article class="ux-card"><h3>Sans implication de la direction</h3><p>L’adoption ne peut pas reposer uniquement sur les salariés ou sur un formateur extérieur. Elle demande un engagement minimal du dirigeant et un cadre partagé.</p></article>
+<article class="ux-card"><h3>Les formations hors sol</h3><p>Montrer des outils ou dérouler un catalogue de fonctionnalités ne change pas le travail. Nous partons des métiers, des difficultés quotidiennes et de vos objectifs.</p></article></div>
+<p class="support-line"><strong>L’IA ne doit pas être une formation de plus. Elle doit devenir un véritable levier d’amélioration pour l’entreprise et pour ceux qui y travaillent.</strong></p></div></section>
 {cta_end()}
 """
 
@@ -244,15 +334,17 @@ EXEMPLES = f"""
 
 # ---------------------------------------------------------------- À propos
 APROPOS = f"""
-{route_head("À propos", "Frédéric Zammit", "Fondateur de Mind Impact. Formateur, ancien dirigeant opérationnel, mentaliste et conférencier.")}
+{route_head("À propos", "Frédéric Zammit", "Fondateur de Mind Impact. Formateur depuis 13 ans, ancien dirigeant opérationnel, conférencier.")}
 <section class="chapter"><div class="wrap"><h2>Du terrain à l’IA</h2><div class="media-split portrait-split"><figure><img src="/assets/frederic-portrait.webp" alt="Portrait de Frédéric Zammit, fondateur de Mind Impact" width="800" height="586"></figure><div><blockquote class="bio-quote">Je ne viens pas de l’IA pour parler de technologie. Je viens du terrain pour aider les équipes à changer leur manière de travailler.</blockquote></div></div>
-<div class="profile-copy"><p>Je suis Frédéric Zammit, fondateur et président de Mind Impact. Depuis 13 ans, je forme des équipes ; depuis 10 ans, je dirige des entreprises.</p>
-<p>Avant de former, j’ai dirigé un réseau régional de 12 points de vente, créé trois restaurants et encadré jusqu’à 25 collaborateurs. Je connais les objectifs, les priorités, les résistances au changement et la nécessité d’obtenir des résultats sans compliquer le quotidien.</p>
-<p>Je forme aujourd’hui à l’IA générative et aux compétences relationnelles : dirigeants, équipes RH et finance, managers, formateurs. Au 1er juillet 2026, j’ai animé 745 sessions, toutes thématiques confondues.</p>
-<p>Je suis aussi mentaliste et conférencier. Ce n’est pas un second métier : c’est une autre façon de comprendre l’attention, les biais et ce qui fait qu’une personne adhère réellement à une nouvelle manière de travailler.</p>
+<div class="profile-copy"><p>Je suis Frédéric Zammit, fondateur et président de Mind Impact. Depuis 13 ans, je forme et j’accompagne des équipes : environ 1 300 personnes formées en IA et en soft skills.</p>
+<p>Avant de former, j’ai dirigé un réseau régional de 12 points de vente et 86 collaborateurs, puis créé et géré trois restaurants avec jusqu’à 25 collaborateurs. Je connais les objectifs, les priorités, les résistances au changement et la nécessité d’obtenir des résultats sans compliquer le quotidien.</p>
+<p>Je forme aujourd’hui à l’IA générative et aux compétences relationnelles : dirigeants, équipes RH et finance, managers, formateurs. Mes clients m’ont confié la formation de leurs équipes, en direct ou via des organismes partenaires : LVMH, Cartier, Fédération Française de Football, Carrefour, Canal+, France Télévisions et des clients publics.</p>
 <figure class="wide-photo"><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit en conférence" width="1100" height="994" loading="lazy"></figure>
-<p>Je suis certifié DISC et Five Behaviors, deux approches qui m’aident à accompagner la coopération et l’adoption dans les équipes.</p>
-<p>Ce que je cherche après une intervention : une pratique que votre équipe reprend sans moi, et dont elle sait juger l’utilité.</p></div>
+<h3>Certifications</h3><ul><li>DISC et Five Behaviors, Discernys (2026)</li><li>Formations IA (Gemini, Claude, ChatGPT), SLN Academy (2026)</li><li>Coaching professionnel et hypnose adaptée au coaching, CEF MindSkills (2024)</li><li>Accompagnement au changement et animation à distance, MB Institut (2023)</li></ul>
+<h3>Conférences</h3><p>Geopost (2026), Campus Condorcet (2024), ENSUP (2021), Formavar (2019), Vitamine (2017). <a href="/conferences/">Voir les thèmes de conférence</a>.</p>
+<h3>Un interlocuteur unique</h3><p>Mind Impact est une structure à taille humaine : je m’occupe moi-même de la relation, de l’analyse des besoins, de la conception et de l’accompagnement. Si je suis indisponible, vous êtes informé immédiatement et nous trouvons ensemble une solution : report, réorganisation du calendrier ou, si nous l’avons convenu, un partenaire de confiance avec qui je travaille depuis plus de 13 ans. Mon engagement : ne jamais vous laisser sans visibilité ni solution.</p>
+<p>Ce que je cherche après une intervention : une pratique que votre équipe reprend sans moi, et dont elle sait juger l’utilité. Pas une dépendance à Mind Impact.</p>
+<p class="form-note">Déclaration d’activité enregistrée sous le numéro {NDA} auprès du préfet de région d’Île-de-France. Cet enregistrement ne vaut pas agrément de l’État.</p></div>
 {SUIVI}</div></section>
 {cta_end()}
 """
@@ -264,35 +356,52 @@ FAQ = f"""
 <section class="faq-group"><h2>Choisir le bon point de départ</h2>
 {faq("Je n’ai pas encore de projet IA. Puis-je vous contacter ?", "Oui. L’échange gratuit de 30 minutes sert à comprendre votre activité et à repérer une piste utile, sans choisir d’outil ni préparer de dossier.")}
 {faq("Le premier échange m’engage-t-il ?", "Non. Vous repartez avec une piste à explorer ou vous décidez de ne pas aller plus loin. L’analyse d’une tâche et la restitution écrite relèvent de l’Audit approfondi.")}
-{faq("Quelle différence entre l’Audit Flash offert et l’Audit approfondi ?", "L’Audit Flash offert est un échange de 30 minutes pour parler de vos envies et de votre projet. L’Audit approfondi, à 590 € HT, analyse une tâche en détail et vous remet une synthèse écrite avec le premier test à mener.")}
+{faq("Quelle différence entre l’Audit Flash offert et l’Audit approfondi ?", "L’Audit Flash offert est un échange de 30 minutes pour parler de vos envies et de votre projet. L’Audit approfondi, à 590 €, analyse une tâche en détail et vous remet une synthèse écrite avec le premier test à mener.")}
 {faq("Comment choisir entre Audit approfondi, formation et parcours d’adoption ?", "L’Audit approfondi éclaire une décision. La formation développe une compétence métier. Le parcours met en pratique, installe et mesure plusieurs usages avec une équipe.")}
 </section>
 <section class="faq-group"><h2>Comprendre ce que vous achetez</h2>
-{faq("Que comprend l’Audit approfondi à 590 € HT ?", "Une tâche, un entretien de 45 à 60 minutes, l’analyse de deux ou trois exemples autorisés, une synthèse d’une page et 20 à 30 minutes de restitution.")}
-{faq("Si je poursuis, que deviennent les 590 € HT ?", "Ils sont déduits de la première mission signée dans les 30 jours suivant la restitution, y compris s’il s’agit d’une formation.")}
+{faq("Que comprend l’Audit approfondi à 590 € ?", "Une tâche, un entretien de 45 à 60 minutes, l’analyse de deux ou trois exemples autorisés, une synthèse d’une page et 20 à 30 minutes de restitution.")}
+{faq("Si je poursuis, que deviennent les 590 € ?", "Ils sont déduits de la première mission signée dans les 30 jours suivant la restitution, y compris s’il s’agit d’une formation.")}
 {faq("Faut-il acheter un nouvel outil ?", "Pas nécessairement. Nous partons des outils déjà autorisés dans votre entreprise. Si un nouvel outil est pertinent, ses conditions d’usage et ses coûts sont vérifiés avant le test.")}
 {faq("Qui configure les outils ?", "Mind Impact prépare les modèles, réalise des réglages simples et documente la pratique. Votre entreprise garde la main sur les accès. Les intégrations complexes sont cadrées à part.")}
 </section>
 <section class="faq-group"><h2>Données et résultats</h2>
 {faq("Peut-on commencer sans transmettre de données confidentielles ?", "Oui. Un premier échange ne demande aucun document. Un essai peut démarrer avec des données fictives ou des exemples anonymisés.")}
+{faq("Comment protégez-vous nos données ?", "La confidentialité fait partie de l’accompagnement : sensibilisation aux risques, liste des informations à ne jamais confier à un outil non autorisé, bonnes pratiques selon vos outils, vérification humaine des réponses. Un accord de confidentialité peut être signé, et nous recommandons une charte interne d’usage de l’IA adaptée à vos règles.")}
+{faq("Le règlement européen sur l’IA nous concerne-t-il ?", "Depuis le 2 février 2025, l’article 4 demande aux entreprises qui utilisent l’IA de veiller à la maîtrise de ces outils par leurs collaborateurs. Nous fournissons un suivi des personnes formées, des attestations individuelles et une charte personnalisée pour documenter vos actions, sans nous substituer à un conseil juridique ni garantir votre conformité.")}
 {faq("Comment savez-vous si l’IA apporte vraiment quelque chose ?", "Nous choisissons un indicateur avant le test : temps total, corrections, qualité ou fréquence d’usage. Nous comparons des cas similaires. Si la relecture annule le gain ou si personne ne reprend la pratique, on ajuste ou on arrête.")}
+{faq("Et si le bilan à 90 jours ne montre aucun progrès ?", "Nous analysons les causes avec vous. Si l’écart vient de notre accompagnement ou d’un livrable inadapté, nous corrigeons sans facturation supplémentaire. Si les conditions étaient réunies mais que les résultats restent insuffisants, nous offrons une séance corrective. Il n’y a pas de remboursement automatique : les résultats dépendent aussi de l’implication de l’entreprise.")}
+{faq("Quand verrons-nous les premiers résultats ?", "Dès le premier jour : chaque participant repart avec deux cas d’usage adaptés à son poste et au moins un usage testé sur une tâche réelle. Point d’usage à J+30, premier bilan chiffré à J+60, bilan d’adoption à J+90.")}
+</section>
+<section class="faq-group"><h2>IA, emploi et équipes</h2>
+{faq("Est-ce que l’IA va me permettre de réduire mes effectifs ?", "Elle peut faire évoluer vos besoins en compétences, votre organisation et parfois vos effectifs. Mais nous ne vous promettons pas de réduire votre masse salariale. Nous identifions d’abord les tâches à améliorer, les gains réellement accessibles et leurs conséquences sur l’organisation. Les projets dont le seul but est de remplacer des collaborateurs, nous les refusons.")}
+{faq("Que dites-vous aux collaborateurs inquiets pour leur métier ?", "Que leurs interrogations sont légitimes. L’IA aide à rédiger, analyser, organiser ou rechercher plus vite, mais elle a besoin de leur expertise pour vérifier, décider, contextualiser et assumer les résultats. Nous ne leur expliquons pas que rien ne changera : nous les aidons à comprendre ces changements et à y prendre leur place.")}
+{faq("Nos managers n’ont pas le temps de porter la démarche. Comment faire ?", "L’accompagnement ne repose pas sur leur seule disponibilité : un rituel de 15 minutes par semaine, un relais IA interne volontaire et accompagné, et un relais Mind Impact pendant 90 jours. Le manager garde la décision et le soutien. Sans aucune ressource interne, nous adaptons le dispositif dès le diagnostic, mais une adoption durable demande un minimum de soutien de l’entreprise.")}
+</section>
+<section class="faq-group"><h2>Organisation pratique</h2>
+{faq("Combien coûte une journée de formation ?", f"1 190 € la journée de 7 heures, pour 8 personnes au maximum ({TVA_MENTION}). Les formations sont finançables par votre OPCO via un organisme partenaire certifié Qualiopi.")}
+{faq("Intervenez-vous hors Île-de-France ou à distance ?", "Oui, partout en France, en présentiel comme à distance. La distance est au même tarif quand le programme et le niveau d’accompagnement sont équivalents. Hors Île-de-France, les frais de déplacement et d’hébergement sont facturés aux frais réels, après votre accord.")}
+{faq("Sous quel délai pouvez-vous démarrer ?", "Nous visons un démarrage trois semaines après validation du devis, selon le planning. Nous limitons volontairement le nombre de missions en parallèle pour garder une disponibilité réelle.")}
+{faq("Que se passe-t-il si Frédéric est indisponible ?", "Vous êtes informé immédiatement et une solution est trouvée avec vous : report, réorganisation du calendrier ou, si vous l’avez accepté, un partenaire de confiance. Vous n’êtes jamais laissé sans visibilité ni solution.")}
+{faq("À qui appartiennent les livrables ?", "Les documents propres à votre entreprise (charte, procédures, prompts personnalisés, trames, supports) vous restent, avec un droit d’usage interne permanent : vous pouvez les adapter et les transmettre, y compris aux nouveaux arrivants. Mind Impact garde ses méthodes, modèles génériques et outils préexistants. Des sessions d’intégration complémentaires sont possibles.")}
 </section>
 <section class="faq-group" id="suivi"><h2>Après l’intervention</h2>
 {faq("Qui bénéficie du suivi gratuit et illimité ?", "Les participants initiaux, sans abonnement et sans date de fin, pour les usages travaillés ensemble. Le suivi ne couvre pas la formation d’une nouvelle équipe ni le déploiement d’un nouvel usage.")}
 {faq("Comment vous joindre et sous quel délai ?", "Par le formulaire, par SMS ou par e-mail. Le premier retour est prévu sous deux jours ouvrés.")}
 {faq("Quand une demande devient-elle une nouvelle mission ?", "Une nouvelle équipe à former, un nouvel usage à déployer ou une migration dépassent le suivi gratuit. Frédéric vous le signale et propose un devis avant tout travail facturable.")}
-{faq("Quelle différence avec le Référent IA ?", "Le Référent IA, à partir de 490 € HT par mois, ajoute un pilotage planifié : 45 minutes de pilotage et 90 minutes d’atelier chaque mois, de la veille et l’exploration de nouveaux usages.")}
+{faq("Quelle différence avec le Référent IA ?", "Le suivi gratuit répond aux questions des participants. Le Référent IA, à 490 € par mois, ajoute un pilotage planifié : une visio stratégique de 60 minutes, un plan d’action, de la veille et l’amélioration des usages, jusqu’à 2 h 30 par mois. Le suivi ne remplace pas non plus le bilan de résultats à 90 jours.")}
 </section>
-<a class="btn" href="/contact/">Réserver mon Audit Flash offert{A}</a></div></section>
+<a class="btn" href="{CALENDLY}"{EXT}>Réserver mon Audit Flash offert{A}</a></div></section>
 """
 
 # ---------------------------------------------------------------- Contact
 MOTIFS = ["Découvrir l’IA pour mon entreprise", "Audit approfondi", "Améliorer une tâche", "Former mon équipe",
-          "Faire adopter des usages IA", "Échanger sur le Référent IA", "Développer les compétences managériales",
+          "Faire adopter des usages IA", "Échanger sur le Référent IA", "Conférence ou sensibilisation",
           "Demander un suivi après intervention", "Autre demande"]
 CONTACT = f"""
 {route_head("Contact", "Demander un échange gratuit de 30 min", "Pour savoir où l’IA peut aider votre entreprise ou parler d’une tâche précise. Sans engagement.")}
-<section class="chapter"><div class="wrap"><h2>Votre demande</h2><div class="contact-grid"><div class="contact-top form-light">
+<section class="chapter"><div class="wrap"><div class="ux-callout offert-callout"><strong>Le plus simple : choisissez votre créneau</strong><p>Réservez directement 30 minutes avec Frédéric dans son agenda, en visio ou par téléphone.</p><a class="btn gold" href="{CALENDLY}"{EXT}>Réserver mon Audit Flash offert{A}</a></div>
+<h2>Ou envoyez votre demande</h2><div class="contact-grid"><div class="contact-top form-light">
 <p class="contact-expect"><strong>Premier retour sous deux jours ouvrés.</strong> Frédéric vous propose ensuite un créneau.</p>
 <form action="/envoi.php" method="post" aria-describedby="note-formulaire">
 <p class="hp" aria-hidden="true"><label>Ne pas remplir<input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></p>
@@ -309,7 +418,7 @@ CONTACT = f"""
 <button class="btn" type="submit">Envoyer ma demande</button></form></div>
 <aside><h3>Vous préférez écrire ou appeler ?</h3><p><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="tel:{PHONE_LINK}">{PHONE_DISPLAY}</a></p>
 <h3>Et ensuite ?</h3><p>Pendant l’échange, vous identifiez une piste à explorer ou vous décidez de ne pas aller plus loin. Ce premier échange n’est pas un Audit approfondi.</p>
-<p>Basé à Butry (Val-d’Oise), Frédéric intervient en Île-de-France et à distance partout en France.</p></aside></div></div></section>
+<p>Basé à Butry-sur-Oise (Val-d’Oise), Frédéric intervient en Île-de-France et partout en France, en présentiel ou à distance.</p></aside></div></div></section>
 """
 
 MERCI = f"""
@@ -434,12 +543,12 @@ ORIENT_WIDGET = """
 <script>
 (()=>{const root=document.querySelector('[data-orient]');if(!root)return;
 const R={
- offert:{t:'Commencez par l’Audit Flash offert de 30 minutes',p:'Vous n’avez pas besoin d’acheter quoi que ce soit pour l’instant. Prenez 30 minutes avec Frédéric pour parler de votre activité et de vos envies : vous repartirez avec une ou deux pistes concrètes, que vous pourrez explorer seul si vous le souhaitez.',prep:'Notez deux ou trois tâches qui prennent du temps chaque semaine.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'Réserver mon Audit Flash offert',more:null},
- audit:{t:'L’Audit approfondi est probablement le bon point de départ',p:'Vous savez déjà quelle tâche vous coûte du temps. L’Audit approfondi l’examine de près et vous dit, en une page, ce qui mérite un test et ce qui ne vaut pas l’investissement.',prep:'Rassemblez deux ou trois exemples de cette tâche (anonymisés si besoin).',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'En parler d’abord 30 minutes, gratuitement',more:['/audit-approfondi/','Voir le détail de l’Audit approfondi']},
- formation:{t:'Une formation-action par métier semble adaptée',p:'Votre priorité est la compétence de vos équipes. Une journée sur leurs propres tâches, avec une méthode de vérification, leur donne une base solide avant d’aller plus loin.',prep:'Listez les métiers concernés et le nombre de participants.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'Vérifier ensemble en 30 minutes offertes',more:['/formations/','Voir les formations']},
- parcours:{t:'Le parcours d’adoption correspond à votre situation',p:'Des usages existent déjà ou vous visez une équipe entière : l’enjeu n’est plus de découvrir l’IA, mais d’en faire une habitude partagée et mesurée.',prep:'Identifiez l’équipe pilote et la personne qui pourrait jouer le rôle de référent.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'En parler 30 minutes, gratuitement',more:['/parcours-adoption/','Voir le parcours d’adoption']},
- referent:{t:'Le Référent IA vous aidera à faire durer vos usages',p:'Vos usages sont installés. Ce qui compte maintenant, c’est de les garder vivants, de suivre les résultats et de choisir les prochains tests sans y passer vos propres journées.',prep:'Faites la liste des usages en place et de ceux qui s’essoufflent.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'En parler 30 minutes, gratuitement',more:['/referent-ia/','Voir le Référent IA']},
- solo:{t:'À votre échelle, commencez simplement',p:'Pour une ou deux personnes, un accompagnement complet n’est pas forcément rentable. L’Audit Flash offert vous permettra de repérer les usages les plus utiles ; souvent, quelques bonnes pratiques suffisent pour démarrer.',prep:'Notez les tâches que vous aimeriez alléger.',href:'/contact/?motif=Audit Flash offert (30 min)',cta:'Réserver mon Audit Flash offert',more:null}};
+ offert:{t:'Commencez par l’Audit Flash offert de 30 minutes',p:'Vous n’avez pas besoin d’acheter quoi que ce soit pour l’instant. Prenez 30 minutes avec Frédéric pour parler de votre activité et de vos envies : vous repartirez avec une ou deux pistes concrètes, que vous pourrez explorer seul si vous le souhaitez.',prep:'Notez deux ou trois tâches qui prennent du temps chaque semaine.',href:'__CAL__',cta:'Réserver mon Audit Flash offert',more:null},
+ audit:{t:'L’Audit approfondi est probablement le bon point de départ',p:'Vous savez déjà quelle tâche vous coûte du temps. L’Audit approfondi l’examine de près et vous dit, en une page, ce qui mérite un test et ce qui ne vaut pas l’investissement.',prep:'Rassemblez deux ou trois exemples de cette tâche (anonymisés si besoin).',href:'__CAL__',cta:'En parler d’abord 30 minutes, gratuitement',more:['/audit-approfondi/','Voir le détail de l’Audit approfondi']},
+ formation:{t:'Une formation-action par métier semble adaptée',p:'Votre priorité est la compétence de vos équipes. Une journée sur leurs propres tâches, avec une méthode de vérification, leur donne une base solide avant d’aller plus loin.',prep:'Listez les métiers concernés et le nombre de participants.',href:'__CAL__',cta:'Vérifier ensemble en 30 minutes offertes',more:['/formations/','Voir les formations']},
+ parcours:{t:'Le parcours d’adoption correspond à votre situation',p:'Des usages existent déjà ou vous visez une équipe entière : l’enjeu n’est plus de découvrir l’IA, mais d’en faire une habitude partagée et mesurée.',prep:'Identifiez l’équipe pilote et la personne qui pourrait jouer le rôle de référent.',href:'__CAL__',cta:'En parler 30 minutes, gratuitement',more:['/parcours-adoption/','Voir le parcours d’adoption']},
+ referent:{t:'Le Référent IA vous aidera à faire durer vos usages',p:'Vos usages sont installés. Ce qui compte maintenant, c’est de les garder vivants, de suivre les résultats et de choisir les prochains tests sans y passer vos propres journées.',prep:'Faites la liste des usages en place et de ceux qui s’essoufflent.',href:'__CAL__',cta:'En parler 30 minutes, gratuitement',more:['/referent-ia/','Voir le Référent IA']},
+ solo:{t:'À votre échelle, commencez simplement',p:'Pour une ou deux personnes, un accompagnement complet n’est pas forcément rentable. L’Audit Flash offert vous permettra de repérer les usages les plus utiles ; souvent, quelques bonnes pratiques suffisent pour démarrer.',prep:'Notez les tâches que vous aimeriez alléger.',href:'__CAL__',cta:'Réserver mon Audit Flash offert',more:null}};
 function pick(a){
  if(a.q1==='d')return 'referent';
  if(a.q3==='a'&&a.q2!=='a')return 'solo';
@@ -453,11 +562,11 @@ form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form)
  for(const k of ['q1','q2','q3','q4'])a[k]=d.get(k);
  if(Object.values(a).some(v=>!v)){err.hidden=false;return}err.hidden=true;
  const r=R[pick(a)];
- out.innerHTML=`<p class="micro">Notre suggestion</p><h3>${r.t}</h3><p>${r.p}</p><p><strong>Pour préparer l’échange :</strong> ${r.prep}</p><div class="actions"><a class="btn gold" href="${encodeURI(r.href)}">${r.cta} <span aria-hidden="true">↗</span></a>${r.more?`<a class="textlink" href="${r.more[0]}">${r.more[1]} <span aria-hidden="true">↗</span></a>`:''}</div><p class="form-note">C’est une orientation, pas un devis. Si une autre solution vous convient mieux, même en dehors de Mind Impact, nous vous le dirons.</p><button type="button" class="textlink orient-reset">Refaire le questionnaire</button>`;
+ out.innerHTML=`<p class="micro">Notre suggestion</p><h3>${r.t}</h3><p>${r.p}</p><p><strong>Pour préparer l’échange :</strong> ${r.prep}</p><div class="actions"><a class="btn gold" href="${r.href}" target="_blank" rel="noopener">${r.cta} <span aria-hidden="true">↗</span></a>${r.more?`<a class="textlink" href="${r.more[0]}">${r.more[1]} <span aria-hidden="true">↗</span></a>`:''}</div><p class="form-note">C’est une orientation, pas un devis. Si une autre solution vous convient mieux, même en dehors de Mind Impact, nous vous le dirons.</p><button type="button" class="textlink orient-reset">Refaire le questionnaire</button>`;
  out.hidden=false;form.hidden=true;out.querySelector('.orient-reset').onclick=()=>{form.reset();out.hidden=true;form.hidden=false;};out.scrollIntoView({behavior:'smooth',block:'start'});});
 })();
 </script>
-"""
+""".replace("__CAL__", CALENDLY)
 
 ORIENT_HOME = f"""
 <section class="chapter tint" id="trouver-mon-offre"><div class="wrap orient-wrap"><div><p class="eyebrow">Une minute pour y voir clair</p><h2>Quelle approche vous correspond ?</h2>
@@ -474,7 +583,7 @@ ORIENTATION = f"""
 OFFERT_CARD = ('<aside class="ux-callout offert-callout"><strong>Pour démarrer : l’Audit Flash offert de 30 minutes</strong>'
                '<p>Un échange gratuit avec Frédéric pour parler de vos envies, de votre projet et des tâches qui vous prennent du temps. '
                'Vous repartez avec une ou deux pistes concrètes, que vous travailliez ensuite avec nous ou non.</p>'
-               f'<a class="btn gold" href="/contact/?motif={OFFERT_MOTIF}">Réserver mon Audit Flash offert{A}</a> <a class="textlink" href="/audit-flash/">En savoir plus{A}</a> '
+               f'<a class="btn gold" href="{CALENDLY}"{EXT}>Réserver mon Audit Flash offert{A}</a> <a class="textlink" href="/audit-flash/">En savoir plus{A}</a> '
                f'<a class="textlink" href="/orientation/">Ou trouver mon offre en 4 questions{A}</a></aside>')
 
 # Insertion dans l'accueil et la page offres
@@ -497,10 +606,27 @@ AUDIT_FLASH = f"""
  ("Pour qui", "Dirigeants, DRH et managers qui se posent des questions sur l’IA, avec ou sans projet défini."),
  ("Ce que nous abordons", "Votre activité, vos envies, ce que vos équipes font déjà avec l’IA, et les tâches qui vous coûtent le plus de temps."),
  ("Ce que vous emportez", "Une ou deux pistes concrètes à explorer, et un avis franc : parfois, la bonne décision est d’attendre ou d’avancer seul."),
- ("Format", "30 minutes en visio ou par téléphone, à la date qui vous convient."),
+ ("Format", "30 minutes en visio ou par téléphone, à réserver directement dans l’agenda de Frédéric."),
  ("Tarif", "Offert, sans engagement."),
- ("Et ensuite ?", "Si une analyse détaillée est utile, l’Audit approfondi (590 € HT) examine une tâche de près et vous remet une synthèse écrite."),
+ ("Et ensuite ?", "Si une analyse détaillée est utile, l’Audit approfondi (590 €) examine une tâche de près et vous remet une synthèse écrite. Pourquoi commencer par le dirigeant ? Parce que l’adoption de l’IA commence par l’adhésion de la direction et un cadre partagé."),
 ])}
 <p class="support-line">Pas encore sûr de ce qu’il vous faut ? <a href="/orientation/">Répondez à 4 questions</a> pour une première orientation.</p></div></section>
 {cta_end("Parlons de votre projet, simplement.", "30 minutes offertes, sans préparation particulière ni engagement.", motif=OFFERT_MOTIF, label="Réserver mon Audit Flash offert")}
+"""
+
+
+# ---------------------------------------------------------------- Conférences
+CONFERENCES = f"""
+{route_head("Nos offres", "Conférences et sensibilisation", "Pour un séminaire, une convention ou un événement professionnel : comprendre ce que l’IA change au travail, et donner envie de passer à l’action.")}
+<section class="chapter"><div class="wrap"><h2>Quatre thèmes</h2>
+<div class="ux-grid offers-4">
+<article class="ux-card"><h3>Comprendre les transformations du travail avec l’IA</h3><p>Ce qui change vraiment dans les métiers, ce qui reste humain, et comment s’y préparer.</p></article>
+<article class="ux-card"><h3>Dirigeants : passer de la curiosité à l’action</h3><p>Choisir ses premières priorités, poser un cadre, embarquer ses équipes.</p></article>
+<article class="ux-card"><h3>IA et collaborateurs : construire une adoption responsable</h3><p>Confidentialité, vérification des résultats, place de chacun : les conditions d’un usage serein.</p></article>
+<article class="ux-card"><h3>Les opportunités concrètes de l’IA dans les PME</h3><p>Des exemples de tâches du quotidien, et la façon de mesurer ce qui change.</p></article></div>
+<h2>Ils ont accueilli Frédéric Zammit</h2>
+<ul class="client-names"><li>Geopost (2026)</li><li>Campus Condorcet (2024)</li><li>ENSUP (2021)</li><li>Formavar (2019)</li><li>Vitamine (2017)</li></ul>
+<figure class="wide-photo"><img src="/assets/frederic-conference.webp" alt="Frédéric Zammit en conférence" width="1100" height="994" loading="lazy"></figure>
+<p class="support-line">Une conférence sensibilise. Pour que les pratiques changent ensuite, elle peut ouvrir sur une <a href="/formations/">formation-action</a> ou un <a href="/parcours-adoption/">parcours d’adoption</a>.</p></div></section>
+{cta_end("Parlons de votre événement.", "Public, durée, format : 30 minutes pour construire l’intervention adaptée.", motif="Conférence ou sensibilisation", label="Réserver un échange de 30 minutes")}
 """

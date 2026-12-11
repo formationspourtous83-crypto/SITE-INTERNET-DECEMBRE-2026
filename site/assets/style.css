@@ -86,3 +86,29 @@ body:has(#formations:target) .skip[href="#formations"]{display:block}body:has(#f
 .portrait-split{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);margin-bottom:28px}
 .wide-photo{max-width:560px;margin:24px 0}
 @media(max-width:800px){.media-split,.portrait-split{grid-template-columns:1fr}}
+/* ---- V2 : preuves, frise, engagements ---- */
+.proof-strip{margin:0;background:var(--navy);color:#fff;padding:18px 0;border-top:1px solid rgba(255,255,255,.12)}
+.proof-strip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.proof-strip li,.proof-strip a{display:flex;flex-direction:column;color:#fff;text-decoration:none}
+.proof-strip strong{font-size:1.35rem;color:var(--gold)}
+.proof-strip span{font-size:.85rem;opacity:.9}
+.client-names{list-style:none;margin:10px 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.client-names li{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;color:var(--navy);background:#fff}
+.reviews{margin:24px 0 12px}
+.review{margin:0;background:var(--paper);border-left:4px solid var(--gold);border-radius:6px;padding:16px 18px}
+.review blockquote{margin:0 0 8px;font-style:italic}
+.review figcaption{font-size:.85rem;font-weight:700;color:var(--navy)}
+.frise{list-style:none;margin:16px 0 28px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:none}
+.frise li{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:8px;padding:16px}
+.frise li:first-child{border-top-color:var(--gold)}
+.frise span{font-weight:800;color:var(--blue);font-size:.85rem;text-transform:uppercase;letter-spacing:.04em}
+.frise h3{margin:.3em 0;font-size:1.05rem}
+.frise p{margin:0;font-size:.95rem}
+.engagement{margin:24px 0}
+.engagement ul{margin:8px 0;padding-left:1.2em}
+.checks{padding-left:1.2em}.checks li{margin:6px 0}
+h2.mt{margin-top:40px}
+.legal-mini{font-size:.78rem;opacity:.85;max-width:520px}
+.ux-end .actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center}
+.textlink.on-dark{color:#fff}
+.profile-copy h3{margin-top:28px}
